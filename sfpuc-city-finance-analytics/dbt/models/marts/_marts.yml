@@ -1,0 +1,59 @@
+version: 2
+
+models:
+  - name: mart_budget_vs_actual
+    description: "Budget vs actual by department x fund. Grain: one row per budget line."
+    columns:
+      - name: budget_line_id
+        tests: [unique, not_null]
+      - name: actual_ytd_usd
+        tests: [not_null]
+      - name: variance_flag
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['OVER_BUDGET', 'UNDERSPEND', 'ON_TRACK']
+  - name: mart_capital_project_spend
+    description: "Capital project spend tracking. Grain: one row per project."
+    columns:
+      - name: project_id
+        tests: [unique, not_null]
+      - name: spent_to_date_usd
+        tests: [not_null]
+      - name: spend_flag
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['OVER_BUDGET', 'AT_RISK', 'COMPLETE', 'ON_TRACK']
+  - name: mart_grant_utilization
+    description: "Grant utilization. Grain: one row per grant."
+    columns:
+      - name: grant_id
+        tests: [unique, not_null]
+      - name: utilization_flag
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['OVER_DRAWN', 'HIGH_UTILIZATION', 'UNDERUTILIZED', 'ON_TRACK']
+  - name: mart_vendor_payments
+    description: "Vendor payment summary. Grain: one row per vendor."
+    columns:
+      - name: vendor_id
+        tests: [unique, not_null]
+      - name: payment_flag
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['OVERPAID', 'FULLY_PAID', 'PARTIALLY_PAID']
+  - name: mart_fund_balance
+    description: "Fund balance roll-forward. Grain: one row per fund."
+    columns:
+      - name: fund_id
+        tests: [unique, not_null]
+      - name: ending_balance_usd
+        tests: [not_null]
+      - name: reconciliation_flag
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['RECONCILED', 'MISMATCH']

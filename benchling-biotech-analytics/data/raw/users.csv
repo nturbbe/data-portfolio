@@ -1,0 +1,170 @@
+user_id,account_id,user_name,user_email,role,created_date
+USR-0001,ACC-001,Victor Silva,victor.silva1@solacebio.example.com,Scientist,2025-03-24
+USR-0002,ACC-001,Iris Singh,iris.singh2@solacebio.example.com,Lab Manager,2025-03-29
+USR-0003,ACC-001,Lucas Kim,lucas.kim3@solacebio.example.com,Bioinformatician,2025-10-19
+USR-0004,ACC-001,Nina Lopez,nina.lopez4@solacebio.example.com,Scientist,2025-11-30
+USR-0005,ACC-001,Iris Kim,iris.kim5@solacebio.example.com,Scientist,2025-03-11
+USR-0006,ACC-002,Omar Osei,omar.osei6@summitbio.example.com,Scientist,2026-08-15
+USR-0007,ACC-002,Maya Meyer,maya.meyer7@summitbio.example.com,Scientist,2025-05-18
+USR-0008,ACC-002,Victor Patel,victor.patel8@summitbio.example.com,Lab Manager,2025-05-07
+USR-0009,ACC-003,Victor Tanaka,victor.tanaka9@fjordhealth.example.com,Admin,2025-01-08
+USR-0010,ACC-003,Hannah Silva,hannah.silva10@fjordhealth.example.com,Bioinformatician,2025-06-28
+USR-0011,ACC-003,Chris Wang,chris.wang11@fjordhealth.example.com,Bioinformatician,2025-03-22
+USR-0012,ACC-004,Nina Ahmed,nina.ahmed12@apexbiologics.example.com,Scientist,2026-01-10
+USR-0013,ACC-004,Chris Tanaka,chris.tanaka13@apexbiologics.example.com,Scientist,2026-07-20
+USR-0014,ACC-004,Sam Novak,sam.novak14@apexbiologics.example.com,Scientist,2026-05-26
+USR-0015,ACC-004,David Kim,david.kim15@apexbiologics.example.com,Scientist,2025-03-07
+USR-0016,ACC-005,Priya Lopez,priya.lopez16@apexlifesciences.example.com,Bioinformatician,2025-01-30
+USR-0017,ACC-005,Alex Kaur,alex.kaur17@apexlifesciences.example.com,Scientist,2025-11-15
+USR-0018,ACC-005,Omar Meyer,omar.meyer18@apexlifesciences.example.com,Scientist,2025-01-31
+USR-0019,ACC-005,Nina Osei,nina.osei19@apexlifesciences.example.com,Scientist,2025-05-17
+USR-0020,ACC-006,Lucas Kaur,lucas.kaur20@fjordtherapeutics.example.com,Lab Manager,2026-05-23
+USR-0021,ACC-006,Alex Kaur,alex.kaur21@fjordtherapeutics.example.com,Lab Manager,2026-09-28
+USR-0022,ACC-007,Hannah Novak,hannah.novak22@lumenoncology.example.com,Bioinformatician,2026-07-05
+USR-0023,ACC-007,Chris Kaur,chris.kaur23@lumenoncology.example.com,Scientist,2025-10-30
+USR-0024,ACC-008,Omar Ahmed,omar.ahmed24@lotusbio.example.com,Bioinformatician,2026-01-09
+USR-0025,ACC-008,Jordan Osei,jordan.osei25@lotusbio.example.com,Scientist,2026-08-18
+USR-0026,ACC-008,Grace Wang,grace.wang26@lotusbio.example.com,Lab Manager,2026-09-13
+USR-0027,ACC-008,Alex Wang,alex.wang27@lotusbio.example.com,Scientist,2024-11-06
+USR-0028,ACC-009,Sam Osei,sam.osei28@willowbiologics.example.com,Lab Manager,2026-03-04
+USR-0029,ACC-009,Victor Ahmed,victor.ahmed29@willowbiologics.example.com,Bioinformatician,2024-12-11
+USR-0030,ACC-009,Maya Singh,maya.singh30@willowbiologics.example.com,Admin,2024-12-31
+USR-0031,ACC-010,Fatima Kaur,fatima.kaur31@echobiologics.example.com,Scientist,2026-06-11
+USR-0032,ACC-010,Nina Garcia,nina.garcia32@echobiologics.example.com,Lab Manager,2025-01-03
+USR-0033,ACC-011,Priya Rossi,priya.rossi33@solacegenomics.example.com,Scientist,2025-10-11
+USR-0034,ACC-011,Jordan Tanaka,jordan.tanaka34@solacegenomics.example.com,Scientist,2025-05-11
+USR-0035,ACC-011,Maya Meyer,maya.meyer35@solacegenomics.example.com,Admin,2025-07-09
+USR-0036,ACC-011,Sam Meyer,sam.meyer36@solacegenomics.example.com,Scientist,2024-12-10
+USR-0037,ACC-011,Chris Osei,chris.osei37@solacegenomics.example.com,Scientist,2026-01-15
+USR-0038,ACC-011,Lucas Wang,lucas.wang38@solacegenomics.example.com,Bioinformatician,2025-11-01
+USR-0039,ACC-012,Nina Silva,nina.silva39@helixtherapeutics.example.com,Lab Manager,2025-10-03
+USR-0040,ACC-012,Lucas Chen,lucas.chen40@helixtherapeutics.example.com,Scientist,2026-03-10
+USR-0041,ACC-012,Iris Lopez,iris.lopez41@helixtherapeutics.example.com,Scientist,2025-09-21
+USR-0042,ACC-012,Chris Ahmed,chris.ahmed42@helixtherapeutics.example.com,Lab Manager,2026-03-26
+USR-0043,ACC-012,Jordan Wang,jordan.wang43@helixtherapeutics.example.com,Lab Manager,2025-03-14
+USR-0044,ACC-012,Nina Osei,nina.osei44@helixtherapeutics.example.com,Lab Manager,2025-07-02
+USR-0045,ACC-013,Jordan Fischer,jordan.fischer45@zephyrgenomics.example.com,Scientist,2026-02-22
+USR-0046,ACC-013,Fatima Rossi,fatima.rossi46@zephyrgenomics.example.com,Scientist,2025-10-21
+USR-0047,ACC-013,Hannah Tanaka,hannah.tanaka47@zephyrgenomics.example.com,Scientist,2025-12-26
+USR-0048,ACC-013,Fatima Ahmed,fatima.ahmed48@zephyrgenomics.example.com,Scientist,2025-10-07
+USR-0049,ACC-013,Maya Singh,maya.singh49@zephyrgenomics.example.com,Scientist,2025-12-23
+USR-0050,ACC-013,Fatima Garcia,fatima.garcia50@zephyrgenomics.example.com,Bioinformatician,2026-01-19
+USR-0051,ACC-014,Fatima Chen,fatima.chen51@falconlabs.example.com,Lab Manager,2025-11-11
+USR-0052,ACC-014,Priya Patel,priya.patel52@falconlabs.example.com,Lab Manager,2026-06-23
+USR-0053,ACC-014,Iris Garcia,iris.garcia53@falconlabs.example.com,Bioinformatician,2025-12-27
+USR-0054,ACC-014,Iris Osei,iris.osei54@falconlabs.example.com,Scientist,2026-07-04
+USR-0055,ACC-015,Iris Garcia,iris.garcia55@lumenlifesciences.example.com,Bioinformatician,2025-05-07
+USR-0056,ACC-015,Jordan Patel,jordan.patel56@lumenlifesciences.example.com,Scientist,2025-12-06
+USR-0057,ACC-015,Jordan Wang,jordan.wang57@lumenlifesciences.example.com,Scientist,2025-01-12
+USR-0058,ACC-016,Nina Kaur,nina.kaur58@keystonebiologics.example.com,Scientist,2025-11-27
+USR-0059,ACC-016,Hannah Fischer,hannah.fischer59@keystonebiologics.example.com,Lab Manager,2024-11-23
+USR-0060,ACC-016,Maya Lopez,maya.lopez60@keystonebiologics.example.com,Lab Manager,2026-06-13
+USR-0061,ACC-016,Elena Wang,elena.wang61@keystonebiologics.example.com,Scientist,2026-03-04
+USR-0062,ACC-016,Alex Meyer,alex.meyer62@keystonebiologics.example.com,Scientist,2025-06-23
+USR-0063,ACC-017,Nina Fischer,nina.fischer63@mosaicbio.example.com,Lab Manager,2025-07-23
+USR-0064,ACC-017,Jordan Wang,jordan.wang64@mosaicbio.example.com,Admin,2025-02-25
+USR-0065,ACC-017,David Meyer,david.meyer65@mosaicbio.example.com,Scientist,2024-11-05
+USR-0066,ACC-018,Chris Novak,chris.novak66@mosaictherapeutics.example.com,Scientist,2025-10-13
+USR-0067,ACC-018,Fatima Silva,fatima.silva67@mosaictherapeutics.example.com,Scientist,2025-12-22
+USR-0068,ACC-018,Omar Ahmed,omar.ahmed68@mosaictherapeutics.example.com,Scientist,2025-07-13
+USR-0069,ACC-019,Priya Meyer,priya.meyer69@vertexbiologics.example.com,Lab Manager,2026-02-04
+USR-0070,ACC-019,Alex Kim,alex.kim70@vertexbiologics.example.com,Scientist,2025-03-17
+USR-0071,ACC-020,Alex Ahmed,alex.ahmed71@meridianbio.example.com,Lab Manager,2025-04-30
+USR-0072,ACC-020,Victor Ahmed,victor.ahmed72@meridianbio.example.com,Scientist,2025-07-26
+USR-0073,ACC-020,Iris Kim,iris.kim73@meridianbio.example.com,Scientist,2025-10-17
+USR-0074,ACC-020,Lucas Garcia,lucas.garcia74@meridianbio.example.com,Bioinformatician,2025-07-19
+USR-0075,ACC-020,Iris Fischer,iris.fischer75@meridianbio.example.com,Lab Manager,2025-03-08
+USR-0076,ACC-021,Jordan Tanaka,jordan.tanaka76@ionhealth.example.com,Scientist,2025-06-29
+USR-0077,ACC-021,Alex Silva,alex.silva77@ionhealth.example.com,Scientist,2025-03-14
+USR-0078,ACC-022,Iris Silva,iris.silva78@glaciergenomics.example.com,Bioinformatician,2025-11-28
+USR-0079,ACC-022,Sam Fischer,sam.fischer79@glaciergenomics.example.com,Scientist,2025-06-21
+USR-0080,ACC-022,Maya Chen,maya.chen80@glaciergenomics.example.com,Admin,2026-02-15
+USR-0081,ACC-022,Elena Fischer,elena.fischer81@glaciergenomics.example.com,Lab Manager,2025-08-20
+USR-0082,ACC-023,Maya Silva,maya.silva82@umbrapharma.example.com,Admin,2026-05-19
+USR-0083,ACC-023,Iris Fischer,iris.fischer83@umbrapharma.example.com,Scientist,2025-07-07
+USR-0084,ACC-024,Iris Wang,iris.wang84@kestreloncology.example.com,Scientist,2025-07-24
+USR-0085,ACC-024,David Novak,david.novak85@kestreloncology.example.com,Bioinformatician,2025-07-09
+USR-0086,ACC-024,Lucas Ahmed,lucas.ahmed86@kestreloncology.example.com,Bioinformatician,2025-11-06
+USR-0087,ACC-024,Iris Novak,iris.novak87@kestreloncology.example.com,Scientist,2025-10-14
+USR-0088,ACC-024,Lucas Kaur,lucas.kaur88@kestreloncology.example.com,Scientist,2026-03-03
+USR-0089,ACC-024,Nina Kaur,nina.kaur89@kestreloncology.example.com,Scientist,2026-08-10
+USR-0090,ACC-025,Iris Kaur,iris.kaur90@glacierbiologics.example.com,Scientist,2024-12-27
+USR-0091,ACC-025,Sam Osei,sam.osei91@glacierbiologics.example.com,Admin,2025-03-22
+USR-0092,ACC-025,Lucas Garcia,lucas.garcia92@glacierbiologics.example.com,Bioinformatician,2026-06-17
+USR-0093,ACC-025,Victor Chen,victor.chen93@glacierbiologics.example.com,Lab Manager,2026-04-18
+USR-0094,ACC-026,Chris Tanaka,chris.tanaka94@lotuspharma.example.com,Lab Manager,2024-11-25
+USR-0095,ACC-026,Jordan Tanaka,jordan.tanaka95@lotuspharma.example.com,Bioinformatician,2025-09-15
+USR-0096,ACC-027,Iris Patel,iris.patel96@lotustherapeutics.example.com,Lab Manager,2024-11-24
+USR-0097,ACC-027,Fatima Wang,fatima.wang97@lotustherapeutics.example.com,Lab Manager,2026-06-18
+USR-0098,ACC-027,Maya Silva,maya.silva98@lotustherapeutics.example.com,Scientist,2026-08-11
+USR-0099,ACC-027,Priya Tanaka,priya.tanaka99@lotustherapeutics.example.com,Bioinformatician,2025-09-06
+USR-0100,ACC-027,Grace Meyer,grace.meyer100@lotustherapeutics.example.com,Scientist,2025-08-13
+USR-0101,ACC-027,Elena Singh,elena.singh101@lotustherapeutics.example.com,Scientist,2025-09-23
+USR-0102,ACC-027,Nina Osei,nina.osei102@lotustherapeutics.example.com,Admin,2025-12-26
+USR-0103,ACC-027,Victor Ahmed,victor.ahmed103@lotustherapeutics.example.com,Scientist,2026-10-17
+USR-0104,ACC-028,Victor Fischer,victor.fischer104@glacierlabs.example.com,Lab Manager,2026-06-08
+USR-0105,ACC-028,Victor Rossi,victor.rossi105@glacierlabs.example.com,Admin,2024-11-24
+USR-0106,ACC-028,Hannah Ahmed,hannah.ahmed106@glacierlabs.example.com,Scientist,2026-02-18
+USR-0107,ACC-028,Omar Osei,omar.osei107@glacierlabs.example.com,Scientist,2025-02-11
+USR-0108,ACC-028,Grace Fischer,grace.fischer108@glacierlabs.example.com,Admin,2026-08-17
+USR-0109,ACC-028,Omar Ahmed,omar.ahmed109@glacierlabs.example.com,Scientist,2026-09-08
+USR-0110,ACC-029,Iris Fischer,iris.fischer110@harbortherapeutics.example.com,Bioinformatician,2024-12-18
+USR-0111,ACC-029,Grace Wang,grace.wang111@harbortherapeutics.example.com,Lab Manager,2026-02-06
+USR-0112,ACC-029,Sam Garcia,sam.garcia112@harbortherapeutics.example.com,Admin,2026-09-13
+USR-0113,ACC-029,Fatima Silva,fatima.silva113@harbortherapeutics.example.com,Scientist,2026-05-06
+USR-0114,ACC-029,Jordan Fischer,jordan.fischer114@harbortherapeutics.example.com,Scientist,2026-03-29
+USR-0115,ACC-029,David Novak,david.novak115@harbortherapeutics.example.com,Bioinformatician,2025-03-23
+USR-0116,ACC-029,Chris Singh,chris.singh116@harbortherapeutics.example.com,Scientist,2025-12-04
+USR-0117,ACC-029,Lucas Garcia,lucas.garcia117@harbortherapeutics.example.com,Scientist,2026-03-20
+USR-0118,ACC-030,Nina Kaur,nina.kaur118@harborlifesciences.example.com,Admin,2025-10-03
+USR-0119,ACC-030,Jordan Kaur,jordan.kaur119@harborlifesciences.example.com,Scientist,2026-06-05
+USR-0120,ACC-030,Victor Rossi,victor.rossi120@harborlifesciences.example.com,Lab Manager,2026-02-01
+USR-0121,ACC-030,Omar Rossi,omar.rossi121@harborlifesciences.example.com,Scientist,2025-05-06
+USR-0122,ACC-030,Alex Tanaka,alex.tanaka122@harborlifesciences.example.com,Admin,2024-11-05
+USR-0123,ACC-030,Jordan Silva,jordan.silva123@harborlifesciences.example.com,Admin,2024-11-14
+USR-0124,ACC-031,Sam Patel,sam.patel124@harborgenomics.example.com,Admin,2025-04-23
+USR-0125,ACC-031,Maya Garcia,maya.garcia125@harborgenomics.example.com,Scientist,2026-05-24
+USR-0126,ACC-031,Omar Silva,omar.silva126@harborgenomics.example.com,Scientist,2025-04-25
+USR-0127,ACC-031,Hannah Novak,hannah.novak127@harborgenomics.example.com,Bioinformatician,2026-07-15
+USR-0128,ACC-032,Hannah Ahmed,hannah.ahmed128@echolifesciences.example.com,Scientist,2026-02-08
+USR-0129,ACC-032,Victor Silva,victor.silva129@echolifesciences.example.com,Admin,2026-06-08
+USR-0130,ACC-032,Grace Rossi,grace.rossi130@echolifesciences.example.com,Scientist,2026-02-24
+USR-0131,ACC-032,Maya Silva,maya.silva131@echolifesciences.example.com,Scientist,2024-11-10
+USR-0132,ACC-032,Alex Patel,alex.patel132@echolifesciences.example.com,Bioinformatician,2026-04-27
+USR-0133,ACC-032,David Kim,david.kim133@echolifesciences.example.com,Bioinformatician,2026-03-13
+USR-0134,ACC-033,Nina Tanaka,nina.tanaka134@meridianlabs.example.com,Bioinformatician,2026-10-15
+USR-0135,ACC-033,Chris Novak,chris.novak135@meridianlabs.example.com,Admin,2026-01-27
+USR-0136,ACC-033,Elena Garcia,elena.garcia136@meridianlabs.example.com,Lab Manager,2026-03-24
+USR-0137,ACC-033,Alex Rossi,alex.rossi137@meridianlabs.example.com,Bioinformatician,2025-01-07
+USR-0138,ACC-033,Lucas Chen,lucas.chen138@meridianlabs.example.com,Scientist,2026-04-01
+USR-0139,ACC-034,Maya Kim,maya.kim139@ridgelinebiosciences.example.com,Scientist,2025-04-10
+USR-0140,ACC-034,Maya Silva,maya.silva140@ridgelinebiosciences.example.com,Scientist,2026-09-05
+USR-0141,ACC-034,Fatima Silva,fatima.silva141@ridgelinebiosciences.example.com,Lab Manager,2026-06-04
+USR-0142,ACC-034,Iris Kaur,iris.kaur142@ridgelinebiosciences.example.com,Scientist,2025-03-31
+USR-0143,ACC-034,Victor Kim,victor.kim143@ridgelinebiosciences.example.com,Bioinformatician,2024-12-29
+USR-0144,ACC-035,Sam Ahmed,sam.ahmed144@keystonebiosciences.example.com,Lab Manager,2025-04-02
+USR-0145,ACC-035,Lucas Kaur,lucas.kaur145@keystonebiosciences.example.com,Admin,2025-12-11
+USR-0146,ACC-035,Victor Meyer,victor.meyer146@keystonebiosciences.example.com,Scientist,2026-07-05
+USR-0147,ACC-036,David Meyer,david.meyer147@zephyrbiologics.example.com,Scientist,2025-07-04
+USR-0148,ACC-036,Lucas Silva,lucas.silva148@zephyrbiologics.example.com,Scientist,2025-09-28
+USR-0149,ACC-036,Hannah Tanaka,hannah.tanaka149@zephyrbiologics.example.com,Lab Manager,2026-04-15
+USR-0150,ACC-036,Iris Kim,iris.kim150@zephyrbiologics.example.com,Scientist,2026-05-09
+USR-0151,ACC-036,Hannah Garcia,hannah.garcia151@zephyrbiologics.example.com,Lab Manager,2026-05-08
+USR-0152,ACC-036,Priya Tanaka,priya.tanaka152@zephyrbiologics.example.com,Lab Manager,2025-09-26
+USR-0153,ACC-037,Hannah Patel,hannah.patel153@meridianoncology.example.com,Admin,2025-12-02
+USR-0154,ACC-037,Grace Garcia,grace.garcia154@meridianoncology.example.com,Lab Manager,2026-03-24
+USR-0155,ACC-037,Iris Wang,iris.wang155@meridianoncology.example.com,Bioinformatician,2025-02-23
+USR-0156,ACC-037,Grace Garcia,grace.garcia156@meridianoncology.example.com,Bioinformatician,2026-02-25
+USR-0157,ACC-037,Hannah Chen,hannah.chen157@meridianoncology.example.com,Lab Manager,2026-01-25
+USR-0158,ACC-037,Alex Singh,alex.singh158@meridianoncology.example.com,Scientist,2025-09-28
+USR-0159,ACC-038,Elena Novak,elena.novak159@harborbio.example.com,Lab Manager,2026-07-13
+USR-0160,ACC-038,Sam Chen,sam.chen160@harborbio.example.com,Scientist,2026-03-02
+USR-0161,ACC-038,Omar Meyer,omar.meyer161@harborbio.example.com,Scientist,2025-08-09
+USR-0162,ACC-038,Fatima Tanaka,fatima.tanaka162@harborbio.example.com,Bioinformatician,2025-02-10
+USR-0163,ACC-039,Priya Novak,priya.novak163@solacepharma.example.com,Scientist,2026-08-31
+USR-0164,ACC-039,Jordan Ahmed,jordan.ahmed164@solacepharma.example.com,Scientist,2025-05-16
+USR-0165,ACC-040,Hannah Ahmed,hannah.ahmed165@prairiegenomics.example.com,Scientist,2026-06-12
+USR-0166,ACC-040,Grace Meyer,grace.meyer166@prairiegenomics.example.com,Scientist,2025-02-27
+USR-0167,ACC-040,Iris Fischer,iris.fischer167@prairiegenomics.example.com,Scientist,2025-01-16
+USR-0168,ACC-040,Priya Chen,priya.chen168@prairiegenomics.example.com,Scientist,2026-04-11
+USR-0169,ACC-040,Chris Fischer,chris.fischer169@prairiegenomics.example.com,Scientist,2025-03-11

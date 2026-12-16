@@ -1,0 +1,205 @@
+version: 2
+
+# Semantic layer / metrics store (dbt Semantic Layer, dbt >= 1.5).
+# One definition per metric, so Sigma / Looker / Tableau and analysts all
+# read the same numbers. Grain notes are on each semantic model.
+#
+# Definitions (all computed from synthetic data — see data/README.md):
+# - WAU: distinct users with >= 1 product event in a 7-day window.
+#   The semantic-layer measure is count-distinct users; BI tools apply the
+#   7-day window. Do NOT sum DAU — that double-counts users.
+# - Experiment throughput: experiments completed per day (sum of the
+#   is_experiment_completed flag on product events).
+# - AI eval pass rate: eval passes / total AI runs.
+# - GTM pipeline coverage: open pipeline / monthly quota (quota = quarterly
+#   quota / 3; see mart_gtm_pipeline for the documented approximation).
+# - Cost per AI run: total AI cost / total AI runs.
+
+semantic_models:
+  - name: product_events
+    description: "One row per synthetic product event. Grain for adoption and throughput metrics."
+    model: ref('stg_product_events')
+    defaults:
+      agg_time_dimension: event_date
+    entities:
+      - name: user
+        type: primary
+        expr: user_id
+      - name: account
+        type: foreign
+        expr: account_id
+    dimensions:
+      - name: event_date
+        type: time
+        type_params:
+          time_granularity: day
+      - name: event_name
+        type: categorical
+      - name: account_id
+        type: categorical
+      - name: user_id
+        type: categorical
+    measures:
+      - name: distinct_users
+        description: "Distinct users in the period (WAU when grouped over a 7-day window)."
+        agg: count_distinct
+        expr: user_id
+      - name: event_count
+        description: "Number of product events."
+        agg: count
+        expr: event_id
+      - name: experiments_completed_count
+        description: "Experiments completed (sum of is_experiment_completed)."
+        agg: sum
+        expr: is_experiment_completed
+      - name: experiments_created_count
+        description: "Experiments created (sum of is_experiment_created)."
+        agg: sum
+        expr: is_experiment_created
+
+  - name: ai_agent_runs
+    description: "One row per synthetic AI agent run. Grain for AI telemetry metrics."
+    model: ref('stg_ai_agent_runs')
+    defaults:
+      agg_time_dimension: run_date
+    entities:
+      - name: run
+        type: primary
+        expr: run_id
+      - name: account
+        type: foreign
+        expr: account_id
+    dimensions:
+      - name: run_date
+        type: time
+        type_params:
+          time_granularity: day
+      - name: agent_name
+        type: categorical
+      - name: model_name
+        type: categorical
+      - name: account_id
+        type: categorical
+    measures:
+      - name: run_count
+        description: "Number of AI agent runs."
+        agg: count
+        expr: run_id
+      - name: eval_pass_count
+        description: "AI runs that passed evaluation."
+        agg: sum
+        expr: eval_pass_int
+      - name: total_ai_cost
+        description: "Total AI cost in USD."
+        agg: sum
+        expr: cost_usd
+      - name: total_tokens
+        description: "Total tokens (prompt + completion)."
+        agg: sum
+        expr: total_tokens
+
+  - name: gtm_pipeline
+    description: "One row per account per month from mart_gtm_pipeline. Grain for GTM coverage."
+    model: ref('mart_gtm_pipeline')
+    defaults:
+      agg_time_dimension: pipeline_month
+    entities:
+      - name: account
+        type: primary
+        expr: account_id
+    dimensions:
+      - name: pipeline_month
+        type: time
+        type_params:
+          time_granularity: month
+      - name: segment
+        type: categorical
+      - name: account_id
+        type: categorical
+    measures:
+      - name: open_pipeline_amount
+        description: "Open pipeline in USD."
+        agg: sum
+        expr: open_pipeline_usd
+      - name: monthly_quota_amount
+        description: "Monthly quota in USD (quarterly quota / 3)."
+        agg: sum
+        expr: monthly_quota_usd
+      - name: closed_won_amount
+        description: "Closed-won amount in USD."
+        agg: sum
+        expr: closed_won_usd
+
+metrics:
+  - name: wau
+    description: "Weekly active users: distinct users with >= 1 product event in a 7-day window. Evaluate over 7 days; do not sum DAU."
+    label: "Weekly Active Users (WAU)"
+    type: simple
+    type_params:
+      measure: distinct_users
+
+  - name: experiment_throughput
+    description: "Experiments completed per period."
+    label: "Experiment Throughput"
+    type: simple
+    type_params:
+      measure: experiments_completed_count
+
+  - name: ai_runs_total
+    description: "Total AI agent runs in the period."
+    label: "AI Runs"
+    type: simple
+    type_params:
+      measure: run_count
+
+  - name: ai_eval_passes
+    description: "AI runs that passed evaluation in the period."
+    label: "AI Eval Passes"
+    type: simple
+    type_params:
+      measure: eval_pass_count
+
+  - name: ai_eval_pass_rate
+    description: "Share of AI runs passing evaluation: eval passes / total runs."
+    label: "AI Eval Pass Rate"
+    type: ratio
+    type_params:
+      numerator: ai_eval_passes
+      denominator: ai_runs_total
+
+  - name: ai_total_cost
+    description: "Total AI cost in USD in the period."
+    label: "AI Total Cost"
+    type: simple
+    type_params:
+      measure: total_ai_cost
+
+  - name: cost_per_ai_run
+    description: "Average cost per AI run: total AI cost / total runs."
+    label: "Cost per AI Run"
+    type: ratio
+    type_params:
+      numerator: ai_total_cost
+      denominator: ai_runs_total
+
+  - name: open_pipeline
+    description: "Open pipeline in USD in the period."
+    label: "Open Pipeline"
+    type: simple
+    type_params:
+      measure: open_pipeline_amount
+
+  - name: monthly_quota
+    description: "Monthly quota in USD (quarterly quota / 3)."
+    label: "Monthly Quota"
+    type: simple
+    type_params:
+      measure: monthly_quota_amount
+
+  - name: gtm_pipeline_coverage
+    description: "GTM pipeline coverage: open pipeline / monthly quota. >1x means the pipeline covers the month's quota."
+    label: "GTM Pipeline Coverage"
+    type: ratio
+    type_params:
+      numerator: open_pipeline
+      denominator: monthly_quota

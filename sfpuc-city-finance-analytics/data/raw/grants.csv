@@ -1,0 +1,11 @@
+grant_id,grant_name,grantor,fund_id,award_amount_usd,start_month,end_month,status
+G-001,Regional Water Quality Improvement Grant,State Water Quality Trust (fictional),GRF,4000000.00,2025-07,2026-06,active
+G-002,Infrastructure Resilience Grant,State Infrastructure Resilience Office (fictional),GRF,3200000.00,2025-07,2026-06,active
+G-003,Community Development Block Grant,Federal Community Development Agency (fictional),GRF,2500000.00,2025-07,2026-06,active
+G-004,Green Energy Transition Grant,State Clean Energy Fund (fictional),GRF,1800000.00,2025-07,2026-06,active
+G-005,Urban Forestry & Parks Grant,Aldervale Community Foundation (fictional),GRF,650000.00,2025-07,2026-06,active
+G-006,Flood Mitigation Grant,State Flood Control Board (fictional),GRF,2900000.00,2025-07,2026-06,active
+G-007,Workforce Development Grant,Regional Workforce Partnership (fictional),GRF,420000.00,2025-07,2026-06,active
+G-008,Recycled Water Expansion Grant,State Water Recycling Program (fictional),GRF,1500000.00,2025-07,2026-06,active
+G-009,Stormwater Capture Grant,State Stormwater Program (fictional),GRF,1100000.00,2025-07,2026-06,active
+G-010,Emergency Communications Upgrade Grant,State Emergency Services Fund (fictional),GRF,950000.00,2025-07,2026-06,active

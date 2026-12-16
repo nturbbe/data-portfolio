@@ -1,0 +1,32 @@
+# EXAMPLE profile — copy to profiles.yml and fill in YOUR values.
+# NEVER commit a profiles.yml containing real Snowflake credentials.
+# Snowflake auth: use key-pair auth or SSO (externalbrowser) — do not
+# paste a password into this file. The `prod` target needs the
+# dbt-snowflake adapter installed (pip install dbt-snowflake); it is NOT
+# installed in the local dev venv, so `prod` has NOT been executed here.
+# See README.md "Verification status" for what was actually run.
+benchling_biotech_analytics:
+  target: dev
+  outputs:
+    # Local run — no credentials needed. Default target.
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      # No `extensions:` block — see profiles.yml: nothing reads parquet.
+      threads: 4
+    # Production target — Snowflake. Replace the placeholders.
+    # Requires: pip install dbt-snowflake
+    prod:
+      type: snowflake
+      account: YOUR_SNOWFLAKE_ACCOUNT        # e.g. xy12345.us-east-1
+      user: YOUR_SNOWFLAKE_USER
+      role: TRANSFORMER                      # see docs/governance.md RBAC
+      database: BENCHLING_ANALYTICS
+      warehouse: TRANSFORMING_WH
+      schema: ANALYTICS
+      threads: 4
+      # Key-pair auth (recommended over passwords):
+      # private_key_path: /path/to/rsa_key.p8   # NOT in this repo
+      # private_key_passphrase: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PASSPHRASE') }}"
+      # Or SSO:
+      # authenticator: externalbrowser

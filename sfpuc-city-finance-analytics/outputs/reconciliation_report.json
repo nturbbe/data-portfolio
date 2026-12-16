@@ -1,0 +1,101 @@
+{
+  "controls": [
+    {
+      "control": "C1_budget_revision",
+      "rows_checked": 11,
+      "exceptions": [],
+      "status": "PASS"
+    },
+    {
+      "control": "C2_fund_balance",
+      "rows_checked": 6,
+      "exceptions": [],
+      "status": "PASS",
+      "detail": {
+        "CPF": {
+          "beginning": 15000000.0,
+          "revenue": 34100238.86,
+          "expenditure": 37889154.29,
+          "ending": 11211084.57
+        },
+        "GF": {
+          "beginning": 8200000.0,
+          "revenue": 12350253.91,
+          "expenditure": 12108092.07,
+          "ending": 8442161.84
+        },
+        "GRF": {
+          "beginning": 2100000.0,
+          "revenue": 1555890.01,
+          "expenditure": 1555890.01,
+          "ending": 2100000.0
+        },
+        "PEF": {
+          "beginning": 7400000.0,
+          "revenue": 16915190.2,
+          "expenditure": 16264605.96,
+          "ending": 8050584.24
+        },
+        "WEF": {
+          "beginning": 12500000.0,
+          "revenue": 24192973.77,
+          "expenditure": 23040927.4,
+          "ending": 13652046.37
+        },
+        "WWF": {
+          "beginning": 9800000.0,
+          "revenue": 17836137.6,
+          "expenditure": 17316638.45,
+          "ending": 10319499.15
+        }
+      }
+    },
+    {
+      "control": "C3_po_payments",
+      "rows_checked": 60,
+      "exceptions": [
+        "PO-014",
+        "PO-037"
+      ],
+      "expected_exceptions": [
+        "PO-014",
+        "PO-037"
+      ],
+      "status": "PASS"
+    },
+    {
+      "control": "C4_grant_draws",
+      "rows_checked": 10,
+      "exceptions": [
+        "G-010"
+      ],
+      "expected_exceptions": [
+        "G-010"
+      ],
+      "status": "PASS"
+    },
+    {
+      "control": "C5_capital_spend",
+      "rows_checked": 12,
+      "exceptions": [
+        "CP-011"
+      ],
+      "expected_exceptions": [
+        "CP-011"
+      ],
+      "status": "PASS"
+    },
+    {
+      "control": "C6_actuals_tie_out",
+      "rows_checked": 132,
+      "raw_total_usd": 74433808.18,
+      "mart_total_usd": 74433808.18,
+      "difference_usd": 0.0,
+      "exceptions": [],
+      "status": "PASS"
+    }
+  ],
+  "controls_passed": 6,
+  "controls_total": 6,
+  "reconciliation_rate": 1.0
+}

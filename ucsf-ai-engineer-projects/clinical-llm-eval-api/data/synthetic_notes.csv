@@ -1,0 +1,775 @@
+note_id,note_text,department,request_type,priority,beds_needed,follow_up_days
+SYN-N001,"Ops note SYN-N001 | 2026-11-23 08:00 | Patient SYN-P655
+Department: Surgery
+Request: bed_request
+Priority: urgent
+Beds needed: 2
+Follow up in 1 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",surgery,bed_request,urgent,2,1
+SYN-N002,"Ops note SYN-N002 | 2026-11-09 08:00 | Patient SYN-P559
+Department: Surgery
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",surgery,transfer_request,routine,1,
+SYN-N003,"Ops note SYN-N003 | 2026-11-09 08:00 | Patient SYN-P028
+Department: Orthopedics
+Request: discharge_planning
+Priority: urgent
+Follow up in 5 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",orthopedics,discharge_planning,urgent,,5
+SYN-N004,"Ops note SYN-N004 | 2026-11-08 08:00 | Patient SYN-P285
+Department: Surgery
+Request: discharge_planning
+Priority: urgent
+Follow up in 2 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",surgery,discharge_planning,urgent,,2
+SYN-N005,"Ops note SYN-N005 | 2026-11-10 08:00 | Patient SYN-P345
+Department: Surgery
+Request: bed_request
+Priority: routine
+Beds needed: 3
+Follow up in 7 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",surgery,bed_request,routine,3,7
+SYN-N006,"Ops note SYN-N006 | 2026-11-11 08:00 | Patient SYN-P748
+Department: Cardiology
+Request: transfer_request
+Priority: routine
+Beds needed: 4
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",cardiology,transfer_request,routine,4,
+SYN-N007,"Ops note SYN-N007 | 2026-11-09 08:00 | Patient SYN-P634
+Department: Oncology
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",oncology,transfer_request,routine,1,
+SYN-N008,"Ops note SYN-N008 | 2026-11-07 08:00 | Patient SYN-P082
+Department: Emergency
+Request: bed_request
+Priority: routine
+Beds needed: 4
+Follow up in 3 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",emergency,bed_request,routine,4,3
+SYN-N009,"Ops note SYN-N009 | 2026-11-21 08:00 | Patient SYN-P215
+Department: Pediatrics
+Request: equipment_request
+Priority: urgent
+Follow up in 1 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",pediatrics,equipment_request,urgent,,1
+SYN-N010,"Ops note SYN-N010 | 2026-11-09 08:00 | Patient SYN-P547
+Department: Pediatrics
+Request: discharge_planning
+Priority: routine
+Follow up in 7 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",pediatrics,discharge_planning,routine,,7
+SYN-N011,"Ops note SYN-N011 | 2026-11-10 08:00 | Patient SYN-P864
+Department: Surgery
+Request: discharge_planning
+Priority: urgent
+Follow up in 5 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: Two beds were requested last week for a different unit.",surgery,discharge_planning,urgent,,5
+SYN-N012,"Ops note SYN-N012 | 2026-11-06 08:00 | Patient SYN-P898
+Department: Pediatrics
+Request: equipment_request
+Priority: routine
+Follow up in 5 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.
+Note: The team noted 3 beds were freed yesterday on another unit.",pediatrics,equipment_request,routine,,5
+SYN-N013,"Ops note SYN-N013 | 2026-11-13 08:00 | Patient SYN-P763
+Department: Orthopedics
+Request: transfer_request
+Priority: routine
+Beds needed: 4
+Follow up in 5 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: The team noted 3 beds were freed yesterday on another unit.",orthopedics,transfer_request,routine,4,5
+SYN-N014,"Ops note SYN-N014 | 2026-11-07 08:00 | Patient SYN-P522
+Department: Cardiology
+Request: bed_request
+Priority: urgent
+Beds needed: 1
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",cardiology,bed_request,urgent,1,
+SYN-N015,"Ops note SYN-N015 | 2026-11-29 08:00 | Patient SYN-P433
+Department: Orthopedics
+Request: bed_request
+Priority: routine
+Beds needed: 4
+Follow up in 7 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",orthopedics,bed_request,routine,4,7
+SYN-N016,"Ops note SYN-N016 | 2026-11-05 08:00 | Patient SYN-P697
+Department: Pediatrics
+Request: bed_request
+Priority: urgent
+Beds needed: 3
+Follow up in 3 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.
+Note: The team noted 3 beds were freed yesterday on another unit.",pediatrics,bed_request,urgent,3,3
+SYN-N017,"Ops note SYN-N017 | 2026-11-05 08:00 | Patient SYN-P465
+Department: Surgery
+Request: equipment_request
+Priority: emergent
+Follow up in 7 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",surgery,equipment_request,emergent,,7
+SYN-N018,"Ops note SYN-N018 | 2026-11-19 08:00 | Patient SYN-P306
+Department: Pediatrics
+Request: transfer_request
+Priority: urgent
+Beds needed: 2
+Follow up in 2 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",pediatrics,transfer_request,urgent,2,2
+SYN-N019,"Ops note SYN-N019 | 2026-11-13 08:00 | Patient SYN-P945
+Department: Orthopedics
+Request: bed_request
+Priority: urgent
+Beds needed: 4
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",orthopedics,bed_request,urgent,4,
+SYN-N020,"Ops note SYN-N020 | 2026-11-04 08:00 | Patient SYN-P852
+Department: Oncology
+Request: discharge_planning
+Priority: routine
+Follow up in 1 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",oncology,discharge_planning,routine,,1
+SYN-N021,"Ops note SYN-N021 | 2026-11-07 08:00 | Patient SYN-P836
+Department: Surgery
+Request: transfer_request
+Priority: urgent
+Beds needed: 2
+Follow up in 7 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: Two beds were requested last week for a different unit.",surgery,transfer_request,urgent,2,7
+SYN-N022,"Ops note SYN-N022 | 2026-11-23 08:00 | Patient SYN-P434
+Department: Emergency
+Request: transfer_request
+Priority: urgent
+Beds needed: 2
+Follow up in 5 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",emergency,transfer_request,urgent,2,5
+SYN-N023,"Ops note SYN-N023 | 2026-11-02 08:00 | Patient SYN-P449
+Department: Orthopedics
+Request: staffing_request
+Priority: routine
+Follow up in 3 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",orthopedics,staffing_request,routine,,3
+SYN-N024,"Ops note SYN-N024 | 2026-11-09 08:00 | Patient SYN-P236
+Department: Orthopedics
+Request: discharge_planning
+Priority: routine
+Follow up in 1 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: An unrelated urgent case was discussed at handover earlier today.",orthopedics,discharge_planning,routine,,1
+SYN-N025,"Ops note SYN-N025 | 2026-11-19 08:00 | Patient SYN-P881
+Department: Oncology
+Request: bed_request
+Priority: routine
+Beds needed: 3
+Follow up in 2 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.
+Note: Two beds were requested last week for a different unit.",oncology,bed_request,routine,3,2
+SYN-N026,"Ops note SYN-N026 | 2026-11-05 08:00 | Patient SYN-P591
+Department: Cardiology
+Request: discharge_planning
+Priority: urgent
+Follow up in 2 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: Yesterday's emergent case on another ward has already been resolved.",cardiology,discharge_planning,urgent,,2
+SYN-N027,"Ops note SYN-N027 | 2026-11-03 08:00 | Patient SYN-P363
+Department: Cardiology
+Request: staffing_request
+Priority: routine
+Follow up in 1 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",cardiology,staffing_request,routine,,1
+SYN-N028,"Ops note SYN-N028 | 2026-11-15 08:00 | Patient SYN-P348
+Department: Surgery
+Request: discharge_planning
+Priority: routine
+Follow up in 2 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: Yesterday's emergent case on another ward has already been resolved.",surgery,discharge_planning,routine,,2
+SYN-N029,"Ops note SYN-N029 | 2026-11-03 08:00 | Patient SYN-P256
+Department: Surgery
+Request: staffing_request
+Priority: urgent
+Follow up in 1 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",surgery,staffing_request,urgent,,1
+SYN-N030,"Ops note SYN-N030 | 2026-11-17 08:00 | Patient SYN-P554
+Department: Surgery
+Request: bed_request
+Priority: emergent
+Beds needed: 2
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",surgery,bed_request,emergent,2,
+SYN-N031,"Ops note SYN-N031 | 2026-11-27 08:00 | Patient SYN-P886
+Department: Cardiology
+Request: bed_request
+Priority: routine
+Beds needed: 1
+Follow up in 3 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",cardiology,bed_request,routine,1,3
+SYN-N032,"Ops note SYN-N032 | 2026-11-11 08:00 | Patient SYN-P293
+Department: Cardiology
+Request: transfer_request
+Priority: urgent
+Beds needed: 4
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: An unrelated urgent case was discussed at handover earlier today.",cardiology,transfer_request,urgent,4,
+SYN-N033,"Ops note SYN-N033 | 2026-11-20 08:00 | Patient SYN-P594
+Department: Pediatrics
+Request: transfer_request
+Priority: routine
+Beds needed: 3
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",pediatrics,transfer_request,routine,3,
+SYN-N034,"Ops note SYN-N034 | 2026-11-04 08:00 | Patient SYN-P942
+Department: Orthopedics
+Request: discharge_planning
+Priority: routine
+Follow up in 2 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",orthopedics,discharge_planning,routine,,2
+SYN-N035,"Ops note SYN-N035 | 2026-11-20 08:00 | Patient SYN-P692
+Department: Emergency
+Request: staffing_request
+Priority: routine
+Follow up in 2 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",emergency,staffing_request,routine,,2
+SYN-N036,"Ops note SYN-N036 | 2026-11-10 08:00 | Patient SYN-P635
+Department: Surgery
+Request: staffing_request
+Priority: urgent
+Follow up in 3 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.
+Note: A similar request was reviewed 5 days ago and closed.",surgery,staffing_request,urgent,,3
+SYN-N037,"Ops note SYN-N037 | 2026-11-12 08:00 | Patient SYN-P245
+Department: Oncology
+Request: staffing_request
+Priority: routine
+Follow up in 5 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",oncology,staffing_request,routine,,5
+SYN-N038,"Ops note SYN-N038 | 2026-11-08 08:00 | Patient SYN-P959
+Department: Surgery
+Request: bed_request
+Priority: routine
+Beds needed: 1
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",surgery,bed_request,routine,1,
+SYN-N039,"Ops note SYN-N039 | 2026-11-28 08:00 | Patient SYN-P136
+Department: Oncology
+Request: bed_request
+Priority: emergent
+Beds needed: 3
+Follow up in 5 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",oncology,bed_request,emergent,3,5
+SYN-N040,"Ops note SYN-N040 | 2026-11-06 08:00 | Patient SYN-P310
+Department: Orthopedics
+Request: transfer_request
+Priority: routine
+Beds needed: 3
+Follow up in 1 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: An unrelated urgent case was discussed at handover earlier today.",orthopedics,transfer_request,routine,3,1
+SYN-N041,"Ops note SYN-N041 | 2026-11-08 08:00 | Patient SYN-P761
+Department: Orthopedics
+Request: discharge_planning
+Priority: routine
+Follow up in 3 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",orthopedics,discharge_planning,routine,,3
+SYN-N042,"Ops note SYN-N042 | 2026-11-15 08:00 | Patient SYN-P874
+Department: Oncology
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",oncology,transfer_request,routine,1,
+SYN-N043,"Ops note SYN-N043 | 2026-11-07 08:00 | Patient SYN-P046
+Department: Surgery
+Request: equipment_request
+Priority: urgent
+Follow up in 3 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",surgery,equipment_request,urgent,,3
+SYN-N044,"Ops note SYN-N044 | 2026-11-24 08:00 | Patient SYN-P565
+Department: Pediatrics
+Request: staffing_request
+Priority: urgent
+Summary: Cover is needed for the upcoming shift rotation on the unit.",pediatrics,staffing_request,urgent,,
+SYN-N045,"Ops note SYN-N045 | 2026-11-06 08:00 | Patient SYN-P559
+Department: Surgery
+Request: equipment_request
+Priority: urgent
+Summary: A replacement unit is needed on the ward; the current one is out of service.
+Note: A similar request was reviewed 5 days ago and closed.",surgery,equipment_request,urgent,,
+SYN-N046,"Ops note SYN-N046 | 2026-11-13 08:00 | Patient SYN-P921
+Department: Surgery
+Request: equipment_request
+Priority: routine
+Follow up in 1 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",surgery,equipment_request,routine,,1
+SYN-N047,"Ops note SYN-N047 | 2026-11-15 08:00 | Patient SYN-P906
+Department: Cardiology
+Request: transfer_request
+Priority: urgent
+Beds needed: 2
+Follow up in 2 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: A similar request was reviewed 5 days ago and closed.",cardiology,transfer_request,urgent,2,2
+SYN-N048,"Ops note SYN-N048 | 2026-11-14 08:00 | Patient SYN-P802
+Department: Cardiology
+Request: discharge_planning
+Priority: routine
+Follow up in 1 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",cardiology,discharge_planning,routine,,1
+SYN-N049,"Ops note SYN-N049 | 2026-11-11 08:00 | Patient SYN-P880
+Department: Cardiology
+Request: discharge_planning
+Priority: routine
+Follow up in 3 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",cardiology,discharge_planning,routine,,3
+SYN-N050,"Ops note SYN-N050 | 2026-11-12 08:00 | Patient SYN-P893
+Department: Emergency
+Request: discharge_planning
+Priority: routine
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: An unrelated urgent case was discussed at handover earlier today.",emergency,discharge_planning,routine,,
+SYN-N051,"Ops note SYN-N051 | 2026-11-12 08:00 | Patient SYN-P991
+Department: Oncology
+Request: equipment_request
+Priority: urgent
+Follow up in 7 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",oncology,equipment_request,urgent,,7
+SYN-N052,"Ops note SYN-N052 | 2026-11-05 08:00 | Patient SYN-P119
+Department: Oncology
+Request: discharge_planning
+Priority: urgent
+Follow up in 1 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",oncology,discharge_planning,urgent,,1
+SYN-N053,"Ops note SYN-N053 | 2026-11-14 08:00 | Patient SYN-P354
+Department: Pediatrics
+Request: equipment_request
+Priority: routine
+Follow up in 1 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",pediatrics,equipment_request,routine,,1
+SYN-N054,"Ops note SYN-N054 | 2026-11-23 08:00 | Patient SYN-P195
+Department: Oncology
+Request: bed_request
+Priority: urgent
+Beds needed: 1
+Follow up in 7 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",oncology,bed_request,urgent,1,7
+SYN-N055,"Ops note SYN-N055 | 2026-11-23 08:00 | Patient SYN-P760
+Department: Pediatrics
+Request: discharge_planning
+Priority: routine
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",pediatrics,discharge_planning,routine,,
+SYN-N056,"Ops note SYN-N056 | 2026-11-12 08:00 | Patient SYN-P639
+Department: Oncology
+Request: bed_request
+Priority: urgent
+Beds needed: 3
+Follow up in 5 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",oncology,bed_request,urgent,3,5
+SYN-N057,"Ops note SYN-N057 | 2026-11-23 08:00 | Patient SYN-P303
+Department: Orthopedics
+Request: discharge_planning
+Priority: routine
+Follow up in 5 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",orthopedics,discharge_planning,routine,,5
+SYN-N058,"Ops note SYN-N058 | 2026-11-15 08:00 | Patient SYN-P179
+Department: Orthopedics
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Follow up in 2 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",orthopedics,transfer_request,routine,1,2
+SYN-N059,"Ops note SYN-N059 | 2026-11-18 08:00 | Patient SYN-P622
+Department: Pediatrics
+Request: equipment_request
+Priority: routine
+Follow up in 2 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",pediatrics,equipment_request,routine,,2
+SYN-N060,"Ops note SYN-N060 | 2026-11-12 08:00 | Patient SYN-P923
+Department: Pediatrics
+Request: discharge_planning
+Priority: urgent
+Follow up in 7 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: The team noted 3 beds were freed yesterday on another unit.",pediatrics,discharge_planning,urgent,,7
+SYN-N061,"Ops note SYN-N061 | 2026-11-03 08:00 | Patient SYN-P689
+Department: Oncology
+Request: discharge_planning
+Priority: urgent
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: Yesterday's emergent case on another ward has already been resolved.",oncology,discharge_planning,urgent,,
+SYN-N062,"Ops note SYN-N062 | 2026-11-24 08:00 | Patient SYN-P626
+Department: Surgery
+Request: staffing_request
+Priority: routine
+Follow up in 2 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",surgery,staffing_request,routine,,2
+SYN-N063,"Ops note SYN-N063 | 2026-11-26 08:00 | Patient SYN-P507
+Department: Cardiology
+Request: discharge_planning
+Priority: routine
+Follow up in 1 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",cardiology,discharge_planning,routine,,1
+SYN-N064,"Ops note SYN-N064 | 2026-11-16 08:00 | Patient SYN-P181
+Department: Pediatrics
+Request: transfer_request
+Priority: routine
+Beds needed: 2
+Follow up in 1 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: Yesterday's emergent case on another ward has already been resolved.",pediatrics,transfer_request,routine,2,1
+SYN-N065,"Ops note SYN-N065 | 2026-11-15 08:00 | Patient SYN-P684
+Department: Orthopedics
+Request: transfer_request
+Priority: urgent
+Beds needed: 4
+Follow up in 7 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",orthopedics,transfer_request,urgent,4,7
+SYN-N066,"Ops note SYN-N066 | 2026-11-26 08:00 | Patient SYN-P562
+Department: Cardiology
+Request: discharge_planning
+Priority: urgent
+Follow up in 3 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: A similar request was reviewed 5 days ago and closed.",cardiology,discharge_planning,urgent,,3
+SYN-N067,"Ops note SYN-N067 | 2026-11-24 08:00 | Patient SYN-P785
+Department: Orthopedics
+Request: staffing_request
+Priority: urgent
+Follow up in 1 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.
+Note: A similar request was reviewed 5 days ago and closed.",orthopedics,staffing_request,urgent,,1
+SYN-N068,"Ops note SYN-N068 | 2026-11-24 08:00 | Patient SYN-P344
+Department: Oncology
+Request: transfer_request
+Priority: routine
+Beds needed: 2
+Follow up in 2 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: Yesterday's emergent case on another ward has already been resolved.",oncology,transfer_request,routine,2,2
+SYN-N069,"Ops note SYN-N069 | 2026-11-14 08:00 | Patient SYN-P418
+Department: Oncology
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Follow up in 5 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",oncology,transfer_request,routine,1,5
+SYN-N070,"Ops note SYN-N070 | 2026-11-11 08:00 | Patient SYN-P599
+Department: Pediatrics
+Request: bed_request
+Priority: emergent
+Beds needed: 4
+Follow up in 3 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",pediatrics,bed_request,emergent,4,3
+SYN-N071,"Ops note SYN-N071 | 2026-11-15 08:00 | Patient SYN-P874
+Department: Cardiology
+Request: transfer_request
+Priority: urgent
+Beds needed: 2
+Follow up in 3 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",cardiology,transfer_request,urgent,2,3
+SYN-N072,"Ops note SYN-N072 | 2026-11-21 08:00 | Patient SYN-P399
+Department: Oncology
+Request: staffing_request
+Priority: urgent
+Follow up in 2 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",oncology,staffing_request,urgent,,2
+SYN-N073,"Ops note SYN-N073 | 2026-11-15 08:00 | Patient SYN-P929
+Department: Cardiology
+Request: transfer_request
+Priority: urgent
+Beds needed: 1
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: Yesterday's emergent case on another ward has already been resolved.",cardiology,transfer_request,urgent,1,
+SYN-N074,"Ops note SYN-N074 | 2026-11-12 08:00 | Patient SYN-P187
+Department: Surgery
+Request: equipment_request
+Priority: routine
+Follow up in 3 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",surgery,equipment_request,routine,,3
+SYN-N075,"Ops note SYN-N075 | 2026-11-02 08:00 | Patient SYN-P389
+Department: Oncology
+Request: staffing_request
+Priority: routine
+Summary: Cover is needed for the upcoming shift rotation on the unit.",oncology,staffing_request,routine,,
+SYN-N076,"Ops note SYN-N076 | 2026-11-26 08:00 | Patient SYN-P054
+Department: Oncology
+Request: discharge_planning
+Priority: urgent
+Follow up in 1 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: The team noted 3 beds were freed yesterday on another unit.",oncology,discharge_planning,urgent,,1
+SYN-N077,"Ops note SYN-N077 | 2026-11-20 08:00 | Patient SYN-P205
+Department: Surgery
+Request: transfer_request
+Priority: routine
+Beds needed: 2
+Follow up in 1 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",surgery,transfer_request,routine,2,1
+SYN-N078,"Ops note SYN-N078 | 2026-11-21 08:00 | Patient SYN-P477
+Department: Pediatrics
+Request: equipment_request
+Priority: urgent
+Summary: A replacement unit is needed on the ward; the current one is out of service.",pediatrics,equipment_request,urgent,,
+SYN-N079,"Ops note SYN-N079 | 2026-11-02 08:00 | Patient SYN-P736
+Department: Surgery
+Request: discharge_planning
+Priority: emergent
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",surgery,discharge_planning,emergent,,
+SYN-N080,"Ops note SYN-N080 | 2026-11-20 08:00 | Patient SYN-P590
+Department: Pediatrics
+Request: staffing_request
+Priority: routine
+Follow up in 1 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",pediatrics,staffing_request,routine,,1
+SYN-N081,"Ops note SYN-N081 | 2026-11-27 08:00 | Patient SYN-P643
+Department: Emergency
+Request: bed_request
+Priority: urgent
+Beds needed: 3
+Follow up in 7 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.
+Note: Two beds were requested last week for a different unit.",emergency,bed_request,urgent,3,7
+SYN-N082,"Ops note SYN-N082 | 2026-11-18 08:00 | Patient SYN-P802
+Department: Surgery
+Request: equipment_request
+Priority: routine
+Follow up in 1 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",surgery,equipment_request,routine,,1
+SYN-N083,"Ops note SYN-N083 | 2026-11-24 08:00 | Patient SYN-P013
+Department: Cardiology
+Request: staffing_request
+Priority: routine
+Follow up in 5 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.
+Note: The team noted 3 beds were freed yesterday on another unit.",cardiology,staffing_request,routine,,5
+SYN-N084,"Ops note SYN-N084 | 2026-11-16 08:00 | Patient SYN-P752
+Department: Orthopedics
+Request: equipment_request
+Priority: urgent
+Follow up in 5 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",orthopedics,equipment_request,urgent,,5
+SYN-N085,"Ops note SYN-N085 | 2026-11-10 08:00 | Patient SYN-P749
+Department: Orthopedics
+Request: equipment_request
+Priority: routine
+Follow up in 1 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",orthopedics,equipment_request,routine,,1
+SYN-N086,"Ops note SYN-N086 | 2026-11-29 08:00 | Patient SYN-P250
+Department: Cardiology
+Request: transfer_request
+Priority: urgent
+Beds needed: 4
+Follow up in 5 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",cardiology,transfer_request,urgent,4,5
+SYN-N087,"Ops note SYN-N087 | 2026-11-24 08:00 | Patient SYN-P500
+Department: Emergency
+Request: equipment_request
+Priority: urgent
+Follow up in 7 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",emergency,equipment_request,urgent,,7
+SYN-N088,"Ops note SYN-N088 | 2026-11-17 08:00 | Patient SYN-P570
+Department: Surgery
+Request: transfer_request
+Priority: emergent
+Beds needed: 1
+Follow up in 5 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",surgery,transfer_request,emergent,1,5
+SYN-N089,"Ops note SYN-N089 | 2026-11-04 08:00 | Patient SYN-P247
+Department: Pediatrics
+Request: staffing_request
+Priority: urgent
+Follow up in 1 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.
+Note: Yesterday's emergent case on another ward has already been resolved.",pediatrics,staffing_request,urgent,,1
+SYN-N090,"Ops note SYN-N090 | 2026-11-18 08:00 | Patient SYN-P709
+Department: Emergency
+Request: equipment_request
+Priority: urgent
+Follow up in 7 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",emergency,equipment_request,urgent,,7
+SYN-N091,"Ops note SYN-N091 | 2026-11-10 08:00 | Patient SYN-P764
+Department: Orthopedics
+Request: equipment_request
+Priority: routine
+Follow up in 3 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.
+Note: The team noted 3 beds were freed yesterday on another unit.",orthopedics,equipment_request,routine,,3
+SYN-N092,"Ops note SYN-N092 | 2026-11-25 08:00 | Patient SYN-P324
+Department: Surgery
+Request: transfer_request
+Priority: emergent
+Beds needed: 2
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",surgery,transfer_request,emergent,2,
+SYN-N093,"Ops note SYN-N093 | 2026-11-09 08:00 | Patient SYN-P742
+Department: Orthopedics
+Request: transfer_request
+Priority: urgent
+Beds needed: 1
+Follow up in 3 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",orthopedics,transfer_request,urgent,1,3
+SYN-N094,"Ops note SYN-N094 | 2026-11-11 08:00 | Patient SYN-P310
+Department: Surgery
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Follow up in 7 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",surgery,transfer_request,routine,1,7
+SYN-N095,"Ops note SYN-N095 | 2026-11-11 08:00 | Patient SYN-P130
+Department: Pediatrics
+Request: staffing_request
+Priority: routine
+Summary: Cover is needed for the upcoming shift rotation on the unit.",pediatrics,staffing_request,routine,,
+SYN-N096,"Ops note SYN-N096 | 2026-11-05 08:00 | Patient SYN-P452
+Department: Oncology
+Request: discharge_planning
+Priority: emergent
+Follow up in 5 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",oncology,discharge_planning,emergent,,5
+SYN-N097,"Ops note SYN-N097 | 2026-11-27 08:00 | Patient SYN-P411
+Department: Cardiology
+Request: bed_request
+Priority: urgent
+Beds needed: 1
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",cardiology,bed_request,urgent,1,
+SYN-N098,"Ops note SYN-N098 | 2026-11-21 08:00 | Patient SYN-P312
+Department: Surgery
+Request: discharge_planning
+Priority: routine
+Follow up in 7 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",surgery,discharge_planning,routine,,7
+SYN-N099,"Ops note SYN-N099 | 2026-11-15 08:00 | Patient SYN-P232
+Department: Orthopedics
+Request: staffing_request
+Priority: routine
+Follow up in 7 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",orthopedics,staffing_request,routine,,7
+SYN-N100,"Ops note SYN-N100 | 2026-11-22 08:00 | Patient SYN-P636
+Department: Surgery
+Request: transfer_request
+Priority: emergent
+Beds needed: 1
+Follow up in 2 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.
+Note: An unrelated urgent case was discussed at handover earlier today.",surgery,transfer_request,emergent,1,2
+SYN-N101,"Ops note SYN-N101 | 2026-11-15 08:00 | Patient SYN-P161
+Department: Emergency
+Request: discharge_planning
+Priority: urgent
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",emergency,discharge_planning,urgent,,
+SYN-N102,"Ops note SYN-N102 | 2026-11-24 08:00 | Patient SYN-P609
+Department: Cardiology
+Request: equipment_request
+Priority: routine
+Follow up in 3 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",cardiology,equipment_request,routine,,3
+SYN-N103,"Ops note SYN-N103 | 2026-11-23 08:00 | Patient SYN-P073
+Department: Pediatrics
+Request: discharge_planning
+Priority: emergent
+Follow up in 7 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",pediatrics,discharge_planning,emergent,,7
+SYN-N104,"Ops note SYN-N104 | 2026-11-04 08:00 | Patient SYN-P203
+Department: Cardiology
+Request: bed_request
+Priority: routine
+Beds needed: 2
+Follow up in 2 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.
+Note: A similar request was reviewed 5 days ago and closed.",cardiology,bed_request,routine,2,2
+SYN-N105,"Ops note SYN-N105 | 2026-11-24 08:00 | Patient SYN-P610
+Department: Pediatrics
+Request: transfer_request
+Priority: emergent
+Beds needed: 4
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",pediatrics,transfer_request,emergent,4,
+SYN-N106,"Ops note SYN-N106 | 2026-11-03 08:00 | Patient SYN-P413
+Department: Oncology
+Request: transfer_request
+Priority: routine
+Beds needed: 4
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",oncology,transfer_request,routine,4,
+SYN-N107,"Ops note SYN-N107 | 2026-11-20 08:00 | Patient SYN-P753
+Department: Oncology
+Request: transfer_request
+Priority: routine
+Beds needed: 1
+Follow up in 7 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",oncology,transfer_request,routine,1,7
+SYN-N108,"Ops note SYN-N108 | 2026-11-17 08:00 | Patient SYN-P784
+Department: Pediatrics
+Request: equipment_request
+Priority: urgent
+Follow up in 2 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",pediatrics,equipment_request,urgent,,2
+SYN-N109,"Ops note SYN-N109 | 2026-11-04 08:00 | Patient SYN-P453
+Department: Oncology
+Request: discharge_planning
+Priority: emergent
+Follow up in 5 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",oncology,discharge_planning,emergent,,5
+SYN-N110,"Ops note SYN-N110 | 2026-11-15 08:00 | Patient SYN-P419
+Department: Oncology
+Request: equipment_request
+Priority: urgent
+Follow up in 3 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",oncology,equipment_request,urgent,,3
+SYN-N111,"Ops note SYN-N111 | 2026-11-04 08:00 | Patient SYN-P296
+Department: Pediatrics
+Request: staffing_request
+Priority: urgent
+Follow up in 5 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",pediatrics,staffing_request,urgent,,5
+SYN-N112,"Ops note SYN-N112 | 2026-11-23 08:00 | Patient SYN-P332
+Department: Surgery
+Request: staffing_request
+Priority: emergent
+Follow up in 1 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",surgery,staffing_request,emergent,,1
+SYN-N113,"Ops note SYN-N113 | 2026-11-22 08:00 | Patient SYN-P474
+Department: Cardiology
+Request: bed_request
+Priority: routine
+Beds needed: 3
+Follow up in 5 days.
+Summary: Post-operative recovery beds are needed on the unit for incoming cases.",cardiology,bed_request,routine,3,5
+SYN-N114,"Ops note SYN-N114 | 2026-11-24 08:00 | Patient SYN-P053
+Department: Emergency
+Request: equipment_request
+Priority: routine
+Follow up in 5 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",emergency,equipment_request,routine,,5
+SYN-N115,"Ops note SYN-N115 | 2026-11-19 08:00 | Patient SYN-P030
+Department: Pediatrics
+Request: transfer_request
+Priority: urgent
+Beds needed: 2
+Follow up in 1 days.
+Summary: A bed on the receiving unit is needed so the transfer can proceed.",pediatrics,transfer_request,urgent,2,1
+SYN-N116,"Ops note SYN-N116 | 2026-11-17 08:00 | Patient SYN-P231
+Department: Surgery
+Request: staffing_request
+Priority: emergent
+Follow up in 2 days.
+Summary: Cover is needed for the upcoming shift rotation on the unit.",surgery,staffing_request,emergent,,2
+SYN-N117,"Ops note SYN-N117 | 2026-11-09 08:00 | Patient SYN-P299
+Department: Orthopedics
+Request: equipment_request
+Priority: routine
+Follow up in 5 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",orthopedics,equipment_request,routine,,5
+SYN-N118,"Ops note SYN-N118 | 2026-11-29 08:00 | Patient SYN-P149
+Department: Cardiology
+Request: discharge_planning
+Priority: emergent
+Follow up in 2 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.
+Note: Yesterday's emergent case on another ward has already been resolved.",cardiology,discharge_planning,emergent,,2
+SYN-N119,"Ops note SYN-N119 | 2026-11-28 08:00 | Patient SYN-P349
+Department: Orthopedics
+Request: equipment_request
+Priority: urgent
+Follow up in 3 days.
+Summary: A replacement unit is needed on the ward; the current one is out of service.",orthopedics,equipment_request,urgent,,3
+SYN-N120,"Ops note SYN-N120 | 2026-11-19 08:00 | Patient SYN-P676
+Department: Cardiology
+Request: discharge_planning
+Priority: routine
+Follow up in 3 days.
+Summary: Discharge paperwork and transport need coordinating before the end of the day.",cardiology,discharge_planning,routine,,3

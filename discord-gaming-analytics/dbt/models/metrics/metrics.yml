@@ -1,0 +1,98 @@
+version: 2
+
+# Semantic layer / metrics store (dbt Semantic Layer, dbt >= 1.5).
+# This is the "shared metric definitions" piece the Discord posting lists
+# as a bonus: one definition of DAU, WAU, session length and retention,
+# so Looker / Tableau / analysts all read the same numbers.
+#
+# Grain note: the semantic model is built on stg_sessions (one row per
+# session), so distinct-user metrics are true count-distinct measures.
+# Retention D7/D30 and the experiment conversion rate live in the marts
+# (mart_user_retention_cohorts, mart_experiment_results) — they need
+# cohort windows that a single session-grain metric cannot express, so
+# they are documented here as mart metrics, not semantic-layer metrics.
+
+semantic_models:
+  - name: sessions
+    description: "One row per synthetic gaming session. Grain for all session-based metrics."
+    model: ref('stg_sessions')
+    defaults:
+      agg_time_dimension: session_date
+    entities:
+      - name: user
+        type: primary
+        expr: user_id
+      - name: game
+        type: foreign
+        expr: game_id
+    dimensions:
+      - name: session_date
+        type: time
+        type_params:
+          time_granularity: day
+      - name: game_id
+        type: categorical
+      - name: user_id
+        type: categorical
+      - name: device
+        type: categorical
+    measures:
+      - name: session_count
+        description: "Number of sessions."
+        agg: count
+        expr: session_id
+      - name: distinct_users
+        description: "Distinct users in the period (DAU when grouped by day, WAU when grouped by week)."
+        agg: count_distinct
+        expr: user_id
+      - name: total_duration_minutes
+        description: "Total session minutes."
+        agg: sum
+        expr: duration_minutes
+      - name: total_messages_sent
+        description: "Total messages sent in sessions."
+        agg: sum
+        expr: messages_sent
+      - name: total_voice_minutes
+        description: "Total voice minutes in sessions."
+        agg: sum
+        expr: voice_minutes
+
+metrics:
+  - name: daily_active_users
+    description: "Distinct users with at least one session on a day (DAU). Group by session_date (day)."
+    label: "Daily Active Users (DAU)"
+    type: simple
+    type_params:
+      measure: distinct_users
+  - name: weekly_active_users
+    description: "Distinct users with at least one session in a week (WAU). Group by session_date (week)."
+    label: "Weekly Active Users (WAU)"
+    type: simple
+    type_params:
+      measure: distinct_users
+  - name: total_sessions
+    description: "Total sessions in the period."
+    label: "Total Sessions"
+    type: simple
+    type_params:
+      measure: session_count
+  - name: total_duration_minutes
+    description: "Total session minutes in the period."
+    label: "Total Duration Minutes"
+    type: simple
+    type_params:
+      measure: total_duration_minutes
+  - name: avg_session_minutes
+    description: "Average session length in minutes = total duration / session count."
+    label: "Average Session Minutes"
+    type: ratio
+    type_params:
+      numerator: total_duration_minutes
+      denominator: total_sessions
+  - name: total_messages
+    description: "Total messages sent in sessions."
+    label: "Total Messages"
+    type: simple
+    type_params:
+      measure: total_messages_sent

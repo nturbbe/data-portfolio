@@ -1,0 +1,3 @@
+# Real-time Operations Signal Monitor — portfolio blurb
+
+A synthetic streaming pipeline that replays 1,344 hourly hospital-operations events (bed requests, wait times, admissions/discharges per unit) through a rolling-baseline z-score scorer with explicit alert thresholds (wait ≥ 60 min, |z| ≥ 3), JSONL monitoring, per-day aggregates, and a drift check (mean shift + PSI) comparing days 1–7 with days 12–14, plus a Tableau/Streamlit dashboard spec. It demonstrates the UCSF AI Engineer requirements for real-time/streaming data, low-latency inference, and deploying/monitoring AI/ML models and pipelines — using a lightweight stdlib scorer (no scikit-learn in this environment) on synthetic aggregate data only, with no real patient or Epic data.

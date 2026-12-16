@@ -1,0 +1,13 @@
+project_id,project_name,department_code,fund_id,total_budget_usd,start_month,end_month,status
+CP-001,North Reservoir Pump Station Upgrade,WTR,CPF,6500000.00,2025-07,2026-03,in_progress
+CP-002,Main Street Water Main Replacement,WTR,WEF,4200000.00,2025-08,2026-06,in_progress
+CP-003,Wastewater Plant Aeration Upgrade,WW,CPF,5800000.00,2025-07,2026-05,in_progress
+CP-004,Downtown Recycled Water Pipeline,WTR,CPF,3900000.00,2025-10,2026-06,in_progress
+CP-005,Substation Modernization Phase 2,PWR,PEF,4800000.00,2025-07,2026-04,complete
+CP-006,Solar Array at Water Treatment Plant,PWR,CPF,2400000.00,2025-09,2026-02,complete
+CP-007,Storm Drain Rehabilitation - Elm District,PW,CPF,1900000.00,2025-11,2026-06,in_progress
+CP-008,Community Center Roof Replacement,PRK,GF,850000.00,2025-07,2025-12,complete
+CP-009,Park Irrigation Efficiency Project,PRK,CPF,1200000.00,2026-01,2026-06,in_progress
+CP-010,Fleet Electrification Charging Hub,PW,CPF,2750000.00,2025-08,2026-06,in_progress
+CP-011,SCADA System Upgrade,WTR,WEF,3100000.00,2025-07,2026-06,in_progress
+CP-012,Bridge Street Sewer Rehabilitation,WW,WWF,2600000.00,2025-10,2026-06,in_progress

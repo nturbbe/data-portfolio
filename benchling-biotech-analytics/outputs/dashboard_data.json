@@ -1,0 +1,953 @@
+{
+  "project": "benchling-biotech-analytics",
+  "data": "SYNTHETIC \u2014 generated with seed 42, 2026-09-01 to 2026-11-29. Fictional biotech SaaS data. Not real Benchling or Salesforce data.",
+  "window": {
+    "start": "2026-09-01",
+    "end": "2026-11-29",
+    "days": 90
+  },
+  "verification": {
+    "dbt_build": "PASS=68 WARN=0 ERROR=0 TOTAL=68 (1 seed, 5 table models, 53 data tests, 9 view models)",
+    "dbt_test": "PASS=53 WARN=0 ERROR=0 TOTAL=53",
+    "run": "2026-11-30, dbt-core 1.12.7, dbt-duckdb 1.11.1, duckdb 2.0.1, target dev (DuckDB). Snowflake target NOT executed."
+  },
+  "totals": {
+    "accounts": 40,
+    "users": 169,
+    "opportunities": 200,
+    "product_events": 30000,
+    "ai_agent_runs": 2000
+  },
+  "adoption": {
+    "dau_min": 127,
+    "dau_max": 150,
+    "dau_mean": 138.2,
+    "total_events": 30000,
+    "experiments_created": 4169,
+    "experiments_completed": 3067,
+    "ai_accept_rate": 0.6992,
+    "dau_trend": [
+      {
+        "date": "2026-09-01",
+        "dau": 144,
+        "active_accounts": 40,
+        "total_events": 359,
+        "experiments_completed": 32,
+        "ai_events": 56
+      },
+      {
+        "date": "2026-09-02",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 323,
+        "experiments_completed": 30,
+        "ai_events": 56
+      },
+      {
+        "date": "2026-09-03",
+        "dau": 147,
+        "active_accounts": 40,
+        "total_events": 336,
+        "experiments_completed": 31,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-09-04",
+        "dau": 131,
+        "active_accounts": 40,
+        "total_events": 322,
+        "experiments_completed": 39,
+        "ai_events": 42
+      },
+      {
+        "date": "2026-09-05",
+        "dau": 127,
+        "active_accounts": 40,
+        "total_events": 317,
+        "experiments_completed": 28,
+        "ai_events": 46
+      },
+      {
+        "date": "2026-09-06",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 302,
+        "experiments_completed": 35,
+        "ai_events": 43
+      },
+      {
+        "date": "2026-09-07",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 324,
+        "experiments_completed": 35,
+        "ai_events": 41
+      },
+      {
+        "date": "2026-09-08",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 333,
+        "experiments_completed": 28,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-09-09",
+        "dau": 146,
+        "active_accounts": 40,
+        "total_events": 332,
+        "experiments_completed": 27,
+        "ai_events": 50
+      },
+      {
+        "date": "2026-09-10",
+        "dau": 129,
+        "active_accounts": 40,
+        "total_events": 331,
+        "experiments_completed": 33,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-09-11",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 322,
+        "experiments_completed": 38,
+        "ai_events": 50
+      },
+      {
+        "date": "2026-09-12",
+        "dau": 142,
+        "active_accounts": 40,
+        "total_events": 333,
+        "experiments_completed": 32,
+        "ai_events": 60
+      },
+      {
+        "date": "2026-09-13",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 320,
+        "experiments_completed": 37,
+        "ai_events": 58
+      },
+      {
+        "date": "2026-09-14",
+        "dau": 141,
+        "active_accounts": 40,
+        "total_events": 346,
+        "experiments_completed": 44,
+        "ai_events": 55
+      },
+      {
+        "date": "2026-09-15",
+        "dau": 132,
+        "active_accounts": 40,
+        "total_events": 326,
+        "experiments_completed": 26,
+        "ai_events": 55
+      },
+      {
+        "date": "2026-09-16",
+        "dau": 143,
+        "active_accounts": 40,
+        "total_events": 360,
+        "experiments_completed": 27,
+        "ai_events": 73
+      },
+      {
+        "date": "2026-09-17",
+        "dau": 136,
+        "active_accounts": 40,
+        "total_events": 331,
+        "experiments_completed": 40,
+        "ai_events": 74
+      },
+      {
+        "date": "2026-09-18",
+        "dau": 132,
+        "active_accounts": 40,
+        "total_events": 338,
+        "experiments_completed": 40,
+        "ai_events": 42
+      },
+      {
+        "date": "2026-09-19",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 335,
+        "experiments_completed": 34,
+        "ai_events": 64
+      },
+      {
+        "date": "2026-09-20",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 323,
+        "experiments_completed": 38,
+        "ai_events": 54
+      },
+      {
+        "date": "2026-09-21",
+        "dau": 150,
+        "active_accounts": 40,
+        "total_events": 345,
+        "experiments_completed": 48,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-09-22",
+        "dau": 133,
+        "active_accounts": 40,
+        "total_events": 322,
+        "experiments_completed": 29,
+        "ai_events": 66
+      },
+      {
+        "date": "2026-09-23",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 340,
+        "experiments_completed": 40,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-09-24",
+        "dau": 141,
+        "active_accounts": 40,
+        "total_events": 356,
+        "experiments_completed": 40,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-09-25",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 350,
+        "experiments_completed": 33,
+        "ai_events": 62
+      },
+      {
+        "date": "2026-09-26",
+        "dau": 142,
+        "active_accounts": 40,
+        "total_events": 325,
+        "experiments_completed": 34,
+        "ai_events": 58
+      },
+      {
+        "date": "2026-09-27",
+        "dau": 143,
+        "active_accounts": 40,
+        "total_events": 361,
+        "experiments_completed": 33,
+        "ai_events": 60
+      },
+      {
+        "date": "2026-09-28",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 330,
+        "experiments_completed": 30,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-09-29",
+        "dau": 142,
+        "active_accounts": 40,
+        "total_events": 345,
+        "experiments_completed": 40,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-09-30",
+        "dau": 142,
+        "active_accounts": 40,
+        "total_events": 319,
+        "experiments_completed": 31,
+        "ai_events": 54
+      },
+      {
+        "date": "2026-10-01",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 340,
+        "experiments_completed": 38,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-10-02",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 301,
+        "experiments_completed": 23,
+        "ai_events": 56
+      },
+      {
+        "date": "2026-10-03",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 337,
+        "experiments_completed": 41,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-10-04",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 324,
+        "experiments_completed": 22,
+        "ai_events": 63
+      },
+      {
+        "date": "2026-10-05",
+        "dau": 129,
+        "active_accounts": 40,
+        "total_events": 311,
+        "experiments_completed": 32,
+        "ai_events": 56
+      },
+      {
+        "date": "2026-10-06",
+        "dau": 134,
+        "active_accounts": 40,
+        "total_events": 326,
+        "experiments_completed": 36,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-10-07",
+        "dau": 145,
+        "active_accounts": 40,
+        "total_events": 326,
+        "experiments_completed": 35,
+        "ai_events": 50
+      },
+      {
+        "date": "2026-10-08",
+        "dau": 130,
+        "active_accounts": 40,
+        "total_events": 296,
+        "experiments_completed": 29,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-10-09",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 344,
+        "experiments_completed": 35,
+        "ai_events": 44
+      },
+      {
+        "date": "2026-10-10",
+        "dau": 141,
+        "active_accounts": 40,
+        "total_events": 348,
+        "experiments_completed": 36,
+        "ai_events": 57
+      },
+      {
+        "date": "2026-10-11",
+        "dau": 148,
+        "active_accounts": 40,
+        "total_events": 366,
+        "experiments_completed": 42,
+        "ai_events": 71
+      },
+      {
+        "date": "2026-10-12",
+        "dau": 132,
+        "active_accounts": 40,
+        "total_events": 325,
+        "experiments_completed": 36,
+        "ai_events": 46
+      },
+      {
+        "date": "2026-10-13",
+        "dau": 147,
+        "active_accounts": 40,
+        "total_events": 324,
+        "experiments_completed": 23,
+        "ai_events": 52
+      },
+      {
+        "date": "2026-10-14",
+        "dau": 147,
+        "active_accounts": 40,
+        "total_events": 350,
+        "experiments_completed": 32,
+        "ai_events": 57
+      },
+      {
+        "date": "2026-10-15",
+        "dau": 132,
+        "active_accounts": 40,
+        "total_events": 338,
+        "experiments_completed": 32,
+        "ai_events": 46
+      },
+      {
+        "date": "2026-10-16",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 339,
+        "experiments_completed": 32,
+        "ai_events": 57
+      },
+      {
+        "date": "2026-10-17",
+        "dau": 133,
+        "active_accounts": 40,
+        "total_events": 339,
+        "experiments_completed": 22,
+        "ai_events": 58
+      },
+      {
+        "date": "2026-10-18",
+        "dau": 137,
+        "active_accounts": 39,
+        "total_events": 339,
+        "experiments_completed": 29,
+        "ai_events": 60
+      },
+      {
+        "date": "2026-10-19",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 331,
+        "experiments_completed": 33,
+        "ai_events": 42
+      },
+      {
+        "date": "2026-10-20",
+        "dau": 130,
+        "active_accounts": 40,
+        "total_events": 325,
+        "experiments_completed": 38,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-10-21",
+        "dau": 141,
+        "active_accounts": 40,
+        "total_events": 331,
+        "experiments_completed": 35,
+        "ai_events": 43
+      },
+      {
+        "date": "2026-10-22",
+        "dau": 136,
+        "active_accounts": 40,
+        "total_events": 335,
+        "experiments_completed": 34,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-10-23",
+        "dau": 143,
+        "active_accounts": 40,
+        "total_events": 339,
+        "experiments_completed": 26,
+        "ai_events": 60
+      },
+      {
+        "date": "2026-10-24",
+        "dau": 136,
+        "active_accounts": 40,
+        "total_events": 320,
+        "experiments_completed": 37,
+        "ai_events": 39
+      },
+      {
+        "date": "2026-10-25",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 318,
+        "experiments_completed": 38,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-10-26",
+        "dau": 141,
+        "active_accounts": 40,
+        "total_events": 336,
+        "experiments_completed": 37,
+        "ai_events": 53
+      },
+      {
+        "date": "2026-10-27",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 329,
+        "experiments_completed": 44,
+        "ai_events": 45
+      },
+      {
+        "date": "2026-10-28",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 323,
+        "experiments_completed": 34,
+        "ai_events": 54
+      },
+      {
+        "date": "2026-10-29",
+        "dau": 134,
+        "active_accounts": 40,
+        "total_events": 308,
+        "experiments_completed": 24,
+        "ai_events": 64
+      },
+      {
+        "date": "2026-10-30",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 326,
+        "experiments_completed": 32,
+        "ai_events": 48
+      },
+      {
+        "date": "2026-10-31",
+        "dau": 146,
+        "active_accounts": 40,
+        "total_events": 350,
+        "experiments_completed": 34,
+        "ai_events": 59
+      },
+      {
+        "date": "2026-11-01",
+        "dau": 141,
+        "active_accounts": 40,
+        "total_events": 346,
+        "experiments_completed": 33,
+        "ai_events": 65
+      },
+      {
+        "date": "2026-11-02",
+        "dau": 136,
+        "active_accounts": 40,
+        "total_events": 293,
+        "experiments_completed": 27,
+        "ai_events": 54
+      },
+      {
+        "date": "2026-11-03",
+        "dau": 134,
+        "active_accounts": 40,
+        "total_events": 328,
+        "experiments_completed": 33,
+        "ai_events": 58
+      },
+      {
+        "date": "2026-11-04",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 344,
+        "experiments_completed": 39,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-11-05",
+        "dau": 137,
+        "active_accounts": 40,
+        "total_events": 378,
+        "experiments_completed": 41,
+        "ai_events": 60
+      },
+      {
+        "date": "2026-11-06",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 333,
+        "experiments_completed": 27,
+        "ai_events": 60
+      },
+      {
+        "date": "2026-11-07",
+        "dau": 136,
+        "active_accounts": 40,
+        "total_events": 319,
+        "experiments_completed": 37,
+        "ai_events": 41
+      },
+      {
+        "date": "2026-11-08",
+        "dau": 131,
+        "active_accounts": 40,
+        "total_events": 322,
+        "experiments_completed": 48,
+        "ai_events": 40
+      },
+      {
+        "date": "2026-11-09",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 333,
+        "experiments_completed": 36,
+        "ai_events": 48
+      },
+      {
+        "date": "2026-11-10",
+        "dau": 144,
+        "active_accounts": 40,
+        "total_events": 355,
+        "experiments_completed": 30,
+        "ai_events": 59
+      },
+      {
+        "date": "2026-11-11",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 355,
+        "experiments_completed": 30,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-11-12",
+        "dau": 133,
+        "active_accounts": 40,
+        "total_events": 346,
+        "experiments_completed": 34,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-11-13",
+        "dau": 148,
+        "active_accounts": 40,
+        "total_events": 333,
+        "experiments_completed": 37,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-11-14",
+        "dau": 142,
+        "active_accounts": 40,
+        "total_events": 329,
+        "experiments_completed": 35,
+        "ai_events": 57
+      },
+      {
+        "date": "2026-11-15",
+        "dau": 127,
+        "active_accounts": 40,
+        "total_events": 356,
+        "experiments_completed": 36,
+        "ai_events": 61
+      },
+      {
+        "date": "2026-11-16",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 364,
+        "experiments_completed": 37,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-11-17",
+        "dau": 142,
+        "active_accounts": 40,
+        "total_events": 345,
+        "experiments_completed": 44,
+        "ai_events": 39
+      },
+      {
+        "date": "2026-11-18",
+        "dau": 136,
+        "active_accounts": 40,
+        "total_events": 346,
+        "experiments_completed": 29,
+        "ai_events": 52
+      },
+      {
+        "date": "2026-11-19",
+        "dau": 135,
+        "active_accounts": 40,
+        "total_events": 323,
+        "experiments_completed": 37,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-11-20",
+        "dau": 145,
+        "active_accounts": 40,
+        "total_events": 332,
+        "experiments_completed": 31,
+        "ai_events": 47
+      },
+      {
+        "date": "2026-11-21",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 348,
+        "experiments_completed": 38,
+        "ai_events": 65
+      },
+      {
+        "date": "2026-11-22",
+        "dau": 130,
+        "active_accounts": 40,
+        "total_events": 325,
+        "experiments_completed": 46,
+        "ai_events": 42
+      },
+      {
+        "date": "2026-11-23",
+        "dau": 135,
+        "active_accounts": 40,
+        "total_events": 338,
+        "experiments_completed": 41,
+        "ai_events": 39
+      },
+      {
+        "date": "2026-11-24",
+        "dau": 140,
+        "active_accounts": 40,
+        "total_events": 340,
+        "experiments_completed": 29,
+        "ai_events": 49
+      },
+      {
+        "date": "2026-11-25",
+        "dau": 131,
+        "active_accounts": 40,
+        "total_events": 309,
+        "experiments_completed": 30,
+        "ai_events": 46
+      },
+      {
+        "date": "2026-11-26",
+        "dau": 139,
+        "active_accounts": 40,
+        "total_events": 335,
+        "experiments_completed": 42,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-11-27",
+        "dau": 138,
+        "active_accounts": 40,
+        "total_events": 323,
+        "experiments_completed": 35,
+        "ai_events": 53
+      },
+      {
+        "date": "2026-11-28",
+        "dau": 132,
+        "active_accounts": 40,
+        "total_events": 311,
+        "experiments_completed": 29,
+        "ai_events": 51
+      },
+      {
+        "date": "2026-11-29",
+        "dau": 145,
+        "active_accounts": 40,
+        "total_events": 341,
+        "experiments_completed": 23,
+        "ai_events": 51
+      }
+    ],
+    "wau_weekly": [
+      {
+        "week_start": "2026-08-31",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-09-07",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-09-14",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-09-21",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-09-28",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-10-05",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-10-12",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-10-19",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-10-26",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-11-02",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-11-09",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-11-16",
+        "wau": 169
+      },
+      {
+        "week_start": "2026-11-23",
+        "wau": 169
+      }
+    ]
+  },
+  "experiment_throughput": {
+    "experiments_created": 4169,
+    "experiments_completed": 3067,
+    "completion_rate": 0.7357,
+    "notebook_entries": 4735,
+    "registry_events": 5413,
+    "sequences_uploaded": 2111,
+    "completed_per_week_min": 195,
+    "completed_per_week_max": 262
+  },
+  "ai_telemetry": {
+    "total_runs": 2000,
+    "total_tokens": 6697135,
+    "total_cost_usd": 62.21,
+    "avg_cost_per_run_usd": 0.0311,
+    "eval_pass_rate": 0.894,
+    "avg_latency_ms": 7573.5,
+    "max_latency_ms": 24895,
+    "by_agent": [
+      {
+        "agent_name": "experiment-designer",
+        "runs": 603,
+        "eval_pass_rate": 0.8922,
+        "avg_cost_usd": 0.0311,
+        "avg_latency_ms": 7612.7
+      },
+      {
+        "agent_name": "notebook-summarizer",
+        "runs": 534,
+        "eval_pass_rate": 0.9569,
+        "avg_cost_usd": 0.0315,
+        "avg_latency_ms": 7509.2
+      },
+      {
+        "agent_name": "protocol-assistant",
+        "runs": 462,
+        "eval_pass_rate": 0.8203,
+        "avg_cost_usd": 0.0305,
+        "avg_latency_ms": 7574.9
+      },
+      {
+        "agent_name": "registry-curator",
+        "runs": 401,
+        "eval_pass_rate": 0.8978,
+        "avg_cost_usd": 0.0314,
+        "avg_latency_ms": 7621.5
+      }
+    ]
+  },
+  "gtm": {
+    "open_pipeline_usd": 94308000,
+    "closed_won_usd": 15618000,
+    "closed_lost_usd": 11830000,
+    "opportunity_count": 200,
+    "by_month": [
+      {
+        "month": "2026-05",
+        "open_pipeline_usd": 1386000,
+        "closed_won_usd": 816000,
+        "closed_lost_usd": 55000,
+        "opportunity_count": 7,
+        "monthly_quota_usd": 0.0,
+        "pipeline_coverage_ratio": null
+      },
+      {
+        "month": "2026-06",
+        "open_pipeline_usd": 15329000,
+        "closed_won_usd": 1173000,
+        "closed_lost_usd": 736000,
+        "opportunity_count": 28,
+        "monthly_quota_usd": 0.0,
+        "pipeline_coverage_ratio": null
+      },
+      {
+        "month": "2026-07",
+        "open_pipeline_usd": 14947000,
+        "closed_won_usd": 3313000,
+        "closed_lost_usd": 5952000,
+        "opportunity_count": 43,
+        "monthly_quota_usd": 22333333.333333332,
+        "pipeline_coverage_ratio": 0.67
+      },
+      {
+        "month": "2026-08",
+        "open_pipeline_usd": 28867000,
+        "closed_won_usd": 3818000,
+        "closed_lost_usd": 2029000,
+        "opportunity_count": 56,
+        "monthly_quota_usd": 25266666.66666666,
+        "pipeline_coverage_ratio": 1.14
+      },
+      {
+        "month": "2026-09",
+        "open_pipeline_usd": 19733000,
+        "closed_won_usd": 5821000,
+        "closed_lost_usd": 2612000,
+        "opportunity_count": 41,
+        "monthly_quota_usd": 23899999.999999996,
+        "pipeline_coverage_ratio": 0.83
+      },
+      {
+        "month": "2026-10",
+        "open_pipeline_usd": 13294000,
+        "closed_won_usd": 352000,
+        "closed_lost_usd": 446000,
+        "opportunity_count": 22,
+        "monthly_quota_usd": 15533333.333333334,
+        "pipeline_coverage_ratio": 0.86
+      },
+      {
+        "month": "2026-11",
+        "open_pipeline_usd": 752000,
+        "closed_won_usd": 325000,
+        "closed_lost_usd": 0,
+        "opportunity_count": 3,
+        "monthly_quota_usd": 2800000.0,
+        "pipeline_coverage_ratio": 0.27
+      }
+    ]
+  },
+  "account_health_bands": [
+    {
+      "band": "healthy",
+      "accounts": 15
+    },
+    {
+      "band": "watch",
+      "accounts": 13
+    },
+    {
+      "band": "at_risk",
+      "accounts": 12
+    }
+  ],
+  "mart_row_counts": {
+    "mart_product_adoption_daily": 90,
+    "mart_gtm_pipeline": 127,
+    "mart_ai_telemetry_daily": 90,
+    "mart_experiment_throughput": 520,
+    "metricflow_time_spine": 731
+  },
+  "caveats": [
+    "WAU is 169 in every calendar week: the synthetic generator gives every one of the 169 users at least one event per week, so WAU is flat and uninformative here. It is reported as measured, not as a real adoption signal.",
+    "GTM pipeline coverage uses a documented approximation: quarterly quota / 3 per month. Months before 2026Q3 (May, June) have no quota mapping, so their coverage is null. November is a partial month (window ends 2026-11-29). Do not blend the monthly ratios into a single coverage number.",
+    "AI latency is synthetic (generator-drawn, mean ~7.6s) and is not a measurement of any real model.",
+    "All numbers are computed from the mart CSVs exported in this run."
+  ]
+}

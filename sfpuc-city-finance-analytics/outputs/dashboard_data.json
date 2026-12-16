@@ -1,0 +1,83 @@
+{
+  "fiscal_year": "FY2026",
+  "synthetic": true,
+  "seed": 42,
+  "budget": {
+    "budget_lines": 11,
+    "total_adopted_usd": 79400000.0,
+    "total_revised_usd": 80235235.42,
+    "total_actual_ytd_usd": 74433808.18,
+    "total_variance_usd": -5801427.24,
+    "variance_pct": -0.07,
+    "utilization_pct": 0.93,
+    "over_budget_lines": 2,
+    "underspend_lines": 2,
+    "on_track_lines": 7
+  },
+  "capital": {
+    "projects": 12,
+    "total_budget_usd": 40000000.0,
+    "total_spent_usd": 33741500.0,
+    "total_remaining_usd": 6258500.0,
+    "pct_spent": 0.84,
+    "over_budget_projects": 1,
+    "at_risk_projects": 1,
+    "complete_projects": 3
+  },
+  "grants": {
+    "grants": 10,
+    "total_award_usd": 19020000.0,
+    "total_drawn_usd": 14946600.0,
+    "total_remaining_usd": 4073400.0,
+    "utilization_pct": 0.79,
+    "over_drawn_grants": 1
+  },
+  "vendors": {
+    "vendors": 10,
+    "purchase_orders": 60,
+    "total_po_usd": 14194341.19,
+    "total_paid_usd": 11777574.41,
+    "total_remaining_usd": 2416766.78,
+    "overpaid_pos": 2
+  },
+  "funds": {
+    "funds": 6,
+    "total_beginning_balance_usd": 55000000.0,
+    "total_revenue_usd": 106950684.35,
+    "total_expenditure_usd": 108175308.18,
+    "total_ending_balance_usd": 53775376.17,
+    "reconciled_funds": 6
+  },
+  "by_department": [
+    {
+      "department_code": "WTR",
+      "revised_budget_usd": 25055684.2,
+      "actual_ytd_usd": 23237749.83
+    },
+    {
+      "department_code": "WW",
+      "revised_budget_usd": 20882534.23,
+      "actual_ytd_usd": 19961700.24
+    },
+    {
+      "department_code": "PWR",
+      "revised_budget_usd": 16892367.3,
+      "actual_ytd_usd": 15201185.29
+    },
+    {
+      "department_code": "PW",
+      "revised_budget_usd": 9531061.33,
+      "actual_ytd_usd": 9502014.92
+    },
+    {
+      "department_code": "FIN",
+      "revised_budget_usd": 5034072.62,
+      "actual_ytd_usd": 4316335.62
+    },
+    {
+      "department_code": "PRK",
+      "revised_budget_usd": 2839515.74,
+      "actual_ytd_usd": 2214822.28
+    }
+  ]
+}

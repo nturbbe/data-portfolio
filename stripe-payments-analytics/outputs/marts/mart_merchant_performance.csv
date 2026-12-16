@@ -1,0 +1,26 @@
+merchant_id,merchant_name,category,merchant_country,n_attempts,n_approved,auth_rate_pct,captured_dollars,refunded_dollars,net_revenue_dollars,avg_approved_ticket_dollars,refund_rate_pct,dispute_rate_pct,n_disputes,n_disputes_lost,distinct_customers
+merch_001,Northwind Outfitters,retail,US,1469,1282.0,87.27,131632.72,4385.17,126952.85,111.8,5.33,1.61,20.0,6.0,1038
+merch_002,Bluepeak Goods,food_and_beverage,US,199,177.0,88.94,16118.5,1253.23,14834.17,93.99,8.98,0.6,1.0,1.0,187
+merch_003,Copperline Supply Co.,apparel,US,917,816.0,88.99,69676.53,2300.55,67047.17,88.7,4.59,1.4,11.0,4.0,715
+merch_004,Fernwood Market,home_goods,US,739,699.0,94.59,68656.95,1654.55,66539.9,99.56,4.7,2.2,15.0,7.0,594
+merch_005,Harborlight Studio,health_fitness,US,626,546.0,87.22,59460.62,1179.48,56763.31,111.43,4.93,2.28,12.0,6.0,524
+merch_006,Ironwood Bakery,electronics,CA,132,116.0,87.88,7795.32,477.26,7318.06,70.61,4.59,0.0,0.0,0.0,128
+merch_007,Juniper Coffee Roasters,grocery,GB,397,352.0,88.66,26297.12,884.39,25412.73,78.14,5.11,0.9,3.0,0.0,358
+merch_008,Kestrel Apparel,services,DE,679,630.0,92.78,48876.29,1586.89,47098.82,88.5,5.18,1.5,9.0,5.0,584
+merch_009,Lakeside Home & Living,entertainment,FR,443,407.0,91.87,37969.67,1053.03,36677.38,95.46,5.13,1.79,7.0,3.0,401
+merch_010,Maplecrest Pet Co.,travel,AU,133,126.0,94.74,9498.16,239.65,9171.82,76.69,5.83,0.83,1.0,1.0,128
+merch_011,Oakhaven Fitness,retail,JP,614,539.0,87.79,51210.76,1027.96,50045.4,97.07,3.85,1.54,8.0,3.0,518
+merch_012,Pinefield Books,food_and_beverage,MX,397,353.0,88.92,28707.38,1225.45,27462.09,84.02,6.41,1.46,5.0,1.0,355
+merch_013,Quartz Electronics,apparel,US,295,282.0,95.59,26009.77,480.34,25420.06,93.44,3.66,1.83,5.0,2.0,273
+merch_014,Ridgeline Florist,home_goods,US,439,410.0,93.39,33904.07,1368.36,32283.69,85.35,5.82,2.28,9.0,4.0,383
+merch_015,Silverfern Toys,health_fitness,US,453,410.0,90.51,42611.49,1317.35,41210.63,106.03,5.79,1.01,4.0,1.0,400
+merch_016,Timberline Jewelry,electronics,US,212,202.0,95.28,18199.15,786.19,17275.5,91.76,4.06,2.03,4.0,2.0,199
+merch_017,Umber Outdoor,grocery,US,264,236.0,89.39,20987.4,728.37,20219.07,92.47,6.64,1.33,3.0,1.0,245
+merch_018,Violet Kitchen Co.,services,CA,575,498.0,86.61,51244.69,1980.58,48501.96,104.15,4.99,2.08,10.0,6.0,494
+merch_019,Willowbrook Stationery,entertainment,GB,265,233.0,87.92,19690.45,1240.75,18263.48,88.04,4.98,1.81,4.0,2.0,244
+merch_020,Yellowpine Cycles,travel,DE,485,449.0,92.58,43641.76,1236.23,42236.89,100.48,4.64,1.62,7.0,3.0,422
+merch_021,Zephyr Pharmacy,retail,FR,499,458.0,91.78,43096.75,1451.08,41602.88,96.22,4.29,1.13,5.0,1.0,440
+merch_022,Alder Garden Center,food_and_beverage,AU,608,585.0,96.22,67508.82,2758.74,64750.08,118.16,5.49,1.06,6.0,0.0,525
+merch_023,Birchwood Delicatessen,apparel,JP,178,157.0,88.2,19990.78,3904.86,16085.92,130.61,4.7,0.0,0.0,0.0,167
+merch_024,Cedarfall Textiles,home_goods,MX,492,469.0,95.33,37212.01,1677.62,35506.44,81.96,4.69,0.67,3.0,1.0,449
+merch_025,Dunmore Workshop,health_fitness,US,834,785.0,94.12,89077.13,2141.09,86031.19,122.09,3.84,1.85,14.0,8.0,674

@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    description: Synthetic payment data (seed 42) in ../data/raw — fictional only.
+    tables:
+      - name: merchants
+        description: Fictional merchants.
+      - name: customers
+        description: Fictional customers with fake tokenised card references.
+      - name: payments
+        description: Payment attempts (authorisation grain).
+      - name: refunds
+        description: Refunds against captured payments.
+      - name: disputes
+        description: Disputes / chargebacks against captured payments.

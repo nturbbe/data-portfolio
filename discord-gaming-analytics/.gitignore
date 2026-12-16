@@ -1,0 +1,20 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/dev.duckdb
+dbt/dev.duckdb.wal
+
+# BigQuery credentials — NEVER commit these
+**/*service-account*.json
+**/*-key.json
+dbt/profiles.yml
+!dbt/profiles.yml.example
+
+# OS
+.DS_Store

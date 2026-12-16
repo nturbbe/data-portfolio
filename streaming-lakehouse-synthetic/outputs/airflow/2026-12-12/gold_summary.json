@@ -1,0 +1,21 @@
+{
+  "ds": "2026-12-12",
+  "gold_by_status": {
+    "created": {
+      "orders": 78,
+      "revenue": 17185.92
+    },
+    "paid": {
+      "orders": 67,
+      "revenue": 16898.61
+    },
+    "refunded": {
+      "orders": 62,
+      "revenue": 15071.41
+    },
+    "shipped": {
+      "orders": 75,
+      "revenue": 19146.96
+    }
+  }
+}

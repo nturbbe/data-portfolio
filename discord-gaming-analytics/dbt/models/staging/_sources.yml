@@ -1,0 +1,24 @@
+version: 2
+
+# BigQuery sources (target: prod).
+# On BigQuery, raw data lands in `raw.users`, `raw.games`, `raw.sessions`
+# and `raw.experiment_assignments` (e.g. loaded from the CSVs in data/raw/
+# with `bq load`, or via an ingestion pipeline). The DuckDB (dev) staging
+# models read the CSVs directly instead — see the Jinja branch in each
+# stg_*.sql file.
+sources:
+  - name: raw
+    # dbt does not render Jinja in source definitions, so no `database`
+    # is set here: on BigQuery dbt defaults it to the target project,
+    # and on DuckDB it uses the target database default.
+    schema: raw
+    description: "Synthetic gaming data, loaded from data/raw/*.csv. All data is invented — see data/README.md."
+    tables:
+      - name: users
+        description: "One row per synthetic user."
+      - name: games
+        description: "One row per synthetic game (20 games)."
+      - name: sessions
+        description: "One row per synthetic gaming session (~60,000 over 90 days)."
+      - name: experiment_assignments
+        description: "One row per user: A/B assignment for game_recommendation_shelf_v1."

@@ -1,0 +1,3 @@
+# Clinical Operations LLM Assistant — portfolio blurb
+
+A FastAPI microservice that extracts structured fields (department, request type, priority, beds needed, follow-up) from synthetic clinical-operations notes, with a pluggable LLM client interface (a deterministic rule-based stand-in runs with no API key), a prompt-evaluation harness comparing two prompt versions on labelled ground truth (accuracy, abstention rate, latency), and JSONL request monitoring. It demonstrates the UCSF AI Engineer requirements for LLM prompt engineering and evaluation, production deployment of an AI service as APIs/microservices, and deploying/monitoring AI models and pipelines — on synthetic data only, with no real patient or Epic data.

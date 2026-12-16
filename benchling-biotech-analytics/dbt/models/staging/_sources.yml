@@ -1,0 +1,25 @@
+version: 2
+
+# Sources. On Snowflake (target `prod`) these are real tables loaded by the
+# Airflow ELT DAG (dags/benchling_daily_elt.py) from the Benchling product
+# warehouse export, the Salesforce connector, and the AI telemetry stream.
+# On DuckDB (target `dev`) staging models read the synthetic CSVs instead;
+# the source definitions below are only used by the Snowflake branch.
+sources:
+  - name: raw
+    description: "Raw source tables. SYNTHETIC in this portfolio repo — see data/README.md."
+    database: BENCHLING_ANALYTICS
+    schema: RAW
+    tables:
+      - name: accounts
+        description: "Customer accounts, Salesforce Account equivalent."
+      - name: users
+        description: "Product users belonging to accounts. Contains PII (name, email) — masked in marts."
+      - name: opportunities
+        description: "GTM opportunities, Salesforce Opportunity equivalent."
+      - name: sales_targets
+        description: "Quarterly quota targets by segment (Finance-owned)."
+      - name: product_events
+        description: "Product behavioural events (experiment, notebook, registry, AI). Governed by docs/taxonomy.yml."
+      - name: ai_agent_runs
+        description: "AI agent run telemetry: model, tokens, latency, eval pass/fail, cost."

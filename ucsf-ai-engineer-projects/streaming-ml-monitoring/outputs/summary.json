@@ -1,0 +1,18 @@
+{
+  "events_replayed": 1344,
+  "events_scored": 1296,
+  "alerts_total": 85,
+  "alerts_by_unit": {
+    "ED": 72,
+    "ICU": 1,
+    "MedSurg": 9,
+    "Oncology": 3
+  },
+  "alerts_by_rule": {
+    "wait >= 60.0 min": 69,
+    "|z| >= 3.0 vs 24h rolling baseline": 16
+  },
+  "mean_processing_latency_ms": 0.109,
+  "p95_processing_latency_ms": 0.128,
+  "max_processing_latency_ms": 0.263
+}

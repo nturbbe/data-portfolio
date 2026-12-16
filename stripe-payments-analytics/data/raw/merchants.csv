@@ -1,0 +1,26 @@
+merchant_id,merchant_name,category,country,onboarded_date,base_auth_rate
+merch_001,Northwind Outfitters,retail,US,2024-10-17,0.89
+merch_002,Bluepeak Goods,food_and_beverage,US,2024-07-04,0.905
+merch_003,Copperline Supply Co.,apparel,US,2025-12-17,0.893
+merch_004,Fernwood Market,home_goods,US,2026-04-20,0.941
+merch_005,Harborlight Studio,health_fitness,US,2025-01-21,0.888
+merch_006,Ironwood Bakery,electronics,CA,2025-05-27,0.883
+merch_007,Juniper Coffee Roasters,grocery,GB,2026-04-29,0.9
+merch_008,Kestrel Apparel,services,DE,2025-03-03,0.934
+merch_009,Lakeside Home & Living,entertainment,FR,2025-01-05,0.898
+merch_010,Maplecrest Pet Co.,travel,AU,2024-10-06,0.943
+merch_011,Oakhaven Fitness,retail,JP,2025-05-30,0.9
+merch_012,Pinefield Books,food_and_beverage,MX,2024-12-07,0.905
+merch_013,Quartz Electronics,apparel,US,2026-07-27,0.948
+merch_014,Ridgeline Florist,home_goods,US,2026-02-20,0.943
+merch_015,Silverfern Toys,health_fitness,US,2025-08-19,0.905
+merch_016,Timberline Jewelry,electronics,US,2025-12-25,0.966
+merch_017,Umber Outdoor,grocery,US,2025-08-23,0.889
+merch_018,Violet Kitchen Co.,services,CA,2025-07-09,0.889
+merch_019,Willowbrook Stationery,entertainment,GB,2024-03-18,0.911
+merch_020,Yellowpine Cycles,travel,DE,2025-11-05,0.953
+merch_021,Zephyr Pharmacy,retail,FR,2024-07-16,0.921
+merch_022,Alder Garden Center,food_and_beverage,AU,2026-03-28,0.968
+merch_023,Birchwood Delicatessen,apparel,JP,2025-07-11,0.887
+merch_024,Cedarfall Textiles,home_goods,MX,2025-10-06,0.955
+merch_025,Dunmore Workshop,health_fitness,US,2024-11-07,0.96

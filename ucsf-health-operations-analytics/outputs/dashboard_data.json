@@ -1,0 +1,25 @@
+{
+  "occupancy": {
+    "days": 720,
+    "avg_occupancy_rate": 0.7401,
+    "max_occupancy_rate": 0.875,
+    "admissions": 2581,
+    "discharges": 2597,
+    "patient_days": 15188
+  },
+  "workforce": {
+    "worked_hours": 158634.8,
+    "overtime_hours": 7547.2,
+    "agency_hours": 6438.3,
+    "avg_hours_per_patient_day": 10.44,
+    "overtime_share": 0.0476
+  },
+  "encounters": {
+    "encounters": 3000,
+    "avg_los_days": 3.28,
+    "total_charges_usd": 45328143.69,
+    "avg_charge_usd": 15109.38,
+    "reconciled": 3000,
+    "reconciliation_rate": 1.0
+  }
+}

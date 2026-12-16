@@ -1,0 +1,36 @@
+{
+  "v1": {
+    "prompt_version": "v1",
+    "n_notes": 120,
+    "overall_accuracy": 0.8933,
+    "per_field_accuracy": {
+      "department": 1.0,
+      "request_type": 1.0,
+      "priority": 0.9167,
+      "beds_needed": 0.5583,
+      "follow_up_days": 0.9917
+    },
+    "abstention_rate": 0.2283,
+    "correct_abstentions": 90,
+    "missed_fields_abstained_despite_stated": 47,
+    "mean_latency_ms": 0.016,
+    "p95_latency_ms": 0.021
+  },
+  "v2": {
+    "prompt_version": "v2",
+    "n_notes": 120,
+    "overall_accuracy": 1.0,
+    "per_field_accuracy": {
+      "department": 1.0,
+      "request_type": 1.0,
+      "priority": 1.0,
+      "beds_needed": 1.0,
+      "follow_up_days": 1.0
+    },
+    "abstention_rate": 0.16,
+    "correct_abstentions": 96,
+    "missed_fields_abstained_despite_stated": 0,
+    "mean_latency_ms": 0.023,
+    "p95_latency_ms": 0.029
+  }
+}

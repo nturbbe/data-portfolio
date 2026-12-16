@@ -1,0 +1,14 @@
+# Local dbt profile — DuckDB only. No credentials in this file.
+# Copy profiles.yml.example to profiles.yml and fill in the Snowflake
+# values to run against Snowflake (target: prod).
+benchling_biotech_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      # No `extensions:` block: nothing in this project reads parquet, and
+      # listing it makes DuckDB try to download it at startup (fails in a
+      # sandbox without extension-registry access). Add it back only if a
+      # model actually needs parquet.
+      threads: 4

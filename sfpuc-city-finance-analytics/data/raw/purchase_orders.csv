@@ -1,0 +1,61 @@
+po_id,vendor_id,vendor_name,department_code,fund_id,po_amount_usd,po_date,status
+PO-001,V-01,Aldervale Pipe & Supply Co.,WTR,WEF,310991.97,2025-07-15,open
+PO-002,V-02,Cascade Valve Works,WTR,CPF,27347.18,2025-08-15,open
+PO-003,V-03,Summit Electrical Contractors,WW,WWF,427767.63,2025-10-15,open
+PO-004,V-04,Blue Ridge Paving LLC,WW,CPF,345787.09,2025-11-15,closed
+PO-005,V-05,Harbor Chemical Supply,PWR,PEF,109349.64,2025-09-15,open
+PO-006,V-06,Evergreen Landscaping Services,PWR,CPF,33581.84,2025-10-15,open
+PO-007,V-07,Metro Fleet Services,PW,GF,217255.98,2025-09-15,open
+PO-008,V-08,Precision Instrumentation Inc.,PW,CPF,126456.21,2025-10-15,closed
+PO-009,V-09,Golden State Consulting Group,PRK,GF,408583.34,2025-11-15,open
+PO-010,V-10,Pacific Office Solutions,FIN,GF,85869.42,2025-09-15,open
+PO-011,V-01,Aldervale Pipe & Supply Co.,FIN,GRF,117260.83,2025-07-15,open
+PO-012,V-02,Cascade Valve Works,WTR,WEF,281494.37,2025-08-15,closed
+PO-013,V-03,Summit Electrical Contractors,WTR,CPF,262514.71,2025-09-15,open
+PO-014,V-04,Blue Ridge Paving LLC,WW,WWF,383380.49,2025-11-15,open
+PO-015,V-05,Harbor Chemical Supply,WW,CPF,299377.00,2025-07-15,open
+PO-016,V-06,Evergreen Landscaping Services,PWR,PEF,331538.91,2025-12-15,closed
+PO-017,V-07,Metro Fleet Services,PWR,CPF,258583.09,2025-12-15,open
+PO-018,V-08,Precision Instrumentation Inc.,PW,GF,99393.33,2025-09-15,open
+PO-019,V-09,Golden State Consulting Group,PW,CPF,292426.79,2025-10-15,open
+PO-020,V-10,Pacific Office Solutions,PRK,GF,141261.68,2025-11-15,closed
+PO-021,V-01,Aldervale Pipe & Supply Co.,FIN,GF,125557.81,2025-09-15,open
+PO-022,V-02,Cascade Valve Works,FIN,GRF,441327.23,2025-08-15,open
+PO-023,V-03,Summit Electrical Contractors,WTR,WEF,315350.74,2025-08-15,open
+PO-024,V-04,Blue Ridge Paving LLC,WTR,CPF,117352.88,2025-10-15,closed
+PO-025,V-05,Harbor Chemical Supply,WW,WWF,72518.52,2025-11-15,open
+PO-026,V-06,Evergreen Landscaping Services,WW,CPF,205478.94,2025-10-15,open
+PO-027,V-07,Metro Fleet Services,PWR,PEF,74890.41,2025-08-15,open
+PO-028,V-08,Precision Instrumentation Inc.,PWR,CPF,134610.38,2025-08-15,closed
+PO-029,V-09,Golden State Consulting Group,PW,GF,247330.26,2025-12-15,open
+PO-030,V-10,Pacific Office Solutions,PW,CPF,213570.60,2025-09-15,open
+PO-031,V-01,Aldervale Pipe & Supply Co.,PRK,GF,106871.36,2025-12-15,open
+PO-032,V-02,Cascade Valve Works,FIN,GF,287479.20,2025-10-15,closed
+PO-033,V-03,Summit Electrical Contractors,FIN,GRF,313684.78,2025-09-15,open
+PO-034,V-04,Blue Ridge Paving LLC,WTR,WEF,389885.21,2025-07-15,open
+PO-035,V-05,Harbor Chemical Supply,WTR,CPF,249402.74,2025-09-15,open
+PO-036,V-06,Evergreen Landscaping Services,WW,WWF,143283.81,2025-07-15,closed
+PO-037,V-07,Metro Fleet Services,WW,CPF,426442.03,2025-12-15,open
+PO-038,V-08,Precision Instrumentation Inc.,PWR,PEF,189893.20,2025-10-15,open
+PO-039,V-09,Golden State Consulting Group,PWR,CPF,415231.33,2025-11-15,open
+PO-040,V-10,Pacific Office Solutions,PW,GF,156244.48,2025-11-15,closed
+PO-041,V-01,Aldervale Pipe & Supply Co.,PW,CPF,203713.59,2025-10-15,open
+PO-042,V-02,Cascade Valve Works,PRK,GF,336393.79,2025-12-15,open
+PO-043,V-03,Summit Electrical Contractors,FIN,GF,228519.56,2025-11-15,open
+PO-044,V-04,Blue Ridge Paving LLC,FIN,GRF,326487.50,2025-10-15,closed
+PO-045,V-05,Harbor Chemical Supply,WTR,WEF,282350.43,2025-10-15,open
+PO-046,V-06,Evergreen Landscaping Services,WTR,CPF,109472.76,2025-12-15,open
+PO-047,V-07,Metro Fleet Services,WW,WWF,202436.96,2025-12-15,open
+PO-048,V-08,Precision Instrumentation Inc.,WW,CPF,164516.19,2025-10-15,closed
+PO-049,V-09,Golden State Consulting Group,PWR,PEF,288867.56,2025-10-15,open
+PO-050,V-10,Pacific Office Solutions,PWR,CPF,37868.55,2025-09-15,open
+PO-051,V-01,Aldervale Pipe & Supply Co.,PW,GF,260791.31,2025-12-15,open
+PO-052,V-02,Cascade Valve Works,PW,CPF,275143.92,2025-09-15,closed
+PO-053,V-03,Summit Electrical Contractors,PRK,GF,284570.41,2025-12-15,open
+PO-054,V-04,Blue Ridge Paving LLC,FIN,GF,83159.83,2025-08-15,open
+PO-055,V-05,Harbor Chemical Supply,FIN,GRF,337218.91,2025-09-15,open
+PO-056,V-06,Evergreen Landscaping Services,WTR,WEF,387762.57,2025-12-15,closed
+PO-057,V-07,Metro Fleet Services,WTR,CPF,304408.63,2025-12-15,open
+PO-058,V-08,Precision Instrumentation Inc.,WW,WWF,293205.31,2025-12-15,open
+PO-059,V-09,Golden State Consulting Group,WW,CPF,177947.39,2025-09-15,open
+PO-060,V-10,Pacific Office Solutions,PWR,PEF,422878.61,2025-09-15,closed

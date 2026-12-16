@@ -1,0 +1,19 @@
+select
+    session_id,
+    epoch_n,
+    epoch_start_s,
+    n_samples,
+    n_missing,
+    n_artifact,
+    n_dropout,
+    n_flatline,
+    pct_good,
+    mean_hr_bpm,
+    sd_hr_bpm,
+    mean_hr_filtered_bpm,
+    rmssd_bpm,
+    mean_spo2_pct,
+    min_spo2_pct,
+    n_gap_flags,
+    n_jump_flags
+from read_csv('{{ var("processed_data_path") }}/epochs.csv', header = true)

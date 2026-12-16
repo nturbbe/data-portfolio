@@ -1,0 +1,6 @@
+# Local Airflow execution for the synthetic portfolio DAG.
+# Python 3.12. Install into a venv OUTSIDE this folder, with the
+# official constraints file (see README "Run with Airflow"):
+#   pip install -r requirements-airflow.txt \
+#     --constraint https://raw.githubusercontent.com/apache/airflow/constraints-2.10.5/constraints-3.12.txt
+apache-airflow==2.10.5

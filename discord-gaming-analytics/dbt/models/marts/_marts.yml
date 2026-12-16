@@ -1,0 +1,52 @@
+version: 2
+
+models:
+  - name: mart_gaming_engagement_daily
+    description: "Daily engagement. Grain: one row per day. Source for the DAU/WAU trend chart."
+    columns:
+      - name: session_date
+        tests:
+          - unique
+          - not_null
+      - name: dau
+        tests:
+          - not_null
+
+  - name: mart_game_performance
+    description: "Game performance, full 90-day window. Grain: one row per game."
+    columns:
+      - name: game_id
+        tests:
+          - unique
+          - not_null
+      - name: total_sessions
+        tests:
+          - not_null
+
+  - name: mart_experiment_results
+    description: "A/B results for game_recommendation_shelf_v1. Grain: one row per experiment group."
+    columns:
+      - name: experiment_group
+        tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["treatment", "control"]
+      - name: conversion_rate
+        tests:
+          - not_null
+
+  - name: mart_user_retention_cohorts
+    description: "Retention by signup-date cohort. Grain: one row per cohort date."
+    columns:
+      - name: cohort_date
+        tests:
+          - unique
+          - not_null
+      - name: retention_d7_rate
+        tests:
+          - not_null
+      - name: retention_d30_rate
+        tests:
+          - not_null

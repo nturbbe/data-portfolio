@@ -1,0 +1,69 @@
+version: 2
+
+models:
+  - name: stg_funds
+    columns:
+      - name: fund_id
+        tests: [unique, not_null]
+  - name: stg_budgets
+    columns:
+      - name: budget_line_id
+        tests: [unique, not_null]
+      - name: revised_budget_usd
+        tests: [not_null]
+  - name: stg_actuals
+    columns:
+      - name: budget_line_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_budgets')
+              field: budget_line_id
+      - name: actual_amount_usd
+        tests: [not_null]
+  - name: stg_revenues
+    columns:
+      - name: fund_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_funds')
+              field: fund_id
+  - name: stg_capital_projects
+    columns:
+      - name: project_id
+        tests: [unique, not_null]
+  - name: stg_capital_spend
+    columns:
+      - name: project_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_capital_projects')
+              field: project_id
+  - name: stg_grants
+    columns:
+      - name: grant_id
+        tests: [unique, not_null]
+  - name: stg_grant_draws
+    columns:
+      - name: grant_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_grants')
+              field: grant_id
+  - name: stg_purchase_orders
+    columns:
+      - name: po_id
+        tests: [unique, not_null]
+  - name: stg_vendor_payments
+    columns:
+      - name: payment_id
+        tests: [unique, not_null]
+      - name: po_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_purchase_orders')
+              field: po_id

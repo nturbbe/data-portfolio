@@ -1,0 +1,43 @@
+{
+  "batch_stats": {
+    "duplicates_skipped": 45,
+    "late_applied": 230,
+    "read": 965,
+    "upserted": 690
+  },
+  "checkpoints": {
+    "0": 312,
+    "1": 345,
+    "2": 305
+  },
+  "dq_checks": {
+    "gold_matches_silver_count": true,
+    "no_null_order_id": true,
+    "positive_amounts": true,
+    "valid_statuses": true
+  },
+  "dq_passed": true,
+  "ds": "2026-12-15",
+  "events_in_log": 965,
+  "gold_by_status": {
+    "created": {
+      "orders": 61,
+      "revenue": 16139.79
+    },
+    "paid": {
+      "orders": 80,
+      "revenue": 20423.38
+    },
+    "refunded": {
+      "orders": 76,
+      "revenue": 18348.87
+    },
+    "shipped": {
+      "orders": 70,
+      "revenue": 16653.68
+    }
+  },
+  "seed": 61215,
+  "silver_orders": 287,
+  "synthetic": true
+}

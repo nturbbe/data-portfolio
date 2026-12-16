@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: mart_unit_occupancy_daily
+    description: Daily bed occupancy + throughput per unit (synthetic).
+    columns:
+      - name: ops_date
+        tests: [not_null]
+      - name: unit_id
+        tests: [not_null]
+      - name: occupancy_rate
+        tests: [not_null]
+      - name: census
+        tests: [not_null]
+  - name: mart_workforce_daily
+    description: Daily workforce hours per unit x role (synthetic).
+    columns:
+      - name: ops_date
+        tests: [not_null]
+      - name: unit_id
+        tests: [not_null]
+      - name: role
+        tests: [not_null]
+      - name: worked_hours
+        tests: [not_null]
+  - name: mart_encounter_summary
+    description: Encounter-level charges, reconciled to charge lines.
+    columns:
+      - name: encounter_id
+        tests: [unique, not_null]
+      - name: length_of_stay_days
+        tests: [not_null]
+      - name: total_charge_usd
+        tests: [not_null]
+      - name: charge_reconciled
+        tests: [not_null]

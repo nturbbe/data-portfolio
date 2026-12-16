@@ -1,0 +1,41 @@
+account_id,account_name,segment,region,industry_subtype,arr_usd,cs_health_score,primary_contact_name,primary_contact_email,primary_contact_phone,created_date
+ACC-001,Solace Bio,Mid-Market,Europe,Research Tools,245000,92,Nina Novak,nina.novak@solacebio.example.com,+1-415-555-658,2024-06-30
+ACC-002,Summit Bio,Enterprise,North America,Research Tools,947000,86,Nina Chen,nina.chen@summitbio.example.com,+1-415-555-818,2025-02-18
+ACC-003,Fjord Health,Mid-Market,North America,Diagnostics,123000,58,Elena Meyer,elena.meyer@fjordhealth.example.com,+1-415-555-881,2025-12-14
+ACC-004,Apex Biologics,Enterprise,Europe,Research Tools,2235000,74,Grace Ahmed,grace.ahmed@apexbiologics.example.com,+1-415-555-649,2025-02-06
+ACC-005,Apex Life Sciences,Enterprise,Europe,Therapeutics,1787000,87,Grace Lopez,grace.lopez@apexlifesciences.example.com,+1-415-555-333,2025-12-31
+ACC-006,Fjord Therapeutics,Mid-Market,North America,Diagnostics,352000,87,Grace Singh,grace.singh@fjordtherapeutics.example.com,+1-415-555-373,2024-06-13
+ACC-007,Lumen Oncology,Mid-Market,North America,Genomics,393000,85,Nina Singh,nina.singh@lumenoncology.example.com,+1-415-555-804,2025-09-13
+ACC-008,Lotus Bio,Enterprise,North America,Diagnostics,565000,81,Lucas Kaur,lucas.kaur@lotusbio.example.com,+1-415-555-997,2025-08-20
+ACC-009,Willow Biologics,SMB,North America,Diagnostics,102000,92,Victor Novak,victor.novak@willowbiologics.example.com,+1-415-555-674,2025-07-27
+ACC-010,Echo Biologics,SMB,Asia-Pacific,Diagnostics,71000,77,Grace Wang,grace.wang@echobiologics.example.com,+1-415-555-605,2026-01-07
+ACC-011,Solace Genomics,Mid-Market,North America,Agricultural Biotech,468000,74,Hannah Kim,hannah.kim@solacegenomics.example.com,+1-415-555-641,2024-08-28
+ACC-012,Helix Therapeutics,Mid-Market,North America,Cell & Gene Therapy,394000,55,Chris Tanaka,chris.tanaka@helixtherapeutics.example.com,+1-415-555-564,2025-05-20
+ACC-013,Zephyr Genomics,Mid-Market,North America,Diagnostics,174000,79,Fatima Lopez,fatima.lopez@zephyrgenomics.example.com,+1-415-555-897,2026-04-21
+ACC-014,Falcon Labs,Mid-Market,North America,Diagnostics,177000,81,Grace Fischer,grace.fischer@falconlabs.example.com,+1-415-555-180,2024-10-14
+ACC-015,Lumen Life Sciences,SMB,North America,Agricultural Biotech,36000,72,Iris Singh,iris.singh@lumenlifesciences.example.com,+1-415-555-316,2025-09-30
+ACC-016,Keystone Biologics,SMB,Asia-Pacific,Cell & Gene Therapy,103000,52,Grace Silva,grace.silva@keystonebiologics.example.com,+1-415-555-353,2026-01-07
+ACC-017,Mosaic Bio,Mid-Market,North America,Research Tools,237000,48,Nina Chen,nina.chen@mosaicbio.example.com,+1-415-555-334,2026-01-20
+ACC-018,Mosaic Therapeutics,Mid-Market,North America,Research Tools,262000,81,Iris Lopez,iris.lopez@mosaictherapeutics.example.com,+1-415-555-690,2025-08-09
+ACC-019,Vertex Biologics,Enterprise,North America,Cell & Gene Therapy,698000,91,Hannah Rossi,hannah.rossi@vertexbiologics.example.com,+1-415-555-155,2024-07-10
+ACC-020,Meridian Bio,Mid-Market,North America,Agricultural Biotech,293000,73,Maya Wang,maya.wang@meridianbio.example.com,+1-415-555-243,2025-10-03
+ACC-021,Ion Health,Enterprise,Europe,Agricultural Biotech,2390000,51,Jordan Silva,jordan.silva@ionhealth.example.com,+1-415-555-151,2024-10-31
+ACC-022,Glacier Genomics,Mid-Market,Asia-Pacific,Diagnostics,366000,69,David Kaur,david.kaur@glaciergenomics.example.com,+1-415-555-102,2025-07-06
+ACC-023,Umbra Pharma,Mid-Market,North America,Diagnostics,494000,48,Iris Novak,iris.novak@umbrapharma.example.com,+1-415-555-693,2026-02-20
+ACC-024,Kestrel Oncology,Mid-Market,Asia-Pacific,Therapeutics,391000,56,Elena Patel,elena.patel@kestreloncology.example.com,+1-415-555-170,2026-02-20
+ACC-025,Glacier Biologics,Enterprise,Europe,Cell & Gene Therapy,2323000,87,Nina Patel,nina.patel@glacierbiologics.example.com,+1-415-555-697,2024-11-07
+ACC-026,Lotus Pharma,Enterprise,North America,Diagnostics,1966000,87,Lucas Wang,lucas.wang@lotuspharma.example.com,+1-415-555-760,2024-12-10
+ACC-027,Lotus Therapeutics,Enterprise,North America,Agricultural Biotech,1772000,61,Maya Kim,maya.kim@lotustherapeutics.example.com,+1-415-555-235,2026-01-18
+ACC-028,Glacier Labs,Enterprise,Europe,Agricultural Biotech,1397000,64,Fatima Chen,fatima.chen@glacierlabs.example.com,+1-415-555-779,2025-10-12
+ACC-029,Harbor Therapeutics,SMB,North America,Diagnostics,115000,90,Sam Ahmed,sam.ahmed@harbortherapeutics.example.com,+1-415-555-451,2024-05-31
+ACC-030,Harbor Life Sciences,Mid-Market,Europe,Therapeutics,146000,45,Jordan Meyer,jordan.meyer@harborlifesciences.example.com,+1-415-555-441,2024-05-18
+ACC-031,Harbor Genomics,Mid-Market,North America,Research Tools,402000,54,Hannah Chen,hannah.chen@harborgenomics.example.com,+1-415-555-658,2025-02-04
+ACC-032,Echo Life Sciences,Enterprise,North America,Therapeutics,761000,67,Priya Fischer,priya.fischer@echolifesciences.example.com,+1-415-555-315,2025-08-29
+ACC-033,Meridian Labs,SMB,Asia-Pacific,Diagnostics,72000,71,Sam Wang,sam.wang@meridianlabs.example.com,+1-415-555-125,2025-04-01
+ACC-034,Ridgeline Biosciences,Enterprise,Asia-Pacific,Cell & Gene Therapy,2112000,59,Maya Kaur,maya.kaur@ridgelinebiosciences.example.com,+1-415-555-304,2025-04-19
+ACC-035,Keystone Biosciences,Enterprise,North America,Therapeutics,1851000,94,David Kaur,david.kaur@keystonebiosciences.example.com,+1-415-555-385,2024-06-11
+ACC-036,Zephyr Biologics,Mid-Market,North America,Genomics,394000,56,Lucas Chen,lucas.chen@zephyrbiologics.example.com,+1-415-555-694,2026-02-07
+ACC-037,Meridian Oncology,Mid-Market,Europe,Agricultural Biotech,493000,52,Lucas Meyer,lucas.meyer@meridianoncology.example.com,+1-415-555-494,2025-10-15
+ACC-038,Harbor Bio,Mid-Market,North America,Research Tools,120000,66,David Rossi,david.rossi@harborbio.example.com,+1-415-555-738,2024-05-15
+ACC-039,Solace Pharma,Mid-Market,North America,Genomics,461000,80,Hannah Tanaka,hannah.tanaka@solacepharma.example.com,+1-415-555-230,2025-01-03
+ACC-040,Prairie Genomics,Mid-Market,North America,Diagnostics,274000,72,Omar Chen,omar.chen@prairiegenomics.example.com,+1-415-555-904,2024-08-15

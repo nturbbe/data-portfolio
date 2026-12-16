@@ -1,0 +1,24 @@
+$ airflow version
+2.10.5
+
+$ python -m unittest discover -s tests -v
+[2026-12-16T06:17:09.276+0000] {dagbag.py:588} INFO - Filling up the DagBag from <project>/dags
+test_dag_imports_without_errors (test_dag.TestDag.test_dag_imports_without_errors) ... ok
+test_retries_and_catchup_configured (test_dag.TestDag.test_retries_and_catchup_configured) ... ok
+test_task_count_and_chain (test_dag.TestDag.test_task_count_and_chain) ... ok
+test_different_dates_are_independent_partitions (test_lakehouse_tasks.TestLakehouseTasks.test_different_dates_are_independent_partitions) ... ok
+test_dq_blocks_bad_data (test_lakehouse_tasks.TestLakehouseTasks.test_dq_blocks_bad_data) ... ok
+test_flaky_source_fails_once_then_recovers (test_lakehouse_tasks.TestLakehouseTasks.test_flaky_source_fails_once_then_recovers) ... ok
+test_full_day_run_passes_dq (test_lakehouse_tasks.TestLakehouseTasks.test_full_day_run_passes_dq) ... ok
+test_rerun_same_date_is_idempotent (test_lakehouse_tasks.TestLakehouseTasks.test_rerun_same_date_is_idempotent) ... ok
+test_checkpoint_resume_skips_processed (test_pipeline.TestPipeline.test_checkpoint_resume_skips_processed) ... ok
+test_deterministic_seed (test_pipeline.TestPipeline.test_deterministic_seed) ... ok
+test_duplicates_and_late_events_present (test_pipeline.TestPipeline.test_duplicates_and_late_events_present) ... ok
+test_gold_and_dq (test_pipeline.TestPipeline.test_gold_and_dq) ... ok
+test_latest_event_wins (test_pipeline.TestPipeline.test_latest_event_wins) ... ok
+test_merge_is_idempotent (test_pipeline.TestPipeline.test_merge_is_idempotent) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.678s
+
+OK

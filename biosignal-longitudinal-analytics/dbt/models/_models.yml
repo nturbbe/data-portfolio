@@ -1,0 +1,71 @@
+version: 2
+
+models:
+  - name: stg_subjects
+    columns:
+      - name: subject_id
+        tests: [not_null, unique]
+      - name: study_arm
+        tests: [not_null, accepted_values: {values: ['control', 'intervention']}]
+  - name: stg_visits
+    columns:
+      - name: visit_id
+        tests: [not_null, unique]
+      - name: subject_id
+        tests: [not_null, relationships: {to: ref('stg_subjects'), field: subject_id}]
+      - name: visit_status
+        tests: [not_null, accepted_values: {values: ['completed', 'missed']}]
+      - name: visit_number
+        tests: [not_null]
+  - name: stg_sessions
+    columns:
+      - name: session_id
+        tests: [not_null, unique]
+      - name: visit_id
+        tests: [not_null, relationships: {to: ref('stg_visits'), field: visit_id}]
+  - name: stg_samples
+    columns:
+      - name: session_id
+        tests: [not_null, relationships: {to: ref('stg_sessions'), field: session_id}]
+      - name: signal_quality
+        tests: [not_null, accepted_values: {values: ['good', 'artifact', 'dropout', 'flatline']}]
+  - name: stg_epochs
+    columns:
+      - name: session_id
+        tests: [not_null, relationships: {to: ref('stg_sessions'), field: session_id}]
+      - name: epoch_n
+        tests: [not_null]
+      - name: pct_good
+        tests: [not_null]
+  - name: mart_cohort_epoch
+    columns:
+      - name: session_id
+        tests: [not_null]
+      - name: epoch_n
+        tests: [not_null]
+      - name: subject_id
+        tests: [not_null, relationships: {to: ref('stg_subjects'), field: subject_id}]
+      - name: mean_hr_bpm
+        tests: [not_null]
+      - name: pct_good
+        tests: [not_null]
+  - name: mart_subject_longitudinal
+    columns:
+      - name: subject_id
+        tests: [not_null, relationships: {to: ref('stg_subjects'), field: subject_id}]
+      - name: visit_number
+        tests: [not_null]
+      - name: n_epochs
+        tests: [not_null]
+  - name: mart_signal_quality
+    columns:
+      - name: session_id
+        tests: [not_null, unique]
+      - name: quality_band
+        tests: [not_null, accepted_values: {values: ['high', 'acceptable', 'review']}]
+  - name: int_subject_visit_completeness
+    columns:
+      - name: subject_id
+        tests: [not_null, unique]
+      - name: completeness_pct
+        tests: [not_null]

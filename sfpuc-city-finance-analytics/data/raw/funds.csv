@@ -1,0 +1,7 @@
+fund_id,fund_name,fund_type,beginning_balance_usd
+GF,General Fund,governmental,8200000.00
+WEF,Water Enterprise Fund,enterprise,12500000.00
+WWF,Wastewater Enterprise Fund,enterprise,9800000.00
+PEF,Power Enterprise Fund,enterprise,7400000.00
+CPF,Capital Projects Fund,capital,15000000.00
+GRF,Grants Fund,special_revenue,2100000.00

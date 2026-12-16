@@ -1,0 +1,129 @@
+version: 2
+
+models:
+  - name: stg_accounts
+    description: "Accounts (Salesforce Account equivalent). PII in staging only."
+    columns:
+      - name: account_id
+        description: "Primary key. One row per account."
+        tests:
+          - unique
+          - not_null
+      - name: segment
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Enterprise", "Mid-Market", "SMB"]
+      - name: arr_usd
+        tests:
+          - not_null
+      - name: cs_health_score
+        tests:
+          - not_null
+
+  - name: stg_users
+    description: "Product users. PII (user_name, user_email) in staging only."
+    columns:
+      - name: user_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+              field: account_id
+
+  - name: stg_opportunities
+    description: "GTM opportunities (Salesforce Opportunity equivalent)."
+    columns:
+      - name: opportunity_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+              field: account_id
+      - name: stage
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Prospecting", "Qualification", "Proposal", "Negotiation", "Closed Won", "Closed Lost"]
+      - name: amount_usd
+        tests:
+          - not_null
+
+  - name: stg_sales_targets
+    description: "Quarterly quota targets by segment."
+    columns:
+      - name: segment
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Enterprise", "Mid-Market", "SMB"]
+      - name: quarter
+        tests:
+          - not_null
+      - name: quota_usd
+        tests:
+          - not_null
+
+  - name: stg_product_events
+    description: "Product behavioural events, governed by docs/taxonomy.yml."
+    columns:
+      - name: event_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+              field: account_id
+      - name: user_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_users')
+              field: user_id
+      - name: event_name
+        tests:
+          - not_null
+      - name: event_ts
+        tests:
+          - not_null
+
+  - name: stg_ai_agent_runs
+    description: "AI agent run telemetry."
+    columns:
+      - name: run_id
+        tests:
+          - unique
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+              field: account_id
+      - name: agent_name
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["experiment-designer", "notebook-summarizer", "protocol-assistant", "registry-curator"]
+      - name: latency_ms
+        tests:
+          - not_null
+      - name: cost_usd
+        tests:
+          - not_null

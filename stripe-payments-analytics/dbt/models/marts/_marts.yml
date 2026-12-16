@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: mart_daily_payments_summary
+    description: Daily payments volume, auth/capture rates, refunds, disputes, net revenue.
+    columns:
+      - name: payment_date
+        tests: [unique, not_null]
+  - name: mart_merchant_performance
+    description: Per-merchant GTV, auth/refund/dispute rates and net revenue.
+    columns:
+      - name: merchant_id
+        tests: [unique, not_null]
+  - name: mart_fraud_risk_daily
+    description: Daily fraud-rule flag counts and flagged captured dollars.
+    columns:
+      - name: payment_date
+        tests: [unique, not_null]
+  - name: mart_revenue_reconciliation
+    description: Daily authorised vs captured vs refunded vs net revenue.
+    columns:
+      - name: payment_date
+        tests: [unique, not_null]

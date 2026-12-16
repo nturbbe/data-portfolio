@@ -1,0 +1,58 @@
+{
+  "ED.bed_requests": {
+    "baseline_mean": 18.58,
+    "recent_mean": 21.71,
+    "mean_shift_pct": 16.9,
+    "psi": 0.373,
+    "drifted": true
+  },
+  "ED.avg_wait_minutes": {
+    "baseline_mean": 44.85,
+    "recent_mean": 58.52,
+    "mean_shift_pct": 30.5,
+    "psi": 1.439,
+    "drifted": true
+  },
+  "ICU.bed_requests": {
+    "baseline_mean": 6.22,
+    "recent_mean": 5.72,
+    "mean_shift_pct": -8.0,
+    "psi": 0.081,
+    "drifted": false
+  },
+  "ICU.avg_wait_minutes": {
+    "baseline_mean": 19.91,
+    "recent_mean": 19.74,
+    "mean_shift_pct": -0.9,
+    "psi": 0.031,
+    "drifted": false
+  },
+  "MedSurg.bed_requests": {
+    "baseline_mean": 12.38,
+    "recent_mean": 14.38,
+    "mean_shift_pct": 16.2,
+    "psi": 0.248,
+    "drifted": true
+  },
+  "MedSurg.avg_wait_minutes": {
+    "baseline_mean": 29.87,
+    "recent_mean": 41.6,
+    "mean_shift_pct": 39.3,
+    "psi": 1.751,
+    "drifted": true
+  },
+  "Oncology.bed_requests": {
+    "baseline_mean": 8.45,
+    "recent_mean": 7.74,
+    "mean_shift_pct": -8.5,
+    "psi": 0.072,
+    "drifted": false
+  },
+  "Oncology.avg_wait_minutes": {
+    "baseline_mean": 24.99,
+    "recent_mean": 24.92,
+    "mean_shift_pct": -0.3,
+    "psi": 0.012,
+    "drifted": false
+  }
+}

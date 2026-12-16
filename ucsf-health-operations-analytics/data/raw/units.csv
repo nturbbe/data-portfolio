@@ -1,0 +1,9 @@
+unit_id,unit_name,unit_type,licensed_beds
+U01,Emergency Department,Emergency,32
+U02,Intensive Care Unit,Critical Care,24
+U03,Medical-Surgical A,Med-Surg,36
+U04,Medical-Surgical B,Med-Surg,36
+U05,Telemetry,Cardiac,28
+U06,Step-Down Unit,Critical Care,20
+U07,Oncology,Specialty,22
+U08,Orthopedics,Surgical,30

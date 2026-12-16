@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: int_budget_monthly
+    columns:
+      - name: budget_line_id
+        tests: [not_null]
+      - name: actual_month
+        tests: [not_null]
+  - name: int_fund_balance
+    columns:
+      - name: fund_id
+        tests: [unique, not_null]
+  - name: int_po_payments
+    columns:
+      - name: po_id
+        tests: [unique, not_null]
+  - name: int_grant_utilization
+    columns:
+      - name: grant_id
+        tests: [unique, not_null]

@@ -1,0 +1,1764 @@
+{
+  "project": "discord-gaming-analytics",
+  "data": "SYNTHETIC \u2014 generated with seed 42, 2026-09-01 to 2026-11-29. Not real Discord data.",
+  "window": {
+    "start": "2026-09-01",
+    "end": "2026-11-29",
+    "days": 90
+  },
+  "totals": {
+    "users": 5000,
+    "games": 20,
+    "sessions": 60000,
+    "dau_min": 280,
+    "dau_max": 975,
+    "dau_mean": 521.5
+  },
+  "dau_trend": [
+    {
+      "date": "2026-09-01",
+      "dau": 308,
+      "sessions": 357,
+      "avg_session_minutes": 52.91
+    },
+    {
+      "date": "2026-09-02",
+      "dau": 283,
+      "sessions": 342,
+      "avg_session_minutes": 54.84
+    },
+    {
+      "date": "2026-09-03",
+      "dau": 315,
+      "sessions": 362,
+      "avg_session_minutes": 55.82
+    },
+    {
+      "date": "2026-09-04",
+      "dau": 280,
+      "sessions": 338,
+      "avg_session_minutes": 52.95
+    },
+    {
+      "date": "2026-09-05",
+      "dau": 321,
+      "sessions": 374,
+      "avg_session_minutes": 52.15
+    },
+    {
+      "date": "2026-09-06",
+      "dau": 309,
+      "sessions": 361,
+      "avg_session_minutes": 56.43
+    },
+    {
+      "date": "2026-09-07",
+      "dau": 311,
+      "sessions": 372,
+      "avg_session_minutes": 51.42
+    },
+    {
+      "date": "2026-09-08",
+      "dau": 327,
+      "sessions": 372,
+      "avg_session_minutes": 51.66
+    },
+    {
+      "date": "2026-09-09",
+      "dau": 307,
+      "sessions": 363,
+      "avg_session_minutes": 52.53
+    },
+    {
+      "date": "2026-09-10",
+      "dau": 316,
+      "sessions": 356,
+      "avg_session_minutes": 49.24
+    },
+    {
+      "date": "2026-09-11",
+      "dau": 328,
+      "sessions": 396,
+      "avg_session_minutes": 51.32
+    },
+    {
+      "date": "2026-09-12",
+      "dau": 325,
+      "sessions": 366,
+      "avg_session_minutes": 54.44
+    },
+    {
+      "date": "2026-09-13",
+      "dau": 319,
+      "sessions": 384,
+      "avg_session_minutes": 51.49
+    },
+    {
+      "date": "2026-09-14",
+      "dau": 340,
+      "sessions": 395,
+      "avg_session_minutes": 52.7
+    },
+    {
+      "date": "2026-09-15",
+      "dau": 332,
+      "sessions": 393,
+      "avg_session_minutes": 55.87
+    },
+    {
+      "date": "2026-09-16",
+      "dau": 319,
+      "sessions": 389,
+      "avg_session_minutes": 52.01
+    },
+    {
+      "date": "2026-09-17",
+      "dau": 316,
+      "sessions": 369,
+      "avg_session_minutes": 54.0
+    },
+    {
+      "date": "2026-09-18",
+      "dau": 360,
+      "sessions": 422,
+      "avg_session_minutes": 50.87
+    },
+    {
+      "date": "2026-09-19",
+      "dau": 372,
+      "sessions": 440,
+      "avg_session_minutes": 52.94
+    },
+    {
+      "date": "2026-09-20",
+      "dau": 344,
+      "sessions": 389,
+      "avg_session_minutes": 53.08
+    },
+    {
+      "date": "2026-09-21",
+      "dau": 355,
+      "sessions": 435,
+      "avg_session_minutes": 50.27
+    },
+    {
+      "date": "2026-09-22",
+      "dau": 329,
+      "sessions": 380,
+      "avg_session_minutes": 56.47
+    },
+    {
+      "date": "2026-09-23",
+      "dau": 364,
+      "sessions": 423,
+      "avg_session_minutes": 52.3
+    },
+    {
+      "date": "2026-09-24",
+      "dau": 379,
+      "sessions": 464,
+      "avg_session_minutes": 50.11
+    },
+    {
+      "date": "2026-09-25",
+      "dau": 360,
+      "sessions": 421,
+      "avg_session_minutes": 54.37
+    },
+    {
+      "date": "2026-09-26",
+      "dau": 392,
+      "sessions": 471,
+      "avg_session_minutes": 53.53
+    },
+    {
+      "date": "2026-09-27",
+      "dau": 383,
+      "sessions": 450,
+      "avg_session_minutes": 52.7
+    },
+    {
+      "date": "2026-09-28",
+      "dau": 382,
+      "sessions": 457,
+      "avg_session_minutes": 54.08
+    },
+    {
+      "date": "2026-09-29",
+      "dau": 406,
+      "sessions": 483,
+      "avg_session_minutes": 53.19
+    },
+    {
+      "date": "2026-09-30",
+      "dau": 390,
+      "sessions": 462,
+      "avg_session_minutes": 54.56
+    },
+    {
+      "date": "2026-10-01",
+      "dau": 423,
+      "sessions": 509,
+      "avg_session_minutes": 54.15
+    },
+    {
+      "date": "2026-10-02",
+      "dau": 394,
+      "sessions": 463,
+      "avg_session_minutes": 51.66
+    },
+    {
+      "date": "2026-10-03",
+      "dau": 416,
+      "sessions": 505,
+      "avg_session_minutes": 53.11
+    },
+    {
+      "date": "2026-10-04",
+      "dau": 426,
+      "sessions": 498,
+      "avg_session_minutes": 56.88
+    },
+    {
+      "date": "2026-10-05",
+      "dau": 444,
+      "sessions": 514,
+      "avg_session_minutes": 51.7
+    },
+    {
+      "date": "2026-10-06",
+      "dau": 428,
+      "sessions": 509,
+      "avg_session_minutes": 52.6
+    },
+    {
+      "date": "2026-10-07",
+      "dau": 427,
+      "sessions": 511,
+      "avg_session_minutes": 52.61
+    },
+    {
+      "date": "2026-10-08",
+      "dau": 432,
+      "sessions": 520,
+      "avg_session_minutes": 50.25
+    },
+    {
+      "date": "2026-10-09",
+      "dau": 453,
+      "sessions": 533,
+      "avg_session_minutes": 53.17
+    },
+    {
+      "date": "2026-10-10",
+      "dau": 467,
+      "sessions": 560,
+      "avg_session_minutes": 53.29
+    },
+    {
+      "date": "2026-10-11",
+      "dau": 433,
+      "sessions": 519,
+      "avg_session_minutes": 49.82
+    },
+    {
+      "date": "2026-10-12",
+      "dau": 490,
+      "sessions": 590,
+      "avg_session_minutes": 50.7
+    },
+    {
+      "date": "2026-10-13",
+      "dau": 466,
+      "sessions": 558,
+      "avg_session_minutes": 54.92
+    },
+    {
+      "date": "2026-10-14",
+      "dau": 451,
+      "sessions": 528,
+      "avg_session_minutes": 51.68
+    },
+    {
+      "date": "2026-10-15",
+      "dau": 457,
+      "sessions": 545,
+      "avg_session_minutes": 51.72
+    },
+    {
+      "date": "2026-10-16",
+      "dau": 476,
+      "sessions": 573,
+      "avg_session_minutes": 53.55
+    },
+    {
+      "date": "2026-10-17",
+      "dau": 498,
+      "sessions": 582,
+      "avg_session_minutes": 52.99
+    },
+    {
+      "date": "2026-10-18",
+      "dau": 495,
+      "sessions": 615,
+      "avg_session_minutes": 52.82
+    },
+    {
+      "date": "2026-10-19",
+      "dau": 529,
+      "sessions": 623,
+      "avg_session_minutes": 54.09
+    },
+    {
+      "date": "2026-10-20",
+      "dau": 499,
+      "sessions": 580,
+      "avg_session_minutes": 51.71
+    },
+    {
+      "date": "2026-10-21",
+      "dau": 505,
+      "sessions": 592,
+      "avg_session_minutes": 53.42
+    },
+    {
+      "date": "2026-10-22",
+      "dau": 470,
+      "sessions": 549,
+      "avg_session_minutes": 50.22
+    },
+    {
+      "date": "2026-10-23",
+      "dau": 498,
+      "sessions": 602,
+      "avg_session_minutes": 53.63
+    },
+    {
+      "date": "2026-10-24",
+      "dau": 527,
+      "sessions": 628,
+      "avg_session_minutes": 52.13
+    },
+    {
+      "date": "2026-10-25",
+      "dau": 546,
+      "sessions": 663,
+      "avg_session_minutes": 52.63
+    },
+    {
+      "date": "2026-10-26",
+      "dau": 580,
+      "sessions": 686,
+      "avg_session_minutes": 53.34
+    },
+    {
+      "date": "2026-10-27",
+      "dau": 568,
+      "sessions": 682,
+      "avg_session_minutes": 54.22
+    },
+    {
+      "date": "2026-10-28",
+      "dau": 567,
+      "sessions": 686,
+      "avg_session_minutes": 51.31
+    },
+    {
+      "date": "2026-10-29",
+      "dau": 574,
+      "sessions": 685,
+      "avg_session_minutes": 49.95
+    },
+    {
+      "date": "2026-10-30",
+      "dau": 575,
+      "sessions": 705,
+      "avg_session_minutes": 50.16
+    },
+    {
+      "date": "2026-10-31",
+      "dau": 554,
+      "sessions": 674,
+      "avg_session_minutes": 51.5
+    },
+    {
+      "date": "2026-11-01",
+      "dau": 601,
+      "sessions": 721,
+      "avg_session_minutes": 51.83
+    },
+    {
+      "date": "2026-11-02",
+      "dau": 568,
+      "sessions": 694,
+      "avg_session_minutes": 54.95
+    },
+    {
+      "date": "2026-11-03",
+      "dau": 566,
+      "sessions": 691,
+      "avg_session_minutes": 52.12
+    },
+    {
+      "date": "2026-11-04",
+      "dau": 596,
+      "sessions": 709,
+      "avg_session_minutes": 49.54
+    },
+    {
+      "date": "2026-11-05",
+      "dau": 637,
+      "sessions": 796,
+      "avg_session_minutes": 54.46
+    },
+    {
+      "date": "2026-11-06",
+      "dau": 634,
+      "sessions": 790,
+      "avg_session_minutes": 55.65
+    },
+    {
+      "date": "2026-11-07",
+      "dau": 634,
+      "sessions": 788,
+      "avg_session_minutes": 53.35
+    },
+    {
+      "date": "2026-11-08",
+      "dau": 657,
+      "sessions": 813,
+      "avg_session_minutes": 50.85
+    },
+    {
+      "date": "2026-11-09",
+      "dau": 686,
+      "sessions": 853,
+      "avg_session_minutes": 52.2
+    },
+    {
+      "date": "2026-11-10",
+      "dau": 636,
+      "sessions": 805,
+      "avg_session_minutes": 52.22
+    },
+    {
+      "date": "2026-11-11",
+      "dau": 668,
+      "sessions": 840,
+      "avg_session_minutes": 52.69
+    },
+    {
+      "date": "2026-11-12",
+      "dau": 720,
+      "sessions": 926,
+      "avg_session_minutes": 52.41
+    },
+    {
+      "date": "2026-11-13",
+      "dau": 668,
+      "sessions": 818,
+      "avg_session_minutes": 51.96
+    },
+    {
+      "date": "2026-11-14",
+      "dau": 705,
+      "sessions": 910,
+      "avg_session_minutes": 51.98
+    },
+    {
+      "date": "2026-11-15",
+      "dau": 733,
+      "sessions": 937,
+      "avg_session_minutes": 54.29
+    },
+    {
+      "date": "2026-11-16",
+      "dau": 710,
+      "sessions": 932,
+      "avg_session_minutes": 54.53
+    },
+    {
+      "date": "2026-11-17",
+      "dau": 720,
+      "sessions": 956,
+      "avg_session_minutes": 52.77
+    },
+    {
+      "date": "2026-11-18",
+      "dau": 800,
+      "sessions": 1023,
+      "avg_session_minutes": 54.58
+    },
+    {
+      "date": "2026-11-19",
+      "dau": 806,
+      "sessions": 1068,
+      "avg_session_minutes": 50.96
+    },
+    {
+      "date": "2026-11-20",
+      "dau": 784,
+      "sessions": 1060,
+      "avg_session_minutes": 51.15
+    },
+    {
+      "date": "2026-11-21",
+      "dau": 809,
+      "sessions": 1111,
+      "avg_session_minutes": 51.47
+    },
+    {
+      "date": "2026-11-22",
+      "dau": 847,
+      "sessions": 1177,
+      "avg_session_minutes": 51.46
+    },
+    {
+      "date": "2026-11-23",
+      "dau": 851,
+      "sessions": 1171,
+      "avg_session_minutes": 51.96
+    },
+    {
+      "date": "2026-11-24",
+      "dau": 886,
+      "sessions": 1314,
+      "avg_session_minutes": 52.51
+    },
+    {
+      "date": "2026-11-25",
+      "dau": 909,
+      "sessions": 1337,
+      "avg_session_minutes": 52.59
+    },
+    {
+      "date": "2026-11-26",
+      "dau": 952,
+      "sessions": 1490,
+      "avg_session_minutes": 53.44
+    },
+    {
+      "date": "2026-11-27",
+      "dau": 970,
+      "sessions": 1648,
+      "avg_session_minutes": 52.79
+    },
+    {
+      "date": "2026-11-28",
+      "dau": 975,
+      "sessions": 1849,
+      "avg_session_minutes": 51.66
+    },
+    {
+      "date": "2026-11-29",
+      "dau": 966,
+      "sessions": 1800,
+      "avg_session_minutes": 53.27
+    }
+  ],
+  "top_games": [
+    {
+      "game_id": "G17",
+      "game_name": "Chess Masters Online",
+      "genre": "Board",
+      "total_sessions": 4623,
+      "distinct_users": 1219,
+      "total_duration_minutes": 241835,
+      "avg_session_minutes": 52.31
+    },
+    {
+      "game_id": "G20",
+      "game_name": "Mystic Card Duel",
+      "genre": "Card",
+      "total_sessions": 4381,
+      "distinct_users": 1231,
+      "total_duration_minutes": 235319,
+      "avg_session_minutes": 53.71
+    },
+    {
+      "game_id": "G13",
+      "game_name": "Tiny Heroes Idle",
+      "genre": "Idle",
+      "total_sessions": 4303,
+      "distinct_users": 1175,
+      "total_duration_minutes": 224334,
+      "avg_session_minutes": 52.13
+    },
+    {
+      "game_id": "G14",
+      "game_name": "Rhythm Rush Live",
+      "genre": "Music",
+      "total_sessions": 4234,
+      "distinct_users": 1192,
+      "total_duration_minutes": 218191,
+      "avg_session_minutes": 51.53
+    },
+    {
+      "game_id": "G18",
+      "game_name": "Dragon Pals Adventure",
+      "genre": "Adventure",
+      "total_sessions": 4017,
+      "distinct_users": 1332,
+      "total_duration_minutes": 210096,
+      "avg_session_minutes": 52.3
+    },
+    {
+      "game_id": "G10",
+      "game_name": "Skybound Explorers",
+      "genre": "Adventure",
+      "total_sessions": 4012,
+      "distinct_users": 1342,
+      "total_duration_minutes": 211886,
+      "avg_session_minutes": 52.81
+    },
+    {
+      "game_id": "G08",
+      "game_name": "Crystal Clash Arena",
+      "genre": "MOBA",
+      "total_sessions": 3929,
+      "distinct_users": 1136,
+      "total_duration_minutes": 206826,
+      "avg_session_minutes": 52.64
+    },
+    {
+      "game_id": "G09",
+      "game_name": "Haunted Manor Mystery",
+      "genre": "Puzzle",
+      "total_sessions": 3544,
+      "distinct_users": 1126,
+      "total_duration_minutes": 187453,
+      "avg_session_minutes": 52.89
+    },
+    {
+      "game_id": "G19",
+      "game_name": "Turbo Soccer Stars",
+      "genre": "Sports",
+      "total_sessions": 2663,
+      "distinct_users": 980,
+      "total_duration_minutes": 139634,
+      "avg_session_minutes": 52.43
+    },
+    {
+      "game_id": "G07",
+      "game_name": "Neon Drift Nights",
+      "genre": "Racing",
+      "total_sessions": 2578,
+      "distinct_users": 1039,
+      "total_duration_minutes": 139280,
+      "avg_session_minutes": 54.03
+    }
+  ],
+  "retention_cohorts": [
+    {
+      "cohort_date": "2026-06-02",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-03",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-04",
+      "cohort_users": 20,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-05",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-06",
+      "cohort_users": 36,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-07",
+      "cohort_users": 38,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-08",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-09",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-10",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-11",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-12",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-13",
+      "cohort_users": 36,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-14",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-15",
+      "cohort_users": 35,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-16",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-17",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-18",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-19",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-20",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-21",
+      "cohort_users": 40,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-22",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-23",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-24",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-25",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-26",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-27",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-28",
+      "cohort_users": 33,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-29",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-06-30",
+      "cohort_users": 33,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-01",
+      "cohort_users": 20,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-02",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-03",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-04",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-05",
+      "cohort_users": 36,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-06",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-07",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-08",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-09",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-10",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-11",
+      "cohort_users": 33,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-12",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-13",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-14",
+      "cohort_users": 37,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-15",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-16",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-17",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-18",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-19",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-20",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-21",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-22",
+      "cohort_users": 34,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-23",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-24",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-25",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-26",
+      "cohort_users": 33,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-27",
+      "cohort_users": 18,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-28",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-29",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-30",
+      "cohort_users": 19,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-07-31",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-08-01",
+      "cohort_users": 19,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.0
+    },
+    {
+      "cohort_date": "2026-08-02",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.1
+    },
+    {
+      "cohort_date": "2026-08-03",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.2593
+    },
+    {
+      "cohort_date": "2026-08-04",
+      "cohort_users": 36,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.25
+    },
+    {
+      "cohort_date": "2026-08-05",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.3182
+    },
+    {
+      "cohort_date": "2026-08-06",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.3793
+    },
+    {
+      "cohort_date": "2026-08-07",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.3636
+    },
+    {
+      "cohort_date": "2026-08-08",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.4667
+    },
+    {
+      "cohort_date": "2026-08-09",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.5625
+    },
+    {
+      "cohort_date": "2026-08-10",
+      "cohort_users": 35,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.6
+    },
+    {
+      "cohort_date": "2026-08-11",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.5909
+    },
+    {
+      "cohort_date": "2026-08-12",
+      "cohort_users": 37,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.6486
+    },
+    {
+      "cohort_date": "2026-08-13",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.6552
+    },
+    {
+      "cohort_date": "2026-08-14",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.75
+    },
+    {
+      "cohort_date": "2026-08-15",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.8696
+    },
+    {
+      "cohort_date": "2026-08-16",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.7143
+    },
+    {
+      "cohort_date": "2026-08-17",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.7419
+    },
+    {
+      "cohort_date": "2026-08-18",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.6429
+    },
+    {
+      "cohort_date": "2026-08-19",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.9167
+    },
+    {
+      "cohort_date": "2026-08-20",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.7308
+    },
+    {
+      "cohort_date": "2026-08-21",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.8438
+    },
+    {
+      "cohort_date": "2026-08-22",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.7308
+    },
+    {
+      "cohort_date": "2026-08-23",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.8261
+    },
+    {
+      "cohort_date": "2026-08-24",
+      "cohort_users": 18,
+      "retention_d7_rate": 0.0,
+      "retention_d30_rate": 0.8333
+    },
+    {
+      "cohort_date": "2026-08-25",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.0667,
+      "retention_d30_rate": 0.6667
+    },
+    {
+      "cohort_date": "2026-08-26",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.1304,
+      "retention_d30_rate": 0.8261
+    },
+    {
+      "cohort_date": "2026-08-27",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.129,
+      "retention_d30_rate": 0.871
+    },
+    {
+      "cohort_date": "2026-08-28",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.4545,
+      "retention_d30_rate": 0.9091
+    },
+    {
+      "cohort_date": "2026-08-29",
+      "cohort_users": 35,
+      "retention_d7_rate": 0.3429,
+      "retention_d30_rate": 0.9143
+    },
+    {
+      "cohort_date": "2026-08-30",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.4839,
+      "retention_d30_rate": 0.8065
+    },
+    {
+      "cohort_date": "2026-08-31",
+      "cohort_users": 18,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 0.8333
+    },
+    {
+      "cohort_date": "2026-09-01",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 0.8214
+    },
+    {
+      "cohort_date": "2026-09-02",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 0.9333
+    },
+    {
+      "cohort_date": "2026-09-03",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.4483,
+      "retention_d30_rate": 0.931
+    },
+    {
+      "cohort_date": "2026-09-04",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.5172,
+      "retention_d30_rate": 0.8621
+    },
+    {
+      "cohort_date": "2026-09-05",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.5484,
+      "retention_d30_rate": 0.8387
+    },
+    {
+      "cohort_date": "2026-09-06",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.5417,
+      "retention_d30_rate": 0.8333
+    },
+    {
+      "cohort_date": "2026-09-07",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.5652,
+      "retention_d30_rate": 0.8696
+    },
+    {
+      "cohort_date": "2026-09-08",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 0.9167
+    },
+    {
+      "cohort_date": "2026-09-09",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.5217,
+      "retention_d30_rate": 0.8696
+    },
+    {
+      "cohort_date": "2026-09-10",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.6,
+      "retention_d30_rate": 0.88
+    },
+    {
+      "cohort_date": "2026-09-11",
+      "cohort_users": 19,
+      "retention_d7_rate": 0.5789,
+      "retention_d30_rate": 0.8947
+    },
+    {
+      "cohort_date": "2026-09-12",
+      "cohort_users": 34,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 0.9118
+    },
+    {
+      "cohort_date": "2026-09-13",
+      "cohort_users": 18,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-09-14",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.5,
+      "retention_d30_rate": 0.875
+    },
+    {
+      "cohort_date": "2026-09-15",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.3846,
+      "retention_d30_rate": 0.8462
+    },
+    {
+      "cohort_date": "2026-09-16",
+      "cohort_users": 13,
+      "retention_d7_rate": 0.7692,
+      "retention_d30_rate": 0.8462
+    },
+    {
+      "cohort_date": "2026-09-17",
+      "cohort_users": 16,
+      "retention_d7_rate": 0.625,
+      "retention_d30_rate": 0.9375
+    },
+    {
+      "cohort_date": "2026-09-18",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.4138,
+      "retention_d30_rate": 0.8276
+    },
+    {
+      "cohort_date": "2026-09-19",
+      "cohort_users": 16,
+      "retention_d7_rate": 0.5625,
+      "retention_d30_rate": 0.75
+    },
+    {
+      "cohort_date": "2026-09-20",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.6154,
+      "retention_d30_rate": 0.9231
+    },
+    {
+      "cohort_date": "2026-09-21",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.6786,
+      "retention_d30_rate": 0.8929
+    },
+    {
+      "cohort_date": "2026-09-22",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.5862,
+      "retention_d30_rate": 0.9655
+    },
+    {
+      "cohort_date": "2026-09-23",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.5862,
+      "retention_d30_rate": 0.8966
+    },
+    {
+      "cohort_date": "2026-09-24",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.5556,
+      "retention_d30_rate": 0.9259
+    },
+    {
+      "cohort_date": "2026-09-25",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.72,
+      "retention_d30_rate": 0.88
+    },
+    {
+      "cohort_date": "2026-09-26",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.6774,
+      "retention_d30_rate": 0.8387
+    },
+    {
+      "cohort_date": "2026-09-27",
+      "cohort_users": 38,
+      "retention_d7_rate": 0.4474,
+      "retention_d30_rate": 0.9211
+    },
+    {
+      "cohort_date": "2026-09-28",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 0.875
+    },
+    {
+      "cohort_date": "2026-09-29",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.7188,
+      "retention_d30_rate": 0.9375
+    },
+    {
+      "cohort_date": "2026-09-30",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 0.9259
+    },
+    {
+      "cohort_date": "2026-10-01",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.6,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-02",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 0.8889
+    },
+    {
+      "cohort_date": "2026-10-03",
+      "cohort_users": 33,
+      "retention_d7_rate": 0.6364,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-04",
+      "cohort_users": 21,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 0.9524
+    },
+    {
+      "cohort_date": "2026-10-05",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.8,
+      "retention_d30_rate": 0.88
+    },
+    {
+      "cohort_date": "2026-10-06",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.5806,
+      "retention_d30_rate": 0.8387
+    },
+    {
+      "cohort_date": "2026-10-07",
+      "cohort_users": 39,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 0.9231
+    },
+    {
+      "cohort_date": "2026-10-08",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.6429,
+      "retention_d30_rate": 0.9643
+    },
+    {
+      "cohort_date": "2026-10-09",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.6522,
+      "retention_d30_rate": 0.9565
+    },
+    {
+      "cohort_date": "2026-10-10",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.6129,
+      "retention_d30_rate": 0.9677
+    },
+    {
+      "cohort_date": "2026-10-11",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.6774,
+      "retention_d30_rate": 0.9677
+    },
+    {
+      "cohort_date": "2026-10-12",
+      "cohort_users": 18,
+      "retention_d7_rate": 0.7778,
+      "retention_d30_rate": 0.8889
+    },
+    {
+      "cohort_date": "2026-10-13",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.7037,
+      "retention_d30_rate": 0.963
+    },
+    {
+      "cohort_date": "2026-10-14",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.6452,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-15",
+      "cohort_users": 26,
+      "retention_d7_rate": 0.5385,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-16",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 0.9167
+    },
+    {
+      "cohort_date": "2026-10-17",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.7333,
+      "retention_d30_rate": 0.9333
+    },
+    {
+      "cohort_date": "2026-10-18",
+      "cohort_users": 20,
+      "retention_d7_rate": 0.6,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-19",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.8182,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-20",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.72,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-21",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-22",
+      "cohort_users": 37,
+      "retention_d7_rate": 0.7838,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-23",
+      "cohort_users": 20,
+      "retention_d7_rate": 0.85,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-24",
+      "cohort_users": 33,
+      "retention_d7_rate": 0.697,
+      "retention_d30_rate": 0.9697
+    },
+    {
+      "cohort_date": "2026-10-25",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.871,
+      "retention_d30_rate": 0.9677
+    },
+    {
+      "cohort_date": "2026-10-26",
+      "cohort_users": 38,
+      "retention_d7_rate": 0.7105,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-27",
+      "cohort_users": 22,
+      "retention_d7_rate": 0.8636,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-28",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.6207,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-29",
+      "cohort_users": 39,
+      "retention_d7_rate": 0.7436,
+      "retention_d30_rate": 0.9744
+    },
+    {
+      "cohort_date": "2026-10-30",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.6667,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-10-31",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.8261,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-01",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.8667,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-02",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.7917,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-03",
+      "cohort_users": 23,
+      "retention_d7_rate": 0.913,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-04",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.7143,
+      "retention_d30_rate": 0.9643
+    },
+    {
+      "cohort_date": "2026-11-05",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.7188,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-06",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.8667,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-07",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.8571,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-08",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.8929,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-09",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.7917,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-10",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.96,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-11",
+      "cohort_users": 24,
+      "retention_d7_rate": 0.9583,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-12",
+      "cohort_users": 28,
+      "retention_d7_rate": 0.8571,
+      "retention_d30_rate": 0.9286
+    },
+    {
+      "cohort_date": "2026-11-13",
+      "cohort_users": 30,
+      "retention_d7_rate": 0.9333,
+      "retention_d30_rate": 0.9667
+    },
+    {
+      "cohort_date": "2026-11-14",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.88,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-15",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.9259,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-16",
+      "cohort_users": 31,
+      "retention_d7_rate": 0.9032,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-17",
+      "cohort_users": 25,
+      "retention_d7_rate": 0.88,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-18",
+      "cohort_users": 36,
+      "retention_d7_rate": 0.9722,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-19",
+      "cohort_users": 27,
+      "retention_d7_rate": 0.963,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-20",
+      "cohort_users": 21,
+      "retention_d7_rate": 1.0,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-21",
+      "cohort_users": 37,
+      "retention_d7_rate": 0.8919,
+      "retention_d30_rate": 0.9459
+    },
+    {
+      "cohort_date": "2026-11-22",
+      "cohort_users": 29,
+      "retention_d7_rate": 0.931,
+      "retention_d30_rate": 0.931
+    },
+    {
+      "cohort_date": "2026-11-23",
+      "cohort_users": 25,
+      "retention_d7_rate": 1.0,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-24",
+      "cohort_users": 36,
+      "retention_d7_rate": 1.0,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-25",
+      "cohort_users": 25,
+      "retention_d7_rate": 1.0,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-26",
+      "cohort_users": 29,
+      "retention_d7_rate": 1.0,
+      "retention_d30_rate": 1.0
+    },
+    {
+      "cohort_date": "2026-11-27",
+      "cohort_users": 32,
+      "retention_d7_rate": 0.9375,
+      "retention_d30_rate": 0.9375
+    },
+    {
+      "cohort_date": "2026-11-28",
+      "cohort_users": 32,
+      "retention_d7_rate": 1.0,
+      "retention_d30_rate": 1.0
+    }
+  ],
+  "retention_summary": {
+    "mean_d7_rate": 0.3679,
+    "mean_d30_rate": 0.5771
+  },
+  "experiment": {
+    "name": "game_recommendation_shelf_v1",
+    "assignment_date": "2026-10-15",
+    "conversion_definition": "Played the recommended game at least once in the 14 days after assignment.",
+    "groups": [
+      {
+        "experiment_group": "control",
+        "users_assigned": 2441,
+        "users_converted": 76,
+        "conversion_rate": 0.0311,
+        "avg_sessions_per_user_14d": 2.15
+      },
+      {
+        "experiment_group": "treatment",
+        "users_assigned": 2559,
+        "users_converted": 821,
+        "conversion_rate": 0.3208,
+        "avg_sessions_per_user_14d": 2.15
+      }
+    ],
+    "relative_lift_pct_treatment_vs_control": 931.51,
+    "caveat": "Synthetic data. The lift was generated into the sessions by the data generator (treatment users were made more likely to play their recommended game) and then measured by the dbt mart. It is a demonstration of an experimentation pipeline, not evidence about any real product."
+  },
+  "caveats": [
+    "WAU is not in this JSON as a true count-distinct: it cannot be derived from the daily DAU mart without double-counting. Use the semantic-layer metric weekly_active_users (count-distinct over a week) in dbt / Looker / Tableau.",
+    "All numbers are computed from the mart CSVs exported in this run."
+  ]
+}

@@ -1,0 +1,38 @@
+# dbt project: sfpuc-city-finance-analytics
+# Local target: DuckDB (target `dev`, default) — runs the same models against
+# the synthetic CSVs in ../data/raw so the project is runnable without any
+# warehouse account or credentials. All data is synthetic (seed 42).
+name: sfpuc_city_finance_analytics
+version: 1.0.0
+config-version: 2
+
+flags:
+  send_anonymous_usage_stats: false
+profile: sfpuc_city_finance_analytics
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+docs-paths: ["docs"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+vars:
+  raw_data_path: "../data/raw"
+
+models:
+  sfpuc_city_finance_analytics:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts

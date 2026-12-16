@@ -1,0 +1,8 @@
+# Local dbt profile — DuckDB only. No credentials in this file.
+ucsf_health_operations_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      threads: 4

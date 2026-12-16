@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: mart_product_adoption_daily
+    description: "Daily product adoption. Grain: one row per day."
+    columns:
+      - name: event_date
+        tests:
+          - unique
+          - not_null
+      - name: dau
+        tests:
+          - not_null
+      - name: total_events
+        tests:
+          - not_null
+
+  - name: mart_gtm_pipeline
+    description: "GTM pipeline by account-month. PII masked. Grain: one row per account per month."
+    columns:
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+              field: account_id
+      - name: pipeline_month
+        tests:
+          - not_null
+      - name: open_pipeline_usd
+        tests:
+          - not_null
+      - name: monthly_quota_usd
+        tests:
+          - not_null
+
+  - name: mart_ai_telemetry_daily
+    description: "Daily AI telemetry. Grain: one row per day."
+    columns:
+      - name: run_date
+        tests:
+          - unique
+          - not_null
+      - name: run_count
+        tests:
+          - not_null
+      - name: eval_pass_rate
+        tests:
+          - not_null
+
+  - name: mart_experiment_throughput
+    description: "Weekly R&D throughput by account. Grain: one row per account per week."
+    columns:
+      - name: week_start
+        tests:
+          - not_null
+      - name: account_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_accounts')
+              field: account_id

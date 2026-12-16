@@ -1,0 +1,13 @@
+project_id,project_name,department_code,fund_id,total_budget_usd,spent_to_date_usd,remaining_usd,pct_spent,project_status,spend_flag
+CP-001,North Reservoir Pump Station Upgrade,WTR,CPF,6500000.0,5980000.0,520000.0,0.92,in_progress,AT_RISK
+CP-002,Main Street Water Main Replacement,WTR,WEF,4200000.0,3276000.0,924000.0,0.78,in_progress,ON_TRACK
+CP-003,Wastewater Plant Aeration Upgrade,WW,CPF,5800000.0,5104000.0,696000.0,0.88,in_progress,ON_TRACK
+CP-004,Downtown Recycled Water Pipeline,WTR,CPF,3900000.0,2496000.0,1404000.0,0.64,in_progress,ON_TRACK
+CP-005,Substation Modernization Phase 2,PWR,PEF,4800000.0,4752000.0,48000.0,0.99,complete,COMPLETE
+CP-006,Solar Array at Water Treatment Plant,PWR,CPF,2400000.0,2328000.0,72000.0,0.97,complete,COMPLETE
+CP-007,Storm Drain Rehabilitation - Elm District,PW,CPF,1900000.0,1044999.9999999999,855000.0000000001,0.5499999999999999,in_progress,ON_TRACK
+CP-008,Community Center Roof Replacement,PRK,GF,850000.0,850000.0,0.0,1.0,complete,COMPLETE
+CP-009,Park Irrigation Efficiency Project,PRK,CPF,1200000.0,576000.0,624000.0,0.48,in_progress,ON_TRACK
+CP-010,Fleet Electrification Charging Hub,PW,CPF,2750000.0,1952500.0000000002,797499.9999999998,0.7100000000000001,in_progress,ON_TRACK
+CP-011,SCADA System Upgrade,WTR,WEF,3100000.0,3224000.0,-124000.0,1.04,in_progress,OVER_BUDGET
+CP-012,Bridge Street Sewer Rehabilitation,WW,WWF,2600000.0,2158000.0,442000.0,0.83,in_progress,ON_TRACK

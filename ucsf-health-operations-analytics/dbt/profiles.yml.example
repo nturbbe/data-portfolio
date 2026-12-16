@@ -1,0 +1,21 @@
+# Databricks target — DOCUMENTED ONLY, NOT EXECUTED.
+# To run on Databricks: fill in host / http_path / token via env vars
+# (never commit a token), load the raw CSVs into a Unity Catalog volume
+# or table, and run `dbt build --target databricks`.
+# Staging models branch on target.name: DuckDB reads CSVs, Databricks
+# reads {{ source('raw', ...) }} (see dbt/models/staging/_sources.yml).
+ucsf_health_operations_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      threads: 4
+    databricks:
+      type: databricks
+      catalog: "{{ env_var('DATABRICKS_CATALOG', 'workspace') }}"
+      schema: "{{ env_var('DATABRICKS_SCHEMA', 'health_ops') }}"
+      host: "{{ env_var('DATABRICKS_HOST') }}"
+      http_path: "{{ env_var('DATABRICKS_HTTP_PATH') }}"
+      token: "{{ env_var('DATABRICKS_TOKEN') }}"
+      threads: 4

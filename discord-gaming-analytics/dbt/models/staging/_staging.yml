@@ -1,0 +1,93 @@
+version: 2
+
+models:
+  - name: stg_users
+    description: "Synthetic users. Grain: one row per user."
+    columns:
+      - name: user_id
+        description: "Synthetic user id, e.g. U00001. Not a real person."
+        tests:
+          - unique
+          - not_null
+      - name: signup_date
+        tests:
+          - not_null
+      - name: experiment_group
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["treatment", "control"]
+      - name: recommended_game_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('stg_games')
+                field: game_id
+
+  - name: stg_games
+    description: "Synthetic games. Grain: one row per game."
+    columns:
+      - name: game_id
+        tests:
+          - unique
+          - not_null
+      - name: game_name
+        tests:
+          - not_null
+
+  - name: stg_sessions
+    description: "Synthetic sessions. Grain: one row per session."
+    columns:
+      - name: session_id
+        tests:
+          - unique
+          - not_null
+      - name: user_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_users')
+                field: user_id
+      - name: game_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_games')
+                field: game_id
+      - name: session_date
+        tests:
+          - not_null
+      - name: duration_minutes
+        tests:
+          - not_null
+      - name: messages_sent
+        tests:
+          - not_null
+      - name: voice_minutes
+        tests:
+          - not_null
+
+  - name: stg_experiment_assignments
+    description: "A/B assignment. Grain: one row per user."
+    columns:
+      - name: user_id
+        tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_users')
+                field: user_id
+      - name: experiment_group
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["treatment", "control"]
+      - name: recommended_game_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('stg_games')
+                field: game_id

@@ -1,0 +1,201 @@
+opportunity_id,account_id,opportunity_name,stage,amount_usd,created_date,close_date,owner_name
+OPP-0001,ACC-028,Glacier Labs - Expansion 2026,Prospecting,1682000,2026-08-10,2026-11-06,Omar Patel
+OPP-0002,ACC-028,Glacier Labs - Renewal 2027,Prospecting,443000,2026-07-30,2026-12-16,Fatima Garcia
+OPP-0003,ACC-026,Lotus Pharma - Expansion 2026,Prospecting,1455000,2026-06-12,2026-11-06,Hannah Garcia
+OPP-0004,ACC-016,Keystone Biologics - Expansion 2027,Proposal,61000,2026-10-28,2027-03-08,Nina Tanaka
+OPP-0005,ACC-011,Solace Genomics - Enterprise 2027,Prospecting,354000,2026-07-10,2026-12-17,Grace Novak
+OPP-0006,ACC-016,Keystone Biologics - Platform 2026,Prospecting,42000,2026-09-04,2026-11-12,Iris Silva
+OPP-0007,ACC-037,Meridian Oncology - Expansion 2027,Closed Won,259000,2026-08-01,2027-01-22,Sam Silva
+OPP-0008,ACC-005,Apex Life Sciences - Expansion 2026,Proposal,1365000,2026-07-23,2026-09-05,Fatima Silva
+OPP-0009,ACC-029,Harbor Therapeutics - Renewal 2027,Prospecting,57000,2026-09-28,2026-11-20,Priya Silva
+OPP-0010,ACC-037,Meridian Oncology - Enterprise 2026,Negotiation,194000,2026-09-18,2027-02-23,Victor Garcia
+OPP-0011,ACC-022,Glacier Genomics - Platform 2026,Closed Lost,73000,2026-08-14,2026-10-27,Victor Silva
+OPP-0012,ACC-034,Ridgeline Biosciences - Renewal 2027,Proposal,775000,2026-08-31,2026-12-11,Lucas Patel
+OPP-0013,ACC-022,Glacier Genomics - Expansion 2027,Prospecting,78000,2026-08-17,2026-12-23,Sam Tanaka
+OPP-0014,ACC-006,Fjord Therapeutics - Enterprise 2026,Negotiation,102000,2026-09-06,2027-01-14,Fatima Kaur
+OPP-0015,ACC-022,Glacier Genomics - Platform 2027,Closed Won,373000,2026-08-15,2027-01-26,Grace Chen
+OPP-0016,ACC-024,Kestrel Oncology - Enterprise 2026,Qualification,139000,2026-07-08,2026-12-09,Sam Novak
+OPP-0017,ACC-005,Apex Life Sciences - Platform 2027,Qualification,539000,2026-07-29,2027-01-13,Sam Kaur
+OPP-0018,ACC-010,Echo Biologics - Renewal 2026,Prospecting,116000,2026-08-22,2026-11-02,Hannah Rossi
+OPP-0019,ACC-016,Keystone Biologics - Enterprise 2026,Closed Lost,88000,2026-07-03,2026-11-24,Fatima Osei
+OPP-0020,ACC-013,Zephyr Genomics - Renewal 2027,Qualification,322000,2026-08-29,2026-12-09,Elena Lopez
+OPP-0021,ACC-039,Solace Pharma - Expansion 2026,Prospecting,158000,2026-06-17,2026-11-17,Maya Fischer
+OPP-0022,ACC-006,Fjord Therapeutics - Enterprise 2027,Closed Won,169000,2026-07-05,2026-12-13,Jordan Wang
+OPP-0023,ACC-029,Harbor Therapeutics - Expansion 2026,Closed Lost,13000,2026-10-18,2027-02-26,Omar Kim
+OPP-0024,ACC-024,Kestrel Oncology - Enterprise 2026,Qualification,193000,2026-05-29,2026-09-21,Priya Fischer
+OPP-0025,ACC-031,Harbor Genomics - Platform 2026,Closed Won,101000,2026-09-04,2026-10-05,Chris Lopez
+OPP-0026,ACC-010,Echo Biologics - Platform 2027,Negotiation,103000,2026-09-11,2027-01-27,Nina Fischer
+OPP-0027,ACC-008,Lotus Bio - Platform 2026,Prospecting,1844000,2026-08-12,2027-01-06,Iris Chen
+OPP-0028,ACC-033,Meridian Labs - Platform 2027,Negotiation,101000,2026-08-13,2026-12-30,Nina Meyer
+OPP-0029,ACC-012,Helix Therapeutics - Platform 2027,Negotiation,73000,2026-09-22,2026-11-08,Iris Patel
+OPP-0030,ACC-025,Glacier Biologics - Expansion 2026,Closed Lost,1163000,2026-07-20,2026-09-05,Maya Tanaka
+OPP-0031,ACC-009,Willow Biologics - Renewal 2027,Prospecting,79000,2026-07-02,2026-09-14,Elena Novak
+OPP-0032,ACC-005,Apex Life Sciences - Platform 2026,Closed Won,1999000,2026-07-30,2026-10-19,Priya Tanaka
+OPP-0033,ACC-020,Meridian Bio - Platform 2026,Proposal,447000,2026-09-10,2026-12-13,Fatima Rossi
+OPP-0034,ACC-004,Apex Biologics - Renewal 2027,Closed Won,1484000,2026-09-20,2027-01-22,Victor Kaur
+OPP-0035,ACC-022,Glacier Genomics - Expansion 2026,Closed Lost,284000,2026-09-26,2027-01-28,Hannah Kim
+OPP-0036,ACC-028,Glacier Labs - Platform 2026,Negotiation,864000,2026-10-03,2027-01-23,Lucas Fischer
+OPP-0037,ACC-020,Meridian Bio - Expansion 2027,Proposal,397000,2026-10-04,2027-02-24,Priya Rossi
+OPP-0038,ACC-040,Prairie Genomics - Platform 2027,Closed Lost,170000,2026-08-12,2026-09-25,Grace Singh
+OPP-0039,ACC-002,Summit Bio - Enterprise 2027,Prospecting,1919000,2026-08-20,2026-10-06,Grace Kaur
+OPP-0040,ACC-037,Meridian Oncology - Expansion 2027,Prospecting,108000,2026-09-30,2027-02-01,Jordan Novak
+OPP-0041,ACC-034,Ridgeline Biosciences - Platform 2026,Qualification,1412000,2026-10-19,2027-01-20,Elena Osei
+OPP-0042,ACC-034,Ridgeline Biosciences - Renewal 2026,Proposal,2425000,2026-08-14,2026-11-18,Fatima Osei
+OPP-0043,ACC-013,Zephyr Genomics - Renewal 2026,Prospecting,466000,2026-07-15,2026-09-27,Lucas Rossi
+OPP-0044,ACC-005,Apex Life Sciences - Enterprise 2027,Negotiation,1314000,2026-06-23,2026-09-01,Nina Garcia
+OPP-0045,ACC-013,Zephyr Genomics - Expansion 2027,Closed Won,151000,2026-10-31,2027-03-02,Sam Kim
+OPP-0046,ACC-005,Apex Life Sciences - Platform 2026,Qualification,2085000,2026-09-16,2027-01-28,Lucas Kim
+OPP-0047,ACC-029,Harbor Therapeutics - Enterprise 2026,Proposal,76000,2026-09-29,2027-03-19,Hannah Patel
+OPP-0048,ACC-008,Lotus Bio - Enterprise 2027,Proposal,1370000,2026-09-02,2026-12-23,Fatima Kim
+OPP-0049,ACC-017,Mosaic Bio - Platform 2026,Qualification,312000,2026-09-20,2027-01-05,Sam Singh
+OPP-0050,ACC-040,Prairie Genomics - Platform 2026,Closed Won,339000,2026-06-29,2026-12-20,Jordan Patel
+OPP-0051,ACC-037,Meridian Oncology - Renewal 2027,Qualification,137000,2026-09-21,2026-10-28,Fatima Osei
+OPP-0052,ACC-016,Keystone Biologics - Platform 2026,Closed Won,97000,2026-09-14,2027-02-07,Elena Silva
+OPP-0053,ACC-027,Lotus Therapeutics - Expansion 2027,Proposal,960000,2026-07-29,2026-10-03,Grace Kaur
+OPP-0054,ACC-009,Willow Biologics - Enterprise 2027,Closed Won,75000,2026-10-29,2027-02-17,Maya Ahmed
+OPP-0055,ACC-029,Harbor Therapeutics - Renewal 2026,Qualification,22000,2026-08-01,2026-12-07,Elena Tanaka
+OPP-0056,ACC-037,Meridian Oncology - Renewal 2027,Closed Won,127000,2026-07-20,2026-12-28,Fatima Osei
+OPP-0057,ACC-002,Summit Bio - Enterprise 2027,Prospecting,1735000,2026-09-07,2026-12-07,Priya Patel
+OPP-0058,ACC-019,Vertex Biologics - Platform 2027,Proposal,2052000,2026-07-31,2026-09-01,Sam Ahmed
+OPP-0059,ACC-024,Kestrel Oncology - Enterprise 2027,Closed Won,217000,2026-07-17,2026-08-29,Fatima Kim
+OPP-0060,ACC-025,Glacier Biologics - Enterprise 2026,Proposal,2377000,2026-06-23,2026-08-22,Omar Rossi
+OPP-0061,ACC-022,Glacier Genomics - Renewal 2026,Negotiation,217000,2026-08-25,2027-02-01,Priya Patel
+OPP-0062,ACC-009,Willow Biologics - Enterprise 2026,Closed Won,112000,2026-08-26,2027-01-19,Lucas Tanaka
+OPP-0063,ACC-011,Solace Genomics - Renewal 2027,Proposal,345000,2026-07-26,2026-11-19,Iris Chen
+OPP-0064,ACC-024,Kestrel Oncology - Platform 2027,Qualification,86000,2026-08-11,2026-11-27,Chris Wang
+OPP-0065,ACC-004,Apex Biologics - Enterprise 2026,Negotiation,823000,2026-08-19,2026-12-24,Priya Garcia
+OPP-0066,ACC-013,Zephyr Genomics - Enterprise 2027,Prospecting,190000,2026-10-05,2027-02-17,Iris Patel
+OPP-0067,ACC-009,Willow Biologics - Renewal 2027,Proposal,81000,2026-07-20,2026-12-19,Elena Silva
+OPP-0068,ACC-035,Keystone Biosciences - Renewal 2026,Qualification,1576000,2026-08-20,2026-11-25,Nina Ahmed
+OPP-0069,ACC-036,Zephyr Biologics - Renewal 2027,Qualification,182000,2026-07-09,2026-09-30,Iris Rossi
+OPP-0070,ACC-036,Zephyr Biologics - Renewal 2027,Closed Lost,437000,2026-08-31,2026-10-31,Grace Novak
+OPP-0071,ACC-019,Vertex Biologics - Expansion 2027,Prospecting,448000,2026-06-19,2026-11-09,David Lopez
+OPP-0072,ACC-035,Keystone Biosciences - Platform 2026,Qualification,2427000,2026-10-26,2026-12-30,Nina Patel
+OPP-0073,ACC-034,Ridgeline Biosciences - Expansion 2027,Qualification,1078000,2026-08-26,2027-01-08,Maya Novak
+OPP-0074,ACC-001,Solace Bio - Renewal 2026,Closed Lost,110000,2026-08-01,2026-12-30,Fatima Tanaka
+OPP-0075,ACC-019,Vertex Biologics - Platform 2026,Negotiation,491000,2026-09-11,2026-12-09,Hannah Singh
+OPP-0076,ACC-003,Fjord Health - Platform 2026,Closed Lost,233000,2026-10-11,2027-01-23,Fatima Garcia
+OPP-0077,ACC-022,Glacier Genomics - Enterprise 2027,Qualification,358000,2026-09-03,2027-02-06,Chris Lopez
+OPP-0078,ACC-008,Lotus Bio - Platform 2027,Qualification,2004000,2026-10-21,2027-01-06,Fatima Lopez
+OPP-0079,ACC-012,Helix Therapeutics - Expansion 2026,Negotiation,357000,2026-07-09,2026-11-25,Omar Garcia
+OPP-0080,ACC-012,Helix Therapeutics - Platform 2027,Closed Lost,274000,2026-06-15,2026-09-16,Omar Wang
+OPP-0081,ACC-029,Harbor Therapeutics - Platform 2027,Closed Won,52000,2026-07-27,2027-01-19,Grace Wang
+OPP-0082,ACC-004,Apex Biologics - Expansion 2026,Negotiation,2031000,2026-09-20,2027-01-31,Fatima Rossi
+OPP-0083,ACC-040,Prairie Genomics - Expansion 2027,Qualification,98000,2026-10-13,2027-03-08,Iris Lopez
+OPP-0084,ACC-016,Keystone Biologics - Expansion 2026,Closed Won,86000,2026-07-06,2026-11-27,Maya Patel
+OPP-0085,ACC-036,Zephyr Biologics - Enterprise 2027,Closed Lost,133000,2026-09-06,2026-11-13,Victor Garcia
+OPP-0086,ACC-014,Falcon Labs - Renewal 2026,Closed Won,280000,2026-05-20,2026-10-27,Victor Novak
+OPP-0087,ACC-033,Meridian Labs - Expansion 2026,Proposal,82000,2026-06-29,2026-11-24,Omar Ahmed
+OPP-0088,ACC-001,Solace Bio - Expansion 2026,Closed Won,326000,2026-09-05,2027-01-21,Priya Kim
+OPP-0089,ACC-031,Harbor Genomics - Renewal 2027,Prospecting,239000,2026-06-18,2026-08-21,Omar Silva
+OPP-0090,ACC-025,Glacier Biologics - Platform 2026,Qualification,2333000,2026-06-27,2026-10-24,Omar Novak
+OPP-0091,ACC-015,Lumen Life Sciences - Renewal 2027,Closed Won,106000,2026-07-27,2026-12-22,Nina Wang
+OPP-0092,ACC-030,Harbor Life Sciences - Platform 2027,Qualification,171000,2026-05-29,2026-07-26,Alex Wang
+OPP-0093,ACC-014,Falcon Labs - Enterprise 2026,Prospecting,334000,2026-07-10,2026-08-21,Omar Silva
+OPP-0094,ACC-015,Lumen Life Sciences - Expansion 2026,Proposal,106000,2026-08-22,2027-01-27,Lucas Tanaka
+OPP-0095,ACC-016,Keystone Biologics - Renewal 2027,Qualification,28000,2026-09-19,2026-12-14,Chris Patel
+OPP-0096,ACC-036,Zephyr Biologics - Renewal 2026,Closed Lost,480000,2026-07-05,2026-11-21,Grace Kaur
+OPP-0097,ACC-034,Ridgeline Biosciences - Renewal 2026,Qualification,1830000,2026-10-04,2027-01-18,Iris Wang
+OPP-0098,ACC-015,Lumen Life Sciences - Platform 2027,Qualification,100000,2026-06-08,2026-11-03,Hannah Novak
+OPP-0099,ACC-025,Glacier Biologics - Renewal 2027,Qualification,957000,2026-07-23,2026-09-11,Jordan Lopez
+OPP-0100,ACC-004,Apex Biologics - Enterprise 2027,Qualification,286000,2026-08-17,2027-02-06,David Tanaka
+OPP-0101,ACC-020,Meridian Bio - Platform 2027,Closed Lost,37000,2026-06-01,2026-08-18,Nina Lopez
+OPP-0102,ACC-026,Lotus Pharma - Renewal 2027,Closed Lost,2386000,2026-07-05,2026-10-15,Grace Fischer
+OPP-0103,ACC-017,Mosaic Bio - Renewal 2027,Qualification,481000,2026-09-05,2026-10-30,David Rossi
+OPP-0104,ACC-021,Ion Health - Platform 2027,Proposal,2429000,2026-06-27,2026-09-02,Hannah Fischer
+OPP-0105,ACC-010,Echo Biologics - Renewal 2027,Qualification,39000,2026-08-08,2026-11-08,Chris Osei
+OPP-0106,ACC-032,Echo Life Sciences - Renewal 2026,Proposal,1567000,2026-09-05,2027-02-21,Priya Patel
+OPP-0107,ACC-005,Apex Life Sciences - Enterprise 2026,Closed Lost,323000,2026-07-11,2026-09-14,Sam Chen
+OPP-0108,ACC-014,Falcon Labs - Renewal 2026,Proposal,221000,2026-06-21,2026-11-21,Alex Meyer
+OPP-0109,ACC-001,Solace Bio - Platform 2027,Prospecting,399000,2026-07-30,2026-11-10,Elena Garcia
+OPP-0110,ACC-007,Lumen Oncology - Expansion 2027,Proposal,153000,2026-07-08,2026-12-19,Chris Kaur
+OPP-0111,ACC-006,Fjord Therapeutics - Enterprise 2027,Qualification,237000,2026-08-18,2026-11-18,Jordan Patel
+OPP-0112,ACC-006,Fjord Therapeutics - Platform 2026,Proposal,223000,2026-09-11,2026-10-25,Jordan Osei
+OPP-0113,ACC-028,Glacier Labs - Platform 2026,Negotiation,1481000,2026-07-26,2026-09-18,David Osei
+OPP-0114,ACC-018,Mosaic Therapeutics - Platform 2026,Prospecting,68000,2026-08-01,2026-11-10,Lucas Chen
+OPP-0115,ACC-014,Falcon Labs - Expansion 2026,Negotiation,415000,2026-06-25,2026-08-13,Nina Kaur
+OPP-0116,ACC-035,Keystone Biosciences - Expansion 2026,Qualification,698000,2026-08-28,2026-10-17,Maya Meyer
+OPP-0117,ACC-015,Lumen Life Sciences - Expansion 2026,Closed Won,53000,2026-08-11,2026-12-20,Chris Silva
+OPP-0118,ACC-032,Echo Life Sciences - Renewal 2026,Qualification,2390000,2026-08-25,2026-11-10,Fatima Wang
+OPP-0119,ACC-005,Apex Life Sciences - Renewal 2027,Prospecting,756000,2026-07-20,2026-09-27,Grace Garcia
+OPP-0120,ACC-006,Fjord Therapeutics - Platform 2026,Prospecting,187000,2026-09-11,2026-12-19,Jordan Singh
+OPP-0121,ACC-028,Glacier Labs - Platform 2026,Proposal,2397000,2026-09-14,2026-11-09,Grace Kim
+OPP-0122,ACC-039,Solace Pharma - Renewal 2027,Negotiation,196000,2026-10-19,2027-01-31,Jordan Wang
+OPP-0123,ACC-037,Meridian Oncology - Expansion 2027,Proposal,380000,2026-09-28,2026-12-02,Chris Osei
+OPP-0124,ACC-010,Echo Biologics - Renewal 2026,Prospecting,65000,2026-08-14,2026-11-28,Grace Ahmed
+OPP-0125,ACC-016,Keystone Biologics - Renewal 2026,Closed Won,73000,2026-08-30,2026-11-18,Sam Fischer
+OPP-0126,ACC-001,Solace Bio - Renewal 2027,Closed Lost,200000,2026-10-02,2027-01-24,Hannah Novak
+OPP-0127,ACC-020,Meridian Bio - Enterprise 2027,Qualification,385000,2026-07-27,2026-11-14,Lucas Fischer
+OPP-0128,ACC-032,Echo Life Sciences - Renewal 2027,Closed Lost,1117000,2026-08-25,2026-12-04,Maya Lopez
+OPP-0129,ACC-038,Harbor Bio - Platform 2027,Closed Lost,122000,2026-08-21,2027-02-07,David Silva
+OPP-0130,ACC-019,Vertex Biologics - Enterprise 2027,Closed Won,408000,2026-07-29,2027-01-02,Nina Ahmed
+OPP-0131,ACC-010,Echo Biologics - Renewal 2027,Closed Won,111000,2026-10-10,2027-03-03,Hannah Patel
+OPP-0132,ACC-024,Kestrel Oncology - Platform 2026,Closed Won,445000,2026-08-24,2026-10-14,Grace Singh
+OPP-0133,ACC-040,Prairie Genomics - Expansion 2027,Prospecting,360000,2026-09-05,2027-01-15,Maya Chen
+OPP-0134,ACC-007,Lumen Oncology - Enterprise 2027,Qualification,291000,2026-08-27,2027-02-21,Grace Kaur
+OPP-0135,ACC-030,Harbor Life Sciences - Expansion 2026,Closed Won,331000,2026-09-25,2026-12-02,Iris Garcia
+OPP-0136,ACC-019,Vertex Biologics - Expansion 2027,Proposal,476000,2026-06-01,2026-08-06,Lucas Silva
+OPP-0137,ACC-014,Falcon Labs - Renewal 2027,Proposal,208000,2026-10-19,2027-03-10,Jordan Fischer
+OPP-0138,ACC-003,Fjord Health - Platform 2026,Closed Won,88000,2026-05-18,2026-09-12,Nina Singh
+OPP-0139,ACC-036,Zephyr Biologics - Renewal 2026,Prospecting,316000,2026-08-27,2026-11-24,Elena Meyer
+OPP-0140,ACC-026,Lotus Pharma - Renewal 2026,Prospecting,933000,2026-08-14,2026-12-31,David Lopez
+OPP-0141,ACC-018,Mosaic Therapeutics - Enterprise 2027,Closed Won,444000,2026-06-28,2026-08-23,Lucas Lopez
+OPP-0142,ACC-030,Harbor Life Sciences - Renewal 2027,Prospecting,373000,2026-08-27,2026-12-15,Maya Rossi
+OPP-0143,ACC-023,Umbra Pharma - Platform 2026,Closed Won,346000,2026-06-11,2026-09-25,Lucas Garcia
+OPP-0144,ACC-016,Keystone Biologics - Renewal 2027,Qualification,33000,2026-07-22,2026-09-26,Sam Kaur
+OPP-0145,ACC-028,Glacier Labs - Enterprise 2027,Qualification,2326000,2026-08-03,2026-10-16,Fatima Novak
+OPP-0146,ACC-012,Helix Therapeutics - Platform 2027,Qualification,260000,2026-11-13,2027-03-14,Sam Lopez
+OPP-0147,ACC-025,Glacier Biologics - Renewal 2027,Closed Lost,2195000,2026-09-21,2027-02-02,Victor Osei
+OPP-0148,ACC-011,Solace Genomics - Expansion 2026,Prospecting,45000,2026-08-23,2026-09-30,Fatima Singh
+OPP-0149,ACC-030,Harbor Life Sciences - Platform 2026,Negotiation,425000,2026-08-25,2027-02-01,Chris Rossi
+OPP-0150,ACC-035,Keystone Biosciences - Renewal 2026,Closed Won,295000,2026-08-19,2026-11-12,Nina Fischer
+OPP-0151,ACC-003,Fjord Health - Enterprise 2026,Proposal,208000,2026-07-18,2026-09-16,Grace Meyer
+OPP-0152,ACC-011,Solace Genomics - Platform 2027,Negotiation,431000,2026-06-15,2026-09-05,Chris Singh
+OPP-0153,ACC-021,Ion Health - Platform 2026,Closed Lost,1323000,2026-07-27,2026-11-02,Hannah Patel
+OPP-0154,ACC-018,Mosaic Therapeutics - Enterprise 2026,Closed Won,94000,2026-08-11,2026-10-13,Lucas Wang
+OPP-0155,ACC-026,Lotus Pharma - Renewal 2027,Proposal,2490000,2026-10-17,2027-03-02,Jordan Kim
+OPP-0156,ACC-026,Lotus Pharma - Renewal 2027,Proposal,1264000,2026-08-01,2026-12-03,Lucas Chen
+OPP-0157,ACC-006,Fjord Therapeutics - Platform 2027,Closed Won,264000,2026-08-28,2026-12-27,David Meyer
+OPP-0158,ACC-014,Falcon Labs - Enterprise 2027,Proposal,195000,2026-08-25,2027-02-11,Lucas Patel
+OPP-0159,ACC-003,Fjord Health - Enterprise 2027,Prospecting,431000,2026-10-27,2026-12-27,Victor Chen
+OPP-0160,ACC-028,Glacier Labs - Expansion 2026,Qualification,665000,2026-10-16,2026-12-25,Grace Ahmed
+OPP-0161,ACC-006,Fjord Therapeutics - Renewal 2027,Qualification,492000,2026-11-02,2026-12-15,Nina Meyer
+OPP-0162,ACC-006,Fjord Therapeutics - Enterprise 2026,Closed Won,30000,2026-07-29,2026-09-16,Victor Chen
+OPP-0163,ACC-001,Solace Bio - Enterprise 2027,Closed Won,448000,2026-05-29,2026-10-14,Jordan Wang
+OPP-0164,ACC-025,Glacier Biologics - Expansion 2026,Prospecting,544000,2026-08-05,2026-12-07,Omar Novak
+OPP-0165,ACC-010,Echo Biologics - Renewal 2027,Prospecting,82000,2026-06-16,2026-08-27,David Novak
+OPP-0166,ACC-027,Lotus Therapeutics - Enterprise 2026,Negotiation,1937000,2026-09-17,2026-11-11,Omar Rossi
+OPP-0167,ACC-028,Glacier Labs - Enterprise 2027,Qualification,697000,2026-08-28,2026-10-18,Alex Fischer
+OPP-0168,ACC-014,Falcon Labs - Expansion 2026,Proposal,290000,2026-06-22,2026-10-30,Nina Osei
+OPP-0169,ACC-025,Glacier Biologics - Platform 2027,Prospecting,2171000,2026-09-06,2026-10-24,Lucas Novak
+OPP-0170,ACC-025,Glacier Biologics - Enterprise 2027,Closed Won,2453000,2026-09-08,2027-02-24,Jordan Chen
+OPP-0171,ACC-038,Harbor Bio - Renewal 2027,Prospecting,164000,2026-09-23,2026-11-07,Hannah Meyer
+OPP-0172,ACC-026,Lotus Pharma - Expansion 2026,Prospecting,2322000,2026-08-22,2026-10-30,Fatima Kim
+OPP-0173,ACC-033,Meridian Labs - Renewal 2026,Closed Lost,113000,2026-07-14,2026-11-04,Fatima Meyer
+OPP-0174,ACC-016,Keystone Biologics - Platform 2027,Prospecting,21000,2026-10-12,2027-03-07,Elena Garcia
+OPP-0175,ACC-001,Solace Bio - Expansion 2027,Closed Won,389000,2026-08-13,2027-01-17,Elena Rossi
+OPP-0176,ACC-009,Willow Biologics - Expansion 2027,Closed Won,44000,2026-06-10,2026-07-17,Chris Kim
+OPP-0177,ACC-017,Mosaic Bio - Renewal 2027,Closed Won,325000,2026-11-11,2027-04-17,Priya Osei
+OPP-0178,ACC-037,Meridian Oncology - Platform 2026,Prospecting,110000,2026-06-27,2026-08-22,Alex Patel
+OPP-0179,ACC-001,Solace Bio - Enterprise 2026,Qualification,271000,2026-08-29,2026-11-05,Hannah Wang
+OPP-0180,ACC-021,Ion Health - Expansion 2026,Qualification,1435000,2026-06-22,2026-08-10,Priya Singh
+OPP-0181,ACC-015,Lumen Life Sciences - Expansion 2027,Closed Won,15000,2026-10-14,2027-03-12,Lucas Kim
+OPP-0182,ACC-036,Zephyr Biologics - Expansion 2026,Proposal,218000,2026-08-20,2027-02-10,Victor Rossi
+OPP-0183,ACC-038,Harbor Bio - Enterprise 2026,Closed Lost,425000,2026-06-25,2026-12-11,Alex Meyer
+OPP-0184,ACC-002,Summit Bio - Expansion 2026,Qualification,1543000,2026-08-06,2026-09-07,Omar Fischer
+OPP-0185,ACC-007,Lumen Oncology - Enterprise 2027,Qualification,151000,2026-08-23,2026-10-07,Jordan Patel
+OPP-0186,ACC-015,Lumen Life Sciences - Renewal 2026,Closed Lost,76000,2026-07-26,2026-11-28,Maya Novak
+OPP-0187,ACC-026,Lotus Pharma - Enterprise 2027,Prospecting,2450000,2026-07-15,2026-09-16,Chris Tanaka
+OPP-0188,ACC-026,Lotus Pharma - Enterprise 2026,Closed Won,1461000,2026-08-15,2026-11-22,David Novak
+OPP-0189,ACC-038,Harbor Bio - Expansion 2027,Prospecting,84000,2026-07-27,2026-12-23,Maya Rossi
+OPP-0190,ACC-014,Falcon Labs - Platform 2026,Proposal,267000,2026-06-17,2026-08-16,Fatima Patel
+OPP-0191,ACC-014,Falcon Labs - Expansion 2027,Closed Won,197000,2026-09-08,2026-12-10,Priya Fischer
+OPP-0192,ACC-017,Mosaic Bio - Enterprise 2026,Closed Won,119000,2026-07-15,2026-12-07,Victor Garcia
+OPP-0193,ACC-009,Willow Biologics - Renewal 2027,Prospecting,17000,2026-09-13,2026-12-02,Jordan Ahmed
+OPP-0194,ACC-005,Apex Life Sciences - Enterprise 2026,Prospecting,389000,2026-06-03,2026-10-24,Lucas Garcia
+OPP-0195,ACC-003,Fjord Health - Renewal 2027,Closed Lost,55000,2026-05-27,2026-11-19,Iris Chen
+OPP-0196,ACC-025,Glacier Biologics - Expansion 2027,Closed Won,832000,2026-09-19,2026-12-05,Victor Novak
+OPP-0197,ACC-003,Fjord Health - Renewal 2027,Negotiation,345000,2026-07-12,2026-10-25,Iris Patel
+OPP-0198,ACC-006,Fjord Therapeutics - Enterprise 2026,Qualification,100000,2026-09-29,2027-03-12,Omar Rossi
+OPP-0199,ACC-031,Harbor Genomics - Expansion 2027,Negotiation,278000,2026-06-21,2026-12-12,Chris Singh
+OPP-0200,ACC-002,Summit Bio - Platform 2027,Qualification,1022000,2026-05-13,2026-08-22,Grace Wang

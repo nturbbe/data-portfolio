@@ -1,0 +1,71 @@
+# Event taxonomy — machine-readable catalog.
+# Mirrors dbt/seeds/taxonomy_events.csv (same 14 events). If the two ever
+# disagree, the seed is the enforcement source (dbt test
+# assert_events_in_taxonomy) and this file is the human-readable contract.
+# Version: 1.0.0 (2026-11-30). Change process: see docs/event_taxonomy.md.
+version: 1.0.0
+naming_convention: snake_case, "<object>_<past_tense_verb>" (e.g. experiment_created)
+required_properties_all_events:
+  - account_id   # must reference a known account (relationships test)
+  - user_id      # must reference a known user (relationships test)
+  - project_id   # Benchling project the entity belongs to
+  - entity_id    # id of the entity the event is about
+events:
+  - name: experiment_created
+    owner: Product
+    entity_type: experiment
+    description: A new experiment was created in the notebook.
+  - name: experiment_completed
+    owner: Product
+    entity_type: experiment
+    description: An experiment was marked complete.
+  - name: notebook_entry_created
+    owner: Product
+    entity_type: notebook_entry
+    description: A notebook entry was created.
+  - name: registry_entry_created
+    owner: Product
+    entity_type: registry_entry
+    description: A registry entry (plasmid, cell line, etc.) was created.
+  - name: registry_entry_updated
+    owner: Product
+    entity_type: registry_entry
+    description: A registry entry was updated.
+  - name: sequence_uploaded
+    owner: Product
+    entity_type: sequence
+    description: A DNA/protein sequence was uploaded.
+  - name: ai_agent_invoked
+    owner: AI Platform
+    entity_type: ai_agent_run
+    description: An AI agent was invoked.
+  - name: ai_result_accepted
+    owner: AI Platform
+    entity_type: ai_agent_run
+    description: A user accepted an AI agent result.
+  - name: ai_result_rejected
+    owner: AI Platform
+    entity_type: ai_agent_run
+    description: A user rejected an AI agent result.
+  - name: sample_created
+    owner: Product
+    entity_type: sample
+    description: A sample was created.
+  - name: workflow_run_started
+    owner: Product
+    entity_type: workflow_run
+    description: A workflow run started.
+  - name: workflow_run_completed
+    owner: Product
+    entity_type: workflow_run
+    description: A workflow run completed.
+  - name: collaboration_comment_added
+    owner: Product
+    entity_type: comment
+    description: A comment was added to a shared entity.
+  - name: file_uploaded
+    owner: Product
+    entity_type: file
+    description: A file was uploaded.
+# Events NOT in this list are out of taxonomy. They are quarantined, never
+# silently dropped — see docs/event_taxonomy.md.

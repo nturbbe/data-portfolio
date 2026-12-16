@@ -1,0 +1,17 @@
+{
+  "engine": "pandas-local (Spark-equivalent)",
+  "spark_available": false,
+  "databricks_executed": false,
+  "rows_in": {
+    "census_daily": 720,
+    "staffing_daily": 3600,
+    "encounters": 3000,
+    "charges": 11991
+  },
+  "rows_out": {
+    "unit_daily_ops": 720,
+    "encounter_summary": 3000
+  },
+  "charge_reconciliation_mismatches": 0,
+  "phi_columns_found": []
+}

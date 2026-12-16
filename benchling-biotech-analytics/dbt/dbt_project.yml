@@ -1,0 +1,50 @@
+# dbt project: benchling-biotech-analytics
+# Primary target: Snowflake (see profiles.yml.example, target `prod`).
+# Local target: DuckDB (target `dev`, default) — runs the same models
+# against the synthetic CSVs in ../data/raw so the project is runnable
+# without a Snowflake account or credentials.
+name: benchling_biotech_analytics
+version: 1.0.0
+config-version: 2
+
+# No anonymous usage telemetry (dbt sends it to
+# fishtownanalytics.sinter-collect.com by default).
+flags:
+  send_anonymous_usage_stats: false
+profile: benchling_biotech_analytics
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+docs-paths: ["docs"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Path to the synthetic raw CSVs, relative to the dbt/ directory.
+# Used only by the DuckDB (dev) staging models.
+vars:
+  raw_data_path: "../data/raw"
+
+models:
+  benchling_biotech_analytics:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
+    metrics:
+      +materialized: view
+      +schema: marts
+
+seeds:
+  benchling_biotech_analytics:
+    +schema: seeds

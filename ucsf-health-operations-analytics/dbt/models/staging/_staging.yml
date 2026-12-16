@@ -1,0 +1,84 @@
+version: 2
+
+models:
+  - name: stg_units
+    description: Fictional hospital units (synthetic).
+    columns:
+      - name: unit_id
+        tests: [unique, not_null]
+      - name: licensed_beds
+        tests: [not_null]
+  - name: stg_census_daily
+    description: Daily bed census per unit (synthetic).
+    columns:
+      - name: census_date
+        tests: [not_null]
+      - name: unit_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_units')
+              field: unit_id
+      - name: census
+        tests: [not_null]
+      - name: occupancy_rate
+        tests: [not_null]
+  - name: stg_staffing_daily
+    description: Daily workforce hours per unit x role (synthetic).
+    columns:
+      - name: staff_date
+        tests: [not_null]
+      - name: unit_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_units')
+              field: unit_id
+      - name: role
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['RN', 'CNA', 'Tech', 'Therapist', 'Pharmacist']
+      - name: worked_hours
+        tests: [not_null]
+  - name: stg_encounters
+    description: >
+      Synthetic inpatient encounters, Epic Clarity-style grain.
+      No PHI: synthetic encounter IDs only, no names/MRNs/DOBs.
+    columns:
+      - name: encounter_id
+        tests: [unique, not_null]
+      - name: unit_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_units')
+              field: unit_id
+      - name: length_of_stay_days
+        tests: [not_null]
+      - name: diagnosis_group
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['DXG-CARD', 'DXG-RESP', 'DXG-GI', 'DXG-ORTHO',
+                       'DXG-ONC', 'DXG-NEURO', 'DXG-RENAL', 'DXG-GEN']
+      - name: payer_type
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Medicare', 'Medicaid', 'Commercial', 'Self-Pay', 'Other']
+      - name: total_charge_usd
+        tests: [not_null]
+  - name: stg_charges
+    description: Synthetic charge lines linked to encounters.
+    columns:
+      - name: charge_id
+        tests: [unique, not_null]
+      - name: encounter_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_encounters')
+              field: encounter_id
+      - name: amount_usd
+        tests: [not_null]

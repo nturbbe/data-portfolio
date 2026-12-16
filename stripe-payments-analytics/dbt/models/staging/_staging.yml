@@ -1,0 +1,57 @@
+version: 2
+
+models:
+  - name: stg_merchants
+    columns:
+      - name: merchant_id
+        tests: [unique, not_null]
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+  - name: stg_payments
+    columns:
+      - name: payment_id
+        tests: [unique, not_null]
+      - name: merchant_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_merchants')
+              field: merchant_id
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+      - name: auth_status
+        tests:
+          - accepted_values:
+              values: ['approved', 'declined']
+      - name: amount_cents
+        tests: [not_null]
+  - name: stg_refunds
+    columns:
+      - name: refund_id
+        tests: [unique, not_null]
+      - name: payment_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_payments')
+              field: payment_id
+  - name: stg_disputes
+    columns:
+      - name: dispute_id
+        tests: [unique, not_null]
+      - name: payment_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_payments')
+              field: payment_id
+      - name: dispute_status
+        tests:
+          - accepted_values:
+              values: ['won', 'lost', 'under_review']

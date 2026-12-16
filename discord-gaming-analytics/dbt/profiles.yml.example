@@ -1,0 +1,25 @@
+# EXAMPLE profile — copy to profiles.yml and fill in YOUR values.
+# NEVER commit a profiles.yml containing real GCP credentials.
+# BigQuery auth: use `gcloud auth application-default login` and leave
+# the keyfile out, or set GOOGLE_APPLICATION_CREDENTIALS to a service
+# account key file that is NOT in this repo (see .gitignore).
+discord_gaming_analytics:
+  target: dev
+  outputs:
+    # Local run — no credentials needed. Default target.
+    dev:
+      type: duckdb
+      path: dev.duckdb
+      threads: 4
+    # Production target — BigQuery. Replace the placeholders.
+    prod:
+      type: bigquery
+      method: oauth
+      project: YOUR_GCP_PROJECT_ID
+      dataset: discord_gaming_analytics
+      location: US
+      threads: 4
+      timeout_seconds: 300
+      # Optional, if using a service-account key file instead of oauth:
+      # method: service-account
+      # keyfile: /path/to/your-service-account-key.json   # NOT in this repo
