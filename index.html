@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mia Chiu — Data Engineer Portfolio</title>
+<meta name="description" content="Mia Chiu, Data Engineer. Synthetic-data side projects in dbt, Airflow, Python and SQL.">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8;--border:#334155}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2.4rem;margin:0 0 4px}.role{color:var(--accent);font-size:1.2rem;margin:0 0 20px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.note{background:#172554;border:1px solid #1d4ed8;border-radius:10px;padding:14px 18px;margin:24px 0;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px}
+.card h3{margin:0 0 8px;font-size:1.05rem}.card p{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.tag{display:inline-block;background:#0c4a6e;color:#bae6fd;border-radius:999px;padding:2px 10px;font-size:.75rem;margin:0 4px 6px 0}
+.evidence{font-size:.85rem;color:#a5f3fc}
+h2{margin-top:40px;border-bottom:1px solid var(--border);padding-bottom:8px}
+.skills span{display:inline-block;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:4px 14px;margin:0 6px 8px 0;font-size:.9rem}
+footer{margin-top:48px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Mia Chiu</h1>
+<p class="role">Data Engineer · 4+ years</p>
+<p>Data Engineer at the California Department of Toxic Substances Control (DTSC), Nov 2023–present — Azure Data Factory / Python / SQL, 20+ ETL pipelines processing 10M+ records/day, plus a production LLM + OCR document pipeline (~100 documents/day). Earlier: UC Irvine (AWS Redshift/S3) and NSF Data Science Fellow (R, time-series neural modeling). BS Computer Science, UC Irvine, 2023.</p>
+<p>Contact: <a href="mailto:rose4353100@gmail.com">rose4353100@gmail.com</a> · <a href="https://www.linkedin.com/in/yilingchiu">LinkedIn</a> · <a href="https://github.com/nturbbe/data-portfolio">GitHub repository</a></p>
+</header>
+
+<div class="note"><strong>Honest scope:</strong> Every project below is a synthetic-data side project built for portfolio purposes (deterministic generator, seed 42). None is production experience, work experience, or affiliated with the company whose posting inspired it. Where a tool was only modeled or design-tested (Snowflake, BigQuery, Databricks, SSIS), the project README says so explicitly. dbt projects ran on DuckDB locally; the streaming project's Airflow DAG was executed locally.</div>
+
+<h2>Side Projects (synthetic / portfolio-only)</h2>
+<div class="grid">
+
+<div class="card"><h3><a href="streaming-lakehouse-synthetic/">Streaming Lakehouse + Airflow</a></h3>
+<p>Partitioned event log → checkpointed micro-batch → idempotent silver merge → gold aggregates, orchestrated by a real Airflow DAG.</p>
+<span class="tag">Python</span><span class="tag">Airflow 2.10.5 (local)</span>
+<p class="evidence">DAG executed locally: 965 events → 287 silver orders, 6/6 tasks, retry + 3-day backfill + idempotent re-run (SHA-256 identical), DQ gate blocks bad data; 14/14 tests.</p></div>
+
+<div class="card"><h3><a href="benchling-biotech-analytics/">Biotech SaaS Analytics</a></h3>
+<p>Product / GTM / AI-telemetry analytics for a fictional biotech SaaS, semantic layer included.</p>
+<span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">Snowflake-modeled</span>
+<p class="evidence">dbt build 68/68, test 53/53; 30,000 events, 2,000 AI runs, eval pass rate 89.4% (synthetic).</p></div>
+
+<div class="card"><h3><a href="discord-gaming-analytics/">Gaming Analytics</a></h3>
+<p>Gaming engagement, retention cohorts, and A/B experiment measurement.</p>
+<span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">BigQuery-documented</span>
+<p class="evidence">dbt build 51/51, test 40/40; 5,000 users, 60,000 sessions; experiment lift is generator-injected and labeled as such.</p></div>
+
+<div class="card"><h3><a href="sfpuc-city-finance-analytics/">City Finance Analytics</a></h3>
+<p>Budget-vs-actual, capital spend, grants, and vendor payments with financial reconciliation controls.</p>
+<span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">Python</span>
+<p class="evidence">dbt build 77/77, test 58/58, pytest 14/14; reconciliation controls 6/6 passed.</p></div>
+
+<div class="card"><h3><a href="stripe-payments-analytics/">Payments Analytics</a></h3>
+<p>Payment outcomes, refunds/disputes, and fraud-rule flags mirrored in Python and SQL.</p>
+<span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">Python</span>
+<p class="evidence">dbt build 42/42, test 31/31, pytest 12/12; Python-vs-SQL flag agreement 399/400; 12,344 payment attempts.</p></div>
+
+<div class="card"><h3><a href="ucsf-health-operations-analytics/">Health Operations Analytics</a></h3>
+<p>Hospital unit census, staffing, encounters, and charge reconciliation for a fictional hospital. No PHI.</p>
+<span class="tag">dbt</span><span class="tag">DuckDB</span><span class="tag">Spark-equivalent local</span>
+<p class="evidence">dbt build 56/56, test 46/46, pytest 8/8; 3,000 encounters, charge reconciliation 100%.</p></div>
+
+<div class="card"><h3><a href="biosignal-longitudinal-analytics/">Biosignal Longitudinal Analytics</a></h3>
+<p>Wearable-style heart-rate/SpO2 validation and longitudinal visit completeness.</p>
+<span class="tag">Python</span><span class="tag">dbt</span><span class="tag">R</span>
+<p class="evidence">dbt build 55/55 (44 data tests), pytest 13/13; 40 fictional subjects, 3 visits each.</p></div>
+
+<div class="card"><h3><a href="ucsf-ai-engineer-projects/">AI Engineer Projects</a></h3>
+<p>Clinical-operations LLM extraction/eval API, and a real-time operations signal monitor with drift detection.</p>
+<span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LLM eval</span>
+<p class="evidence">Unit tests 6/6 + 8/8; FastAPI smoke test passed; 120 synthetic notes, 1,344 stream events, 85 alerts.</p></div>
+
+</div>
+
+<h2>Skills</h2>
+<p class="skills">
+<span>Python</span><span>SQL</span><span>Azure Data Factory</span><span>AWS (Redshift/S3)</span><span>GCP</span><span>dbt</span><span>Apache Airflow</span><span>Power BI</span><span>Tableau</span><span>Data quality frameworks</span><span>LLM / OCR automation</span><span>R</span>
+</p>
+<p style="color:var(--muted);font-size:.92rem">Production experience: Azure Data Factory, Python, SQL, AWS Redshift/S3, Power BI/Tableau, LLM+OCR pipeline. Portfolio-demonstrated (synthetic, local): dbt, Airflow. Modeled/documented only, not executed: Snowflake, BigQuery, Databricks, SSIS.</p>
+
+<footer>All datasets are synthetic and reproducible from the generator scripts in the repository. Large generated CSVs are not committed; generators recreate them byte-for-byte.</footer>
+</div>
+</body>
+</html>
